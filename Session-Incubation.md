@@ -12,7 +12,7 @@ euismod non augue id, pellentesque gravida libero. Phasellus ut bibendum dolor.
 Sed dapibus ligula sit amet nisi tempor, ac vestibulum eros fringilla. Integer
 tincidunt iaculis mattis.
 
-Interested: Chuck Norris, Trogdor, Spongebob Squarepants
+**Interested:** Chuck Norris, Trogdor, Spongebob Squarepants
 ```
 
 And put your session at the top of the following list, separated by horizontal bars (use `---` in Markdown).
@@ -30,4 +30,4 @@ euismod non augue id, pellentesque gravida libero. Phasellus ut bibendum dolor.
 Sed dapibus ligula sit amet nisi tempor, ac vestibulum eros fringilla. Integer
 tincidunt iaculis mattis.
 
-Interested: Chuck Norris, Trogdor, Spongebob Squarepants
+**Interested:** Chuck Norris, Trogdor, Spongebob Squarepants
