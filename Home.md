@@ -1,5 +1,13 @@
 Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
+## TLDR
+
+* **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
+* **[[Session Incubation]]:** come up with cool ideas for the conference
+* **[[Lightning Talks]]:** get your point across in five minutes or less
+* **[[Evening Events]]:** things to do beside drinking until 4am
+* **Travel:** make sure you can get to the conference
+
 ## Step 1: Buddy Up
 
 If you registered for a **twin room**, you need to tell us with whom you want to share. Head to [[Room Sharing]] and put your name on the list. If you don't have anyone in mind, that's OK—just put your name down and we'll help you find a roommate.
@@ -16,7 +24,7 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2013 starts at **5pm** on **Tuesday 19th December**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+SoCraTes UK 2013 starts at **5pm** on **Thursday 19th September**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
 
 ## Step 5: Enjoy the conference
 
