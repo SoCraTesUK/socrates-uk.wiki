@@ -1,1 +1,21 @@
-Welcome to the socrates-uk wiki!
+Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+
+## Step 1: Buddy Up
+
+If you registered for a **twin room**, you need to tell us with whom you want to share. Head to [[Room Sharing]] and put your name on the list. If you don't have anyone in mind, that's OK—just put your name down and we'll help you find a roommate.
+
+## Step 2: Start thinking about sessions
+
+SoCraTes UK is run by you. Not us, you. You'll be learning, of course, but you'll also be teaching and sharing experiences with your fellow attendees. We just found a cool space to run the whole thing. As such, it's a good idea to start writing down your thoughts on **what sessions** you'd like to **run** *or* like to **attend**. Please get your ideas down on the [[Session Incubation]] page and register your interest with others' sessions. Perhaps you could even help refine the sessions or volunteer to help facilitate.
+
+## Step 3: Come up with ideas for the evenings
+
+We'll be at the venue for three nights, and we want you all to enjoy yourselves and relax in the evenings so your minds are fresh for the daytime. Aside from hitting the bar, ask yourself: what would you like to do with a whole load of other software crafters? Are you a musician or a board game fanatic? Do you have a cool project you'd like to work on as a team? Shout about it on the [[Evening Events]] page.
+
+## Step 4: Figure out how you're going to get there
+
+SoCraTes UK 2013 starts at **5pm** on **Tuesday 19th December**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+
+## Step 5: Enjoy the conference
+
+We can't wait to see you there.
