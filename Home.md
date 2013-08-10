@@ -6,7 +6,9 @@ If you registered for a **twin room**, you need to tell us with whom you want to
 
 ## Step 2: Start thinking about sessions
 
-SoCraTes UK is run by you. Not us, you. You'll be learning, of course, but you'll also be teaching and sharing experiences with your fellow attendees. We just found a cool space to run the whole thing. As such, it's a good idea to start writing down your thoughts on **what sessions** you'd like to **run** *or* like to **attend**. Please get your ideas down on the [[Session Incubation]] page and register your interest with others' sessions. Perhaps you could even help refine the sessions or volunteer to help facilitate.
+SoCraTes UK is run by you. Not us, you. You'll be learning, of course, but you'll also be teaching and sharing experiences with your fellow attendees. We just found a cool space to run the whole thing. As such, it's a good idea to start writing down your thoughts on **what sessions** you'd like to **run** *or* like to **attend**. You don't need to have run it before (or even have stood up in front of people before)—SoCraTes is a great place to put your ideas forward. Please get your ideas down on the [[Session Incubation]] page and register your interest with others' sessions. Perhaps you could even help refine the sessions or volunteer to help facilitate.
+
+On the first evening, we'll also have a space for lightning talks. A lightning talk is a five-minute talk with two minutes for questions in which you talk about whatever you want. You can use slides or a demo if you like, but it's not necessary. It doesn't matter if you've never spoken in front of a crowd; if you want to share something about software but don't need a lot of time to get your point across, this is the perfect avenue to do so. Please register on the [[Lightning Talks]] page—the more, the merrier! 
 
 ## Step 3: Come up with ideas for the evenings
 
