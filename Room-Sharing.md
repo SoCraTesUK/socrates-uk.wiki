@@ -1,0 +1,9 @@
+Got a roommate sorted already? Put your names down here:
+
+Room Member 1             | Room Member 2
+--------------------------|--------------------------
+*Me*                      | *My roomie*
+
+Not sure with whom to share? Add yourself to this list and we'll sort you out:
+
+* *Your name here*
