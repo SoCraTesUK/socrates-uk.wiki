@@ -28,6 +28,14 @@ I'd like to run a session explaining the benefits of lazy evaluation and how it 
 
 ---
 
+### You Ain't Gonna Need It
+*Hosted by [Emanuele Blanco](https://twitter.com/manub)*
+
+More than a session, this event aims to be a workshop/talk about how to effectively apply one of the core principles of XP, specially in big organisation which tend to naturally bloat their codebase because "we are gonna need this in the future", and as the result of lots of "architects" dictating how to arrange a codebase, even when they're not actively involved in the coding process. The outcome wants to be a sort of vademecum of how to train/convince people about the importance of doing only what is necessary at the moment, without trying to predict the future.
+**Interested:** ...
+
+---
+
 ### Example Session
 *Hosted by [Jon Skeet](http://stackoverflow.com/users/22656/jon-skeet)*
 
