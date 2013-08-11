@@ -24,7 +24,7 @@ And put your session at the top of the following list, separated by horizontal b
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** …
+**Interested:** Emanuele Blanco
 
 ---
 
