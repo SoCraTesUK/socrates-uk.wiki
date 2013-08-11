@@ -14,4 +14,5 @@ So, what do you want to do to relax and have a good time with other software cra
 ### Video Games
 
 * **Example:** John Carmack. Who feels like firing up a Quake server?
+* Guillermo Gutiérrez. We could give a spin to a local Minecraft server maybe?
 
