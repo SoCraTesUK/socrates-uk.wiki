@@ -4,6 +4,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Arturo Herrero            | Guillermo Gutiérrez
 Guillermo Pascual         | Alfredo Casado
+Ivan Stepaniuk            | Carlos Ble
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
