@@ -10,5 +10,4 @@ Marcin Gryszko            | Rafael de Castro
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
-* *Your name here*
 Mani Sarkar
