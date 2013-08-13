@@ -12,7 +12,7 @@ Timothy Yip               | Stephen Smithstone
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
-* Mani Sarkar
+* [Mani Sarkar](https://github.com/neomatrix369)
 * Andrew Parker
 * [Sergey Shishkin](https://github.com/shishkin)
 * Kofi Sarfo
