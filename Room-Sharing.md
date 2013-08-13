@@ -13,3 +13,4 @@ Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
 * Mani Sarkar
 * Andrew Parker
+* [Sergey Shishkin](https://github.com/shishkin)
