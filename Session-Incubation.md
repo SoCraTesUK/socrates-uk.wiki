@@ -33,7 +33,7 @@ I'd like to run a session explaining the benefits of lazy evaluation and how it 
 
 More than a session, this event aims to be a workshop/talk about how to effectively apply one of the core principles of XP, specially in big organisation which tend to naturally bloat their codebase because "we are gonna need this in the future", and as the result of lots of "architects" dictating how to arrange a codebase, even when they're not actively involved in the coding process. The outcome wants to be a sort of vademecum of how to train/convince people about the importance of doing only what is necessary at the moment, without trying to predict the future.
 
-**Interested:** ...
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
 
 ---
 
