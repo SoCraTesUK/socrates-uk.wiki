@@ -43,6 +43,21 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 **Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
 
+
+---
+
+### Great Code vs. Clean Code
+*Hosted by [Jan Sauerwein](http://github.com/saja79)*
+
+We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
+
+---
+
+### Best Practice - The root of all evil?
+*Hosted by [Jan Sauerwein](http://github.com/saja79)*
+
+Best Practice is a business strategy for problems too complex to find the "right" solution. I have faced this approach entering the computer science more and more. I would like to discuss which situation are good for this approach and when to leave it behind. Why so many project managers and developers go for it? What are the consequences of the approach?
+
 ---
 
 ### Example Session
