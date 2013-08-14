@@ -19,6 +19,14 @@ And put your session at the top of the following list, separated by horizontal b
 
 ## Session Ideas
 
+### Teaching and Learning Software
+
+One of my interests is how people learn, and particularly how adults can continue to learn after they leave formal education. The opportunities for continued learning is one of the things I love about software development and craftsmanship: there's always a new tool, technique, product, practice or principle to learn about and try out. 
+
+Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
+
+---
+
 ### Lazy Evaluation
 *Hosted by [Samir Talwar](https://twitter.com/SamirTalwar)*
 
