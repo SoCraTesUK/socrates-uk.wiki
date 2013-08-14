@@ -35,14 +35,16 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 **Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
 
+**Interested:** [Jan Sauerwein](http://github.com/saja79)
+
 ---
 
 ### Saved by refactoring
 *Hosted by [Andrew Parker](http://github.com/zaphod42)*
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
 
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
 
 ---
 
