@@ -24,7 +24,7 @@ And put your session at the top of the following list, separated by horizontal b
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** Emanuele Blanco
+**Interested:** Emanuele Blanco, [Alastair Smith](http://twitter.com/alastairs)
 
 ---
 
@@ -33,9 +33,7 @@ I'd like to run a session explaining the benefits of lazy evaluation and how it 
 
 More than a session, this event aims to be a workshop/talk about how to effectively apply one of the core principles of XP, specially in big organisation which tend to naturally bloat their codebase because "we are gonna need this in the future", and as the result of lots of "architects" dictating how to arrange a codebase, even when they're not actively involved in the coding process. The outcome wants to be a sort of vademecum of how to train/convince people about the importance of doing only what is necessary at the moment, without trying to predict the future.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
-
-**Interested:** [Jan Sauerwein](http://github.com/saja79)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Jan Sauerwein](http://github.com/saja79), [Alastair Smith](http://twitter.com/alastairs)
 
 ---
 
@@ -52,6 +50,8 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 *Hosted by [Jan Sauerwein](http://github.com/saja79)*
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
+
+**Interested:** [Alastair Smith](http://twitter.com/alastairs)
 
 ---
 
