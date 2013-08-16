@@ -17,3 +17,4 @@ Not sure with whom to share? Add yourself to this list and we'll sort you out:
 * [Sergey Shishkin](https://github.com/shishkin)
 * Kofi Sarfo
 * Chris Jeffery
+* Guy Burton
