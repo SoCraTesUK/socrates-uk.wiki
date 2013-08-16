@@ -7,8 +7,8 @@ So, what do you want to do to relax and have a good time with other software cra
 
 ### Board Games
 
-* **Gonçalo:** I'll bring Risk and 2 sets of Cards. I'd love to try Carcasonne if anyone can bring it!
-* *Example:* Wil Wheaton: Anyone want to play Carcasonne? I can bring a load of different games, but I'm partial to that one.
+* **Gonçalo:** I'll bring Risk and 2 sets of Cards. I'd love to try Carcassonne if anyone can bring it!
+* *Example:* Wil Wheaton: Anyone want to play Carcassonne? I can bring a load of different games, but I'm partial to that one.
 
 ### Video Games
 
