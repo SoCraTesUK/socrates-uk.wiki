@@ -19,7 +19,7 @@ And put your session at the top of the following list, separated by horizontal b
 
 ## Session Ideas
 
-### Teaching and Learning Software
+### Teaching and Learning Software Development
 *Hosted by [Alastair Smith](http://twitter.com/alastairs)*
 
 One of my interests is how people learn, and particularly how adults can continue to learn after they leave formal education. The opportunities for continued learning is one of the things I love about software development and craftsmanship: there's always a new tool, technique, product, practice or principle to learn about and try out. 
