@@ -18,3 +18,4 @@ Not sure with whom to share? Add yourself to this list and we'll sort you out:
 * Kofi Sarfo
 * Chris Jeffery
 * Guy Burton
+* [Tom Brand](https://github.com/tom025)
