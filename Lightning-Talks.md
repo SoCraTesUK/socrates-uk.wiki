@@ -4,4 +4,5 @@ Name                        | Title
 ----------------------------|--------------------------------------------------
 Franziska Sauerwein         | How to improve meetings: old hints and new tricks
 @sleepyfox                  | Why Goedel's Incompleteless theorum renders estimation meaningless
+Alastair Smith              | The decline of the IDE?
 *Example: Bill Gates*       | 640k of RAM is more than enough
