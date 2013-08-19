@@ -3,4 +3,5 @@ On the evening of Thursday 19th September 2013, we'll host a series of lightning
 Name                        | Title
 ----------------------------|--------------------------------------------------
 Franziska Sauerwein         | How to improve meetings: old hints and new tricks
+@sleepyfox                  | Why Goedel's Incompleteless theorum renders estimation meaningless
 *Example: Bill Gates*       | 640k of RAM is more than enough
