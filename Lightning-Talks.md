@@ -5,4 +5,5 @@ Name                        | Title
 Franziska Sauerwein         | How to improve meetings: old hints and new tricks
 @sleepyfox                  | Why Goedel's Incompleteless theorum renders estimation meaningless
 Alastair Smith              | The decline of the IDE?
+Guy Burton                  | What happens if you tell a whole team to stop delivering features and "improve software quality" for a whole year?
 *Example: Bill Gates*       | 640k of RAM is more than enough
