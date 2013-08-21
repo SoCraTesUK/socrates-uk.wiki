@@ -26,6 +26,8 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
+**Interested:** [Mani](https://twitter.com/theNeomatrix369)
+
 ---
 
 ### Lazy Evaluation
@@ -33,7 +35,7 @@ Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](h
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs)
+**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369)
 
 ---
 
@@ -51,7 +53,7 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369)
 
 ---
 
@@ -60,7 +62,7 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
 
-**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub)
+**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369)
 
 ---
 
@@ -69,6 +71,18 @@ We all want to write better code. But what is better code? The two concepts of G
 
 Best Practice is a business strategy for problems too complex to find the "right" solution. I have faced this approach entering the computer science more and more. I would like to discuss which situation are good for this approach and when to leave it behind. Why so many project managers and developers go for it? What are the consequences of the approach?
 
+---
+
+### Pair programming sessions!
+*Hosted by Anyone & everyone*
+
+As many of us don't experience a lot of pair-programming / pair code-review sessions with each other it would be a good idea to hold such sessions throughout the three days of the conference.
+
+People can bring their code-bases with their favourite project or work on something online that they find interesting.
+
+Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
+
+**Interested:**
 ---
 
 ### Example Session
