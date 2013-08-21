@@ -6,3 +6,5 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 
 [@chris_jeffery](http://www.twitter.com/chris_jeffery): Cycling from London. 
 Anyone who wants to join me, I'll be leaving at about 5am Thursday morning. I'd love a companion!
+
+[@sleepyfox](http://www.twitter.com/sleepyfox): Driving from London Bridge area, I'll be leaving about 11am on Thursday and have one spare place in the car. Be aware, I have only a tiny boot/trunk (mx5) so if you're travelling with only hand luggage/daypack you'll be OK but if you've got a hard suitcase you're out of luck.
