@@ -83,6 +83,7 @@ People can bring their code-bases with their favourite project or work on someth
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
 **Interested:**
+
 ---
 
 ### Example Session
