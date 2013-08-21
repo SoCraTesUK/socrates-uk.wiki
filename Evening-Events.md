@@ -9,6 +9,7 @@ So, what do you want to do to relax and have a good time with other software cra
 
 * **Gonçalo:** I'll bring Risk and 2 sets of Cards. I'd love to try Carcassonne if anyone can bring it!
 * **Emanuele Blanco:** Risk is cool. Count me in.
+* ** Mani:** Why not do something non-tech for a change! I'm in!
 * *Example:* Wil Wheaton: Anyone want to play Carcassonne? I can bring a load of different games, but I'm partial to that one.
 
 ### Video Games
