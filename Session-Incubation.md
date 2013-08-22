@@ -29,7 +29,7 @@ Metrics and logging are super important, they tell us a story about the usage of
 ---
 
 ### Architecture Kata
-*Hosted by Whoever cares to facilitate
+*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)
 
 Katas are great but we only usually do them at the code level.  I'd like us to spend some time doing Katas at a higher level to improve our architectural skills.  I've never facilitated an architecture Kata nor have I attended one but I imagine it would work in a similar way to a code kata; start with a problem (you need to put a website together in a day - go) then add complexity (you need to support hundreds of thousands of request per day, you need to add a service that takes > 10 seconds to complete etc).  I guess we would work in pairs and then present our solutions back to the group after each pomodoro.  If you've ever facilitated a session like this then please feel free to edit this entry as you see fit and put your name up to host it!
 
@@ -46,7 +46,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly)
 
 ---
 
@@ -73,7 +73,7 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly)
 
 ---
 
@@ -102,7 +102,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:**
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you)
 
 ---
 
