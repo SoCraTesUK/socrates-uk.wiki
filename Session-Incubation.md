@@ -19,6 +19,15 @@ And put your session at the top of the following list, separated by horizontal b
 
 ## Session Ideas
 
+### The Importance of Metrics & Logging
+*Hosted by Whoever cares to facilitate
+
+Metrics and logging are super important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
+
+**Interested:** [James Lewis](https://twitter.com/getsometoast)
+
+---
+
 ### Architecture Kata
 *Hosted by Whoever cares to facilitate
 
