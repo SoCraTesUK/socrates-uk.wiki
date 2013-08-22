@@ -55,7 +55,7 @@ Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](h
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369)
+**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast)
 
 ---
 
@@ -82,7 +82,7 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
 
-**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369)
+**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast)
 
 ---
 
