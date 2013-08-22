@@ -20,7 +20,7 @@ And put your session at the top of the following list, separated by horizontal b
 ## Session Ideas
 
 ### Architecture Kata
-*Hosted by [Whoever cares to facilitate]
+*Hosted by Whoever cares to facilitate
 
 Katas are great but we only usually do them at the code level.  I'd like us to spend some time doing Katas at a higher level to improve our architectural skills.  I've never facilitated an architecture Kata nor have I attended one but I imagine it would work in a similar way to a code kata; start with a problem (you need to put a website together in a day - go) then add complexity (you need to support hundreds of thousands of request per day, you need to add a service that takes > 10 seconds to complete etc).  I guess we would work in pairs and then present our solutions back to the group after each pomodoro.  If you've ever facilitated a session like this then please feel free to edit this entry as you see fit and put your name up to host it!
 
