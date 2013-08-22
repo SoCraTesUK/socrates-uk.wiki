@@ -26,7 +26,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369),[Franziska Sauerwein](https://twitter.com/Singsalad)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad)
 
 ---
 
