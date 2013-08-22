@@ -29,7 +29,7 @@ Metrics and logging are super important, they tell us a story about the usage of
 ---
 
 ### Architecture Kata
-*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)
+*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)*
 
 Katas are great but we only usually do them at the code level.  I'd like us to spend some time doing Katas at a higher level to improve our architectural skills.  I've never facilitated an architecture Kata nor have I attended one but I imagine it would work in a similar way to a code kata; start with a problem (you need to put a website together in a day - go) then add complexity (you need to support hundreds of thousands of request per day, you need to add a service that takes > 10 seconds to complete etc).  I guess we would work in pairs and then present our solutions back to the group after each pomodoro.  If you've ever facilitated a session like this then please feel free to edit this entry as you see fit and put your name up to host it!
 
@@ -107,7 +107,7 @@ Its a good way to collaborate and learn from each other - i.e. learn to refactor
 ---
 
 ### Incremental Design
-*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)
+*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)*
 
 Software design is a difficult topic and often (from my experience) ignored or misunderstood by developers. I would like to discuss incremental design and give examples of good and bad design. We can also practice design if you think it's useful, either in separate pairing sessions or in a group activity. 
 
@@ -116,7 +116,7 @@ Software design is a difficult topic and often (from my experience) ignored or m
 ---
 
 ### Exploring design alternatives using TDD
-*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)
+*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)*
 
 Design is the process of creating artifacts that solve problems. In the case of software, design is the creation of code entities that implement a feature.
 
