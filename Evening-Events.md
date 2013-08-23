@@ -11,7 +11,7 @@ So, what do you want to do to relax and have a good time with other software cra
 * **Emanuele Blanco:** Risk is cool. Count me in.
 * **Mani:** Why not do something non-tech for a change! I'm in!
 * **Alex B.:** I can bring Saboteur (card game) and Colonists of Catan (card game). I also love pool but somehow can never find a partner to play with me.
-* **@tooky:** Not exactly a board game, and I've never played it, but I'd love to give [Werewolf](http://www.eblong.com/zarf/werewolf.html) a try if anyone else is interested?
+* **[@tooky](http://twitter.com/tooky/):** Not exactly a board game, and I've never played it, but I'd love to give [Werewolf](http://www.eblong.com/zarf/werewolf.html) a try if anyone else is interested?
 * *Example:* Wil Wheaton: Anyone want to play Carcassonne? I can bring a load of different games, but I'm partial to that one.
 
 ### Video Games
