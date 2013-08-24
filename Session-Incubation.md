@@ -46,7 +46,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky)
 
 ---
 
@@ -132,6 +132,18 @@ In this talk I will show a few patterns of design exploration using TDD. I’ve 
 
 ---
 
+### I TDD, you TDD, we all TDD together.
+*Hosted by Steve Tooke [@tooky](http://twitter.com/tooky)*
+
+I would like to run a ~2-hour practical introduction to TDD. Using simple game-based problems as a group we will explore the mechanics of TDD and how they can influence the design of our code. Expect pair-programming, round-table discussions, and group exercises.
+
+I'm not intending to cover the costs or benefits involved with TDD, but introduce the mechanics and help people to experience the TDD worflow.
+
+At least every other participant will need their laptop setup so that they can easily write and run tests in their preferred language.
+
+**Interested:** 
+
+---
 
 ### Example Session
 *Hosted by [Jon Skeet](http://stackoverflow.com/users/22656/jon-skeet)*
