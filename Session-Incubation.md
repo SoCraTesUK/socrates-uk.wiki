@@ -141,6 +141,8 @@ I'm not intending to cover the costs or benefits involved with TDD, but introduc
 
 At least every other participant will need their laptop setup so that they can easily write and run tests in their preferred language.
 
+Perhaps this could set the scene for Alex's [Exploring design alternatives using TDD](#exploring-design-alternatives-using-tdd)?
+
 **Interested:** 
 
 ---
