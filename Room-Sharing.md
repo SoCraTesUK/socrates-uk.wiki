@@ -9,6 +9,7 @@ Marcin Gryszko            | Rafael de Castro
 Samir Talwar              | Irene Papakonstantinou
 Timothy Yip               | Stephen Smithstone
 [Franziska Sauerwein](https://twitter.com/Singsalad)       | Jan Sauerwein
+[Nicole Rauch](https://twitter.com/nicolerauch) | [Andreas Leidig](https://twitter.com/leiderleider)
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
