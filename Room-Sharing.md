@@ -10,12 +10,12 @@ Samir Talwar              | Irene Papakonstantinou
 Timothy Yip               | Stephen Smithstone
 [Franziska Sauerwein](https://twitter.com/Singsalad)       | Jan Sauerwein
 [Nicole Rauch](https://twitter.com/nicolerauch) | [Andreas Leidig](https://twitter.com/leiderleider)
+[Sergey Shishkin](https://github.com/shishkin) | [Philipp Riemer](https://twitter.com/philipp_riemer)
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
 * [Mani Sarkar](https://github.com/neomatrix369)
 * Andrew Parker
-* [Sergey Shishkin](https://github.com/shishkin)
 * Kofi Sarfo
 * Chris Jeffery
 * Guy Burton
