@@ -7,7 +7,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 Metrics and logging are super-important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast) [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit)
 
 ---
 
@@ -18,7 +18,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast) [Fox](https://twitter.com/sleepyfox)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -29,7 +29,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky) [Fox](https://twitter.com/sleepyfox)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky), [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -74,6 +74,8 @@ We all want to write better code. But what is better code? The two concepts of G
 
 Best Practice is a business strategy for problems too complex to find the "right" solution. I have faced this approach entering the computer science more and more. I would like to discuss which situation are good for this approach and when to leave it behind. Why so many project managers and developers go for it? What are the consequences of the approach?
 
+**Interested:** 
+
 ---
 
 ### Pair programming sessions!
@@ -85,7 +87,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you) [Fox](https://twitter.com/sleepyfox)
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -111,7 +113,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** 
+**Interested:** [Fox](https://twitter.com/sleepyfox)
 
 ---
 
