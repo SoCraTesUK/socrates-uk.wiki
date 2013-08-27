@@ -140,3 +140,12 @@ We all love code retreats, dojos and katas, but what differentiates the good fro
 **Interested:** 
 
 ---
+
+### Software Craftsmanship within an "Enterprise"
+*Hosted by Guy [@guy127917](https://twitter.com/guy127917)*
+
+I'd like to talk about peoples experiences and opinions on business process management (BPM) systems, things like rule engines (Drools etc), enterprise service bus implementations, the value application containers. I'm interested in this in the context of wider reaching purposes than delivering web services and applications- manual workflows etc. How does working within a system like this impact the way you approach coding? Which coding practices are applicable to the architecture design? What practices do people use for testing these systems? (Since they allow testing to go beyond 'software testing' to testing complete business processes). And for the people that shuddered at the word enterprise- come and discuss why!
+
+This could perhaps be linked with Alex's "Architecture Kata". 
+
+**Interested:** 
