@@ -5,9 +5,9 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 ### The Importance of Metrics & Logging
 *Hosted by Whoever cares to facilitate
 
-Metrics and logging are super important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
+Metrics and logging are super-important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast)
+**Interested:** [James Lewis](https://twitter.com/getsometoast) [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit)
 
 ---
 
@@ -18,7 +18,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast)
+**Interested:** [James Lewis](https://twitter.com/getsometoast) [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -29,7 +29,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky) [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -85,7 +85,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you)
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you) [Fox](https://twitter.com/sleepyfox)
 
 ---
 
@@ -130,15 +130,11 @@ Perhaps this could set the scene for Alex's [Exploring design alternatives using
 
 ---
 
-### Example Session
-*Hosted by [Jon Skeet](http://stackoverflow.com/users/22656/jon-skeet)*
+### Deliberate Practice Patterns
+*Hosted by [Fox](https://twitter.com/sleepyfox)*
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc in lacinia est,
-sed sagittis erat. In dapibus sem leo. Mauris vulputate, mi vitae rutrum
-commodo, ligula mi dictum nisl, a viverra lacus eros non risus. Pellentesque in
-elementum dolor. Integer congue tempor velit in tristique. Ut nunc elit,
-euismod non augue id, pellentesque gravida libero. Phasellus ut bibendum dolor.
-Sed dapibus ligula sit amet nisi tempor, ac vestibulum eros fringilla. Integer
-tincidunt iaculis mattis.
+We all love code retreats, dojos and katas, but what differentiates the good from the average, and the great? Having spent the last two years running the London Code Dojo I'd like to spend a session gathering patterns that people have found to be really effective and trying to figure out what contexts benefit which patterns so that this information can be shared with the community.
 
-**Interested:** Chuck Norris, Trogdor, Spongebob Squarepants
+**Interested:** 
+
+---
