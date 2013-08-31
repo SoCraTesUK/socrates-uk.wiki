@@ -157,4 +157,4 @@ This could perhaps be linked with Alex's "Architecture Kata".
 
 Besides coding, modelling and storing the business objects plays a big role in software design. Since the NoSQL movement has been going on for about 10 years, I was wondering how much these kinds of databases (Key-Value, Graph, ...) have been influencing software design decisions and how many of you are still big lovers of the relational models. This will be a discussion session to share experiences and to get a common understanding what kind of databases and concepts exist. In my daily working life, I often realize that there is still some work to do as many people seem to not know more than traditional OracleDB...
 
-**Interested:**
+**Interested:** [Jan Sauerwein](http://github.com/saja79)
