@@ -26,6 +26,8 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 SoCraTes UK 2013 starts at **5pm** on **Thursday 19th September**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
 
+TODO what is the best time to leave conference?
+
 If you want to share a lift to the conference, take a look [[here|Lift Sharing]].
 
 ## Step 5: Enjoy the conference
