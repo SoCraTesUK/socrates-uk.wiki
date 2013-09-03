@@ -2,7 +2,7 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 
 ***
 
-[@alexboly](http://www.twitter.com/alexboly): I could use a ride from London or Wimbledon on 19th October.
+[@alexboly](http://www.twitter.com/alexboly): I could use a ride from London or Wimbledon on 19th September.
 
 [@alastairs](http://www.twitter.com/alastairs): Travelling from Cambridge, with four spaces in my car. I can do lifts from Cambridge, Huntingdon, Northampton, Kettering/Corby, Coventry, Leamington Spa, Stratford-upon-Avon. *Alternatively*: Cambridge, St Neots, Bedford, Milton Keynes, Buckingham, Banbury, Bicester, Oxford (at a push)
 
