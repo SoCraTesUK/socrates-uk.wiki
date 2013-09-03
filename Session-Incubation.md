@@ -158,3 +158,13 @@ This could perhaps be linked with Alex's "Architecture Kata".
 Besides coding, modelling and storing the business objects plays a big role in software design. Since the NoSQL movement has been going on for about 10 years, I was wondering how much these kinds of databases (Key-Value, Graph, ...) have been influencing software design decisions and how many of you are still big lovers of the relational models. This will be a discussion session to share experiences and to get a common understanding what kind of databases and concepts exist. In my daily working life, I often realize that there is still some work to do as many people seem to not know more than traditional OracleDB...
 
 **Interested:** [Jan Sauerwein](http://github.com/saja79)
+
+### Practice refactoring legacy code
+*Proposed by Alexandru Bolboaca*
+*Hosted by Anyone (doesn't really need hosting, only a start)*
+
+I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
+
+**Interested:** 
+
+---
