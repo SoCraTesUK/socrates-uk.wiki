@@ -161,6 +161,7 @@ Besides coding, modelling and storing the business objects plays a big role in s
 
 ### Practice refactoring legacy code
 *Proposed by Alexandru Bolboaca*
+
 *Hosted by Anyone (doesn't really need hosting, only a start)*
 
 I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
