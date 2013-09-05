@@ -3,7 +3,7 @@ So, what do you want to do to relax and have a good time with other software cra
 ### Music
 
 * **Gonçalo Silva:** I'll bring a guitar (or two)
-* **Chris Whitworth:** I can bring a guitar and/or mandolin, and I've got a laptop full of Ableton Live and bleepy noises.
+* **[Chris Whitworth](http://twitter.com/cawhitworth):** I can bring a guitar and/or mandolin, and I've got a laptop full of Ableton Live and bleepy noises.
 * *Example:* Bob Dylan: I'll bring a guitar and a harmonica so we can jam in the evenings. Can anyone sing?
 
 ### Board Games
