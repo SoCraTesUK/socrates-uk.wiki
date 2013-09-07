@@ -22,3 +22,4 @@ Not sure with whom to share? Add yourself to this list and we'll sort you out:
 * [Tom Brand](https://github.com/tom025)
 * [Nigel Runnels-Moss](https://github.com/sleepyfox) @sleepyfox 
 * [James Lewis](https://github.com/getsometoast) @getsometoast
+* Raphael Ackermann
