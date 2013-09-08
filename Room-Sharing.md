@@ -2,7 +2,7 @@ Got a roommate sorted already? Put your names down here:
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Arturo Herrero            | Guillermo Gutiérrez
+[Arturo Herrero](https://twitter.com/ArturoHerrero)            | Guillermo Gutiérrez
 [Guillermo Pascual](https://twitter.com/pasku1) | Alfredo Casado
 Ivan Stepaniuk            | Carlos Ble
 [Marcin Gryszko](https://twitter.com/mgryszko) | Rafael de Castro
