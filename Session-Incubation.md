@@ -113,7 +113,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast)
 
 ---
 
