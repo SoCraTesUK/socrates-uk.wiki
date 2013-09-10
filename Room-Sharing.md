@@ -4,7 +4,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [Arturo Herrero](https://twitter.com/ArturoHerrero)            | Guillermo Gutiérrez
 [Guillermo Pascual](https://twitter.com/pasku1) | Alfredo Casado
-Ivan Stepaniuk            | Carlos Ble
+[Iván Stepaniuk](https://twitter.com/istepaniuk)            | [Carlos Blé](https://twitter.com/carlosble)
 [Marcin Gryszko](https://twitter.com/mgryszko) | Rafael de Castro
 Samir Talwar              | Irene Papakonstantinou
 Timothy Yip               | Stephen Smithstone
