@@ -7,4 +7,4 @@ Franziska Sauerwein         | How to improve meetings: old hints and new tricks
 Alastair Smith              | The decline of the IDE?
 Guy Burton                  | What happens if you tell a whole team to stop delivering features and "improve software quality" for a whole year?
 Nicole Rauch                | Craftsman Swaps
-*Example: Bill Gates*       | 640k of RAM is more than enough
+Arturo Herrero              | Command line one-liners
