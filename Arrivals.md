@@ -4,3 +4,4 @@ Name              | Traveling by | Time of arrival
 ------------------|--------------|---------------------
 Carlos Ble        | Train | 13:59 (Thursday)
 Ivan Stepaniuk | Train | 13:59 (Thursday)
+Markus Gärtner | Plane (BHX) | 15:35 (Thursday)
