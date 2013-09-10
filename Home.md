@@ -2,6 +2,7 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 
 ## TLDR
 
+* **[[Arrivals]]:** share taxi or car in your way to the venue
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
 * **[[Session Incubation]]:** come up with cool ideas for the conference
 * **[[Lightning Talks]]:** get your point across in five minutes or less
