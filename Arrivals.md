@@ -8,3 +8,4 @@ Ivan Stepaniuk | Train | 13:59 Thursday |
 Markus Gärtner | Plane (BHX) | 15:35 Thursday |
 Alastair Smith | Car | 13:00 Thursday (Flexible) | I haven't yet had any takers for [lift-sharing](https://github.com/lscc/socrates-uk/wiki/Lift-sharing), so will have 4 spaces in my car for lifts from the station if you're interested.
 Mani Sarkar       | Train | Thursday afternoon | Anyone travelling from London, please let me know (neomatrix369@hotmail.co.uk), also see [lift-sharing](https://github.com/lscc/socrates-uk/wiki/Lift-sharing)!
+Philipp Riemer | Plane + Train | Th. afternoon | my plan is to visit Oxford over the day and then continue travelling to the venue. So I am flexible w.r.t. time and would appreciate a shared taxi from the train station to Farncombe.
