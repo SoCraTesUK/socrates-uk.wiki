@@ -2,6 +2,7 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
+Georgina McFadyen | Train | 14.54 Thursday (Moreton-in-Marsh) |
 Carlos Ble        | Train | 13:59 Thursday |
 Ivan Stepaniuk | Train | 13:59 Thursday |
 Markus Gärtner | Plane (BHX) | 15:35 Thursday |
