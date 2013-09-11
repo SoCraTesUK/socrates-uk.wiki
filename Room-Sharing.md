@@ -17,7 +17,6 @@ Not sure with whom to share? Add yourself to this list and we'll sort you out:
 * [Mani Sarkar](https://github.com/neomatrix369)
 * Andrew Parker
 * Kofi Sarfo
-* Chris Jeffery
 * Guy Burton
 * [Tom Brand](https://github.com/tom025)
 * [Nigel Runnels-Moss](https://github.com/sleepyfox) @sleepyfox 
