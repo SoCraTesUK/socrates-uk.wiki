@@ -18,7 +18,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs)
 
 ---
 
