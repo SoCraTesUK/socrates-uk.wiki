@@ -20,3 +20,6 @@ So, what do you want to do to relax and have a good time with other software cra
 * **Guillermo Gutiérrez:** We could give a spin to a local Minecraft server maybe?
 * **Alex B.:** Nexuiz is an open source multiplayer FPS game on the lines of Quake 3. Team Fortress is another option. Hedgewars, the open source Worms clone, is a very funny way to spend the time on friendly challenges.
 * *Example:* John Carmack: Who feels like firing up a Quake server?
+
+### Foosball?
+* **Carlos Fernández**: I like foosball but not sure whether there would be one in the hotel.
