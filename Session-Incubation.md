@@ -171,3 +171,14 @@ I propose that we pick a code base and refactor it for 2-3 hours, even during mo
 **Interested:** 
 
 ---
+
+### Your application is more than your code
+*Proposed by Andrew Parker*
+
+*Hosted by Andrew Parker*
+
+I work for Puppet Labs on the Open Source Puppet configuration management system. Something that I get to see day to day is the struggles that organizations have with managing their applications *completely* and from *end to end*. I'd like to talk about what all of those pieces are that we need to manage, but maybe don't, and what would it take to manage them. I'll kick off the discussion with what I see, but I'd like this to be a brainstorm of what else is not being managed, but should be, and maybe even how it could be.
+
+**Interested:** 
+
+---
