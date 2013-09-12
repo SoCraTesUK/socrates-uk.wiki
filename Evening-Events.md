@@ -22,4 +22,4 @@ So, what do you want to do to relax and have a good time with other software cra
 * *Example:* John Carmack: Who feels like firing up a Quake server?
 
 ### Foosball?
-* **Carlos Fernández**: I like foosball but not sure whether there would be one in the hotel.
+* **Carlos Fernández**: I like foosball but not sure whether there would be one in the hotel. Some sports game on a console? I just have Fifa 10 and I'm quite bad, but...
