@@ -7,7 +7,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 Metrics and logging are super-important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit), [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
@@ -18,7 +18,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
@@ -74,7 +74,7 @@ We all want to write better code. But what is better code? The two concepts of G
 
 Best Practice is a business strategy for problems too complex to find the "right" solution. I have faced this approach entering the computer science more and more. I would like to discuss which situation are good for this approach and when to leave it behind. Why so many project managers and developers go for it? What are the consequences of the approach?
 
-**Interested:** 
+**Interested:** [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
@@ -87,7 +87,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox)
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox), [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
@@ -128,7 +128,7 @@ At least every other participant will need their laptop setup so that they can e
 
 Perhaps this could set the scene for Alex's [Exploring design alternatives using TDD](https://github.com/lscc/socrates-uk/wiki/Session-Incubation#exploring-design-alternatives-using-tdd)?
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
@@ -168,7 +168,7 @@ Besides coding, modelling and storing the business objects plays a big role in s
 
 I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
 
-**Interested:** 
+**Interested:** [@cfogelberg](https://twitter.com/cfogelberg)
 
 ---
 
