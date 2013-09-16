@@ -6,9 +6,6 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 
 [@alastairs](http://www.twitter.com/alastairs): Travelling from Cambridge, with four spaces in my car. I can do lifts from Cambridge, Huntingdon, Northampton, Kettering/Corby, Coventry, Leamington Spa, Stratford-upon-Avon. *Alternatively*: Cambridge, St Neots, Bedford, Milton Keynes, Buckingham, Banbury, Bicester, Oxford (at a push)
 
-[@chris_jeffery](http://www.twitter.com/chris_jeffery): Cycling from London. 
-Anyone who wants to join me, I'll be leaving at about 5am Thursday morning. I'd love a companion!
-
 [@sleepyfox](http://www.twitter.com/sleepyfox): Driving from London Bridge area, I'll be leaving about 11am on Thursday and have one spare place in the car. Be aware, I have only a tiny boot/trunk (mx5) so if you're travelling with only hand luggage/daypack you'll be OK but if you've got a hard suitcase you're out of luck. **-- Currently taken by Sergey Shishkin**
 
 [@theNeomatrix369] (http://www.twitter.com/theNeomatrix369): I could use a ride from Central / East London on 19th September or accompany someone via public transport / taxi sharing.
