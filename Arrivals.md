@@ -12,3 +12,4 @@ Philipp Riemer | Plane + Train | Th. afternoon | my plan is to visit Oxford over
 [Teo Danciu](https://twitter.com/teozaurus) | Train | Depart PAD around 1730 | No strict schedule, happy to adapt to share a cab
 [James Lewis](https://twitter.com/getsometoast) | Train | Arrive MIM 14:54 | let me know if you want to share a cab - james.lewis@7digital.com
 [Raphael Ackermann](https://twitter.com/acraphae) | Train | Arrive MIM 17:26 | Depart PAD 3:52
+[Guy Burton](https://twitter.com/guy127917) | Train | Arrive MIM 17:26 | Depart PAD 3:52
