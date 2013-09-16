@@ -2,7 +2,6 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
-Georgina McFadyen | Train | 14.54 Thursday (Moreton-in-Marsh) |
 Carlos Ble [@carlosble](https://twitter.com/carlosble) - (ble DOT jurado AT gmail)        | Train | 13:59 Thursday (Moreton-in-Marsh)| I don't mind waiting 1h in the MIM station to meet Georgina and others. I guess Ivan too.
 Ivan Stepaniuk [@istepaniuk](https://twitter.com/istepaniuk) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 Markus Gärtner | Plane (BHX) | 15:35 Thursday |
