@@ -18,7 +18,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](https://twitter.com/sandromancuso)
 
 ---
 
@@ -38,7 +38,7 @@ Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](h
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast)
+**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
@@ -56,7 +56,7 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
@@ -96,7 +96,7 @@ Its a good way to collaborate and learn from each other - i.e. learn to refactor
 
 Software design is a difficult topic and often (from my experience) ignored or misunderstood by developers. I would like to discuss incremental design and give examples of good and bad design. We can also practice design if you think it's useful, either in separate pairing sessions or in a group activity. 
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
@@ -113,7 +113,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth)
+**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
@@ -148,7 +148,7 @@ I'd like to talk about peoples experiences and opinions on business process mana
 
 This could perhaps be linked with Alex's "Architecture Kata". 
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Alex Bolboaca](http://twitter.com/alexboly)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Alex Bolboaca](http://twitter.com/alexboly), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
@@ -168,7 +168,7 @@ Besides coding, modelling and storing the business objects plays a big role in s
 
 I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
 
-**Interested:** [@cfogelberg](https://twitter.com/cfogelberg)
+**Interested:** [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
