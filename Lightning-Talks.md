@@ -9,3 +9,4 @@ Guy Burton                  | What happens if you tell a whole team to stop deli
 Nicole Rauch                | Craftsman Swaps
 Arturo Herrero              | Command line one-liners
 Andrew Parker               | Correct by design (affordances, immutability, contracts)
+Chris Whitworth             | Naming things is hard but that is no excuse
