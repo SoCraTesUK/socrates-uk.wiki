@@ -1,9 +1,9 @@
 ### Thursday: 
-14:00 people arriving, setup rooms
-17:00 Introductions around the circle
-18:00 Lightning talks
-19:00 Dinner
-20:30 Fishbowl Discussion - come up with questions in smaller groups then move into whole group discussion
+* 14:00 people arriving, setup rooms
+* 17:00 Introductions around the circle
+* 18:00 Lightning talks
+* 19:00 Dinner
+* 20:30 Fishbowl Discussion - come up with questions in smaller groups then move into whole group discussion
 
 ### Friday:CONFERENCE PREPARATION
 07:45-08:45 Breakfast
