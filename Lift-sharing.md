@@ -11,3 +11,8 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 [@theNeomatrix369] (http://www.twitter.com/theNeomatrix369): I could use a ride from Central / East London on 19th September or accompany someone via public transport / taxi sharing.
 
 [@cfogelberg](http://www.twitter.com/cfogelberg): I'll be going by train from Paddington departing 1730 or later. If anyone wants to join me we can save on cab fares at the far end :)
+
+Return Journey
+---
+
+[sshishkin](https://www.twitter.com/sshishkin) will have to be at Heathrow Airport around 17:30. Anyone going back same time?
