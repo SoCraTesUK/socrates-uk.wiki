@@ -3,8 +3,8 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 Georgina McFadyen | Train | 14.54 Thursday (Moreton-in-Marsh) |
-Carlos Ble        | Train | 13:59 Thursday (Moreton-in-Marsh)| I don't mind waiting 1h in the MIM station
-Ivan Stepaniuk | Train | 13:59 Thursday (Moreton-in-Marsh)|
+Carlos Ble [@carlosble](https://twitter.com/carlosble)        | Train | 13:59 Thursday (Moreton-in-Marsh)| I don't mind waiting 1h in the MIM station to meet Georgina and others. I guess Ivan too.
+Ivan Stepaniuk [@istepaniuk](https://twitter.com/istepaniuk) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 Markus Gärtner | Plane (BHX) | 15:35 Thursday |
 Alastair Smith | Car | 13:00 Thursday (Flexible) | I haven't yet had any takers for [lift-sharing](https://github.com/lscc/socrates-uk/wiki/Lift-sharing), so will have 4 spaces in my car for lifts from the station if you're interested.
 Mani Sarkar       | Train | Thursday afternoon | Anyone travelling from London, please let me know (neomatrix369@hotmail.co.uk), also see [lift-sharing](https://github.com/lscc/socrates-uk/wiki/Lift-sharing)!
