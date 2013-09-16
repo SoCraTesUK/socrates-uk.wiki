@@ -2,6 +2,7 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 
 ## TLDR
 
+Bear in mind taxis only take cash guys.
 * **[[Schedule]]:** Rough schedule for the whole weekend
 * **[[Arrivals]]:** share taxi or car in your way to the venue
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
