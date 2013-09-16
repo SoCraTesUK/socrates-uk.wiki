@@ -10,6 +10,7 @@ Bear in mind taxis only take cash guys.
 * **[[Lightning Talks]]:** get your point across in five minutes or less
 * **[[Evening Events]]:** things to do beside drinking until 4am
 * **Travel:** make sure you can get to the conference
+* **[[Departures]]:** share taxi or car in your way back from the conference
 
 ## Step 1: Buddy Up
 
