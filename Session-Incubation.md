@@ -29,7 +29,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky), [Fox](https://twitter.com/sleepyfox)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky), [Fox](https://twitter.com/sleepyfox), [Chris Whitworth](https://twitter.com/cawhitworth)
 
 ---
 
@@ -65,7 +65,7 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
 
-**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast)
+**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitorth)
 
 ---
 
@@ -113,7 +113,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast)
+**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth)
 
 ---
 
