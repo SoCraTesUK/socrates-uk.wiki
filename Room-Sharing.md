@@ -13,6 +13,7 @@ Samir Talwar              | Irene Papakonstantinou
 [Sergey Shishkin](https://github.com/shishkin) | [Philipp Riemer](https://twitter.com/philipp_riemer)
 [Mani Sarkar](https://github.com/neomatrix369) | Raphael Ackermann 
 Luigi Agosti | Andrea Boriero
+Ruben Egiluz | Javier Hernández
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
