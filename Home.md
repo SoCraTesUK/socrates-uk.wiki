@@ -4,7 +4,7 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 
 ### Contacts
 
-* **[[Contact the Organisers]]:** For any problems during your stay, please contact the organisers
+* **[[Contact]]:** For any problems during your stay, please contact the organisers
 
 ### Conference
 
