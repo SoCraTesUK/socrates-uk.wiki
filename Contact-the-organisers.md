@@ -12,4 +12,4 @@
 
 [Samir Talwar](http://twitter.com/SamirTalwar)
 
-[Sandro Mancuso](http://twitter.com/sandromancuso) +44 (0) 7915 068 066
+[Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
