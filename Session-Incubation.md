@@ -96,7 +96,7 @@ Its a good way to collaborate and learn from each other - i.e. learn to refactor
 
 Software design is a difficult topic and often (from my experience) ignored or misunderstood by developers. I would like to discuss incremental design and give examples of good and bad design. We can also practice design if you think it's useful, either in separate pairing sessions or in a group activity. 
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso), [Stephen Smithstone](http://twitter.com/ssmithstone)
 
 ---
 
@@ -128,7 +128,7 @@ At least every other participant will need their laptop setup so that they can e
 
 Perhaps this could set the scene for Alex's [Exploring design alternatives using TDD](https://github.com/lscc/socrates-uk/wiki/Session-Incubation#exploring-design-alternatives-using-tdd)?
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer), [@cfogelberg](https://twitter.com/cfogelberg)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [@cfogelberg](https://twitter.com/cfogelberg), [Stephen Smithstone](http://twitter.com/ssmithstone)
 
 ---
 
@@ -168,7 +168,7 @@ Besides coding, modelling and storing the business objects plays a big role in s
 
 I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
 
-**Interested:** [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](http://twitter.com/sandromancuso), [Stephen Smithstone](http://twitter.com/ssmithstone)
 
 ---
 
@@ -178,7 +178,7 @@ I propose that we pick a code base and refactor it for 2-3 hours, even during mo
 
 In this session I'll be showing some of the techniques I use when dealing with legacy code. I'll take a piece of legacy code, test it until is 100% covered and then refactor it. During the testing and refactoring phases, I'll be focusing on bringing the business language and requirements to life. This session is full of tips and tricks you can start applying immediately. Although the code is in Java, the same principles can be applied in any language. 
 
-**Interested:** 
+**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone)
 
 ---
 
