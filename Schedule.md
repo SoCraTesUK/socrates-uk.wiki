@@ -1,5 +1,5 @@
 ### Thursday: 
-* 14:00 People arriving, setup rooms
+* 14:00 [People arriving](Arrivals), setup rooms
 * 17:00 Introductions around the circle
 * 18:00 Lightning talks
 * 19:00 Dinner
@@ -30,4 +30,4 @@
 * 09:00-12:00 Option 1: walking in countryside or code retreat if rainy weather - mud likely, bring boots!
 * 09:00-12:00 Option 2: hack and tell session
 * 12:00-13:30 Lunch
-* Departures (may need to have board so people can share taxis/cars)
+* [Departures](Departures) (may need to have board so people can share taxis/cars)
