@@ -15,8 +15,3 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 [@regiluze](http://www.twitter.com/regiluze): I'll be going by train from Paddington, departing 15:00 or later.
 
 [@TeamMCS](http://www.twitter.com/teammcs) Strongly considering renting a car departing London Central (Probably old street or Tower Bridge) fairly late in the afternoon ~3pm-5pm TBC
-
-Return Journey
----
-
-[sshishkin](https://www.twitter.com/sshishkin) will have to be at Heathrow Airport around 17:30. Anyone going back same time?
