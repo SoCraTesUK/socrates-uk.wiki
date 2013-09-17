@@ -1,4 +1,4 @@
-# In case of any problems, please contact one of the organisers:
+## In case of any problems, please contact one of the organisers:
 
 > [Carlos Fernandez](http://twitter.com/villademor)
 
