@@ -12,7 +12,7 @@ Samir Talwar              | Irene Papakonstantinou
 [Nicole Rauch](https://twitter.com/nicolerauch) | [Andreas Leidig](https://twitter.com/leiderleider)
 [Sergey Shishkin](https://github.com/shishkin) | [Philipp Riemer](https://twitter.com/philipp_riemer)
 [Mani Sarkar](https://github.com/neomatrix369) | Raphael Ackermann 
-[Luigi Agosti] | [Andrea Boriero]
+Luigi Agosti | Andrea Boriero
 
 Not sure with whom to share? Add yourself to this list and we'll sort you out:
 
