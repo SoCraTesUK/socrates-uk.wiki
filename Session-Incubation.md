@@ -178,7 +178,7 @@ I propose that we pick a code base and refactor it for 2-3 hours, even during mo
 
 In this session I'll be showing some of the techniques I use when dealing with legacy code. I'll take a piece of legacy code, test it until is 100% covered and then refactor it. During the testing and refactoring phases, I'll be focusing on bringing the business language and requirements to life. This session is full of tips and tricks you can start applying immediately. Although the code is in Java, the same principles can be applied in any language. 
 
-**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone)
+**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone), [Philipp](https://twitter.com/philipp_riemer)
 
 ---
 
