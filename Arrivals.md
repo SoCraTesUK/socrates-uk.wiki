@@ -4,7 +4,8 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
     Cotswold Conference Centre Ltd
     Farncombe Estate, Broadway, Worcestershire WR12 7LJ
     0845 230 8580
-    [Google Map](https://maps.google.co.uk/maps?q=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+Broadway,+Worcestershire+WR12+7LJ+%E2%80%8E&hl=en&ie=UTF8&ll=52.040402,-1.834545&spn=0.034528,0.08935&sll=52.041498,-1.828558&sspn=0.008632,0.022337&hq=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+%E2%80%8E&hnear=WR12+7LJ,+United+Kingdom&t=m&z=14)
+    
+[Google Map](https://maps.google.co.uk/maps?q=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+Broadway,+Worcestershire+WR12+7LJ+%E2%80%8E&hl=en&ie=UTF8&ll=52.040402,-1.834545&spn=0.034528,0.08935&sll=52.041498,-1.828558&sspn=0.008632,0.022337&hq=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+%E2%80%8E&hnear=WR12+7LJ,+United+Kingdom&t=m&z=14)
 
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
