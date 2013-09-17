@@ -1,5 +1,10 @@
 ### In case of any problems, please contact one of the organisers:
 
+    Farncombe contact details:
+    Cotswold Conference Centre Ltd
+    Farncombe Estate, Broadway, Worcestershire WR12 7LJ 
+    0845 230 8580
+
 [Carlos Fernandez](http://twitter.com/villademor)
 
 [Emanuele Blanco](http://twitter.com/manub)
@@ -13,8 +18,3 @@
 [Samir Talwar](http://twitter.com/SamirTalwar)
 
 [Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
-
-    Farncombe contact details:
-    Cotswold Conference Centre Ltd
-    Farncombe Estate, Broadway, Worcestershire WR12 7LJ 
-    0845 230 8580
