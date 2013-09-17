@@ -14,7 +14,7 @@ Philipp Riemer | Plane + Train | Th. afternoon | my plan is to visit Oxford over
 [James Lewis](https://twitter.com/getsometoast) | Train | Arrive MIM 14:54 | let me know if you want to share a cab - james.lewis@7digital.com
 [Raphael Ackermann](https://twitter.com/acraphae) | Train | Arrive MIM 15:54 | Depart PAD 14:21
 [Guy Burton](https://twitter.com/guy127917) | Train | Arrive MIM 15:54 | Depart PAD 14:21 | let me know if lift sharing is an option around this time @guy127917)
-[Carlos Fernandez](https://twitter.com/villademor) | Train | Arrive MIM 15:54 | Depart PAD 13:21. I will book a cab with the hotel receptionist and potentially could share with James Lewis, Guy Burton and Mani. I will confirm the booking tomorrow.
+[Carlos Fernandez](https://twitter.com/villademor) | Train | Arrive MIM 14:54 | Depart PAD 13:21. I will book a cab with the hotel receptionist and potentially could share with James Lewis, Guy Burton and Mani. I will confirm the booking tomorrow.
 [Will Thomas](https://twitter.com/willjthomas) | Train | Arrive late afternoon (flexible) | Keen to share a cab if anyone has space. I can time my train to suit others, but can't really leave central London before midday. will@theappbusiness.com
 [Alex Bolboaca](https://twitter.com/alexboly) | Train | Arrive around 4 pm, but flexible | Ordered a cab for 4:30 and would love to share. alex.bolboaca@mozaicworks.com
 [Miles Burton](https://twitter.com/teammcs) | Rental Car | Departing London Bridge 3-5pm | Given the weather is terrible I'm probably going a car. If you want to chip in drop me a DM
