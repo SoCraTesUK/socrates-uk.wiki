@@ -1,7 +1,8 @@
 Are you traveling by train? Maybe sharing car? Taxi is needed from Farncombe to the train station. Maybe people departing at approximately the same time can make groups of four to pick up the taxi.
 
-Name              | Traveling by | Time of arrival     | Comments
+Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 [Carlos Fernandez](https://twitter.com/villademor) | Train | Departing from MIM 16:10 | Arrival to PAD 18:06. The return ticket is an off-peak ticket so we should be able to travel any time really. We can book a cab during the conference.
 [Raphael Ackermann](https://twitter.com/acraphae) | Train | Departing from MIM 15:08 | Arrival to PAD 16:59. Considering taking the train at 12:09 for arriving to PAD at 15:01.
 [Ivan Stepaniuk](https://twitter.com/acraphae) | Train | Departing on Sunday from MIM 10:10 | My flight leaves from Gatwick at 17:15. Unfortunately, I couldn't find a direct train so I have to leave from MIM this early to get to Gatwick via a crazy train-bus(!)-train-tube-train combination. I am open to any other option, lift, sharing a car, etc.
+[Sergey Shishkin](https://www.twitter.com/sshishkin) | | | will have to be at Heathrow Airport around 17:30. Anyone going back same time?
