@@ -1,9 +1,9 @@
 Are you traveling by train? Maybe sharing car? Taxi is needed from the train station to Farncombe. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
 
-    Farncombe contact details:
-    Cotswold Conference Centre Ltd
-    [Farncombe Estate, Broadway, Worcestershire WR12 7LJ][map]
-    0845 230 8580
+> Farncombe contact details:
+> Cotswold Conference Centre Ltd
+> [Farncombe Estate, Broadway, Worcestershire WR12 7LJ][map]
+> 0845 230 8580
     
 [map]: https://maps.google.co.uk/maps?q=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+Broadway,+Worcestershire+WR12+7LJ+%E2%80%8E&hl=en&ie=UTF8&ll=52.040402,-1.834545&spn=0.034528,0.08935&sll=52.041498,-1.828558&sspn=0.008632,0.022337&hq=Cotswold+Conference+Centre+Ltd,+Farncombe+Estate,+%E2%80%8E&hnear=WR12+7LJ,+United+Kingdom&t=m&z=14
 
