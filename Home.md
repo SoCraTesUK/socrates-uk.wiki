@@ -2,7 +2,11 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 
 ## TLDR
 
+### Contacts
+
 * **[[Contact the Organisers]]:** For any problems during your stay, please contact the organisers
+
+### Conference
 
 * **[[Schedule]]:** Rough schedule for the whole weekend
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
