@@ -12,6 +12,9 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 
 [@cfogelberg](http://www.twitter.com/cfogelberg): I'll be going by train from Paddington departing 1730 or later. If anyone wants to join me we can save on cab fares at the far end :)
 
+[@regiluze](http://www.twitter.com/regiluze): I'll be going by train from Paddington, departing 15:00 or later.
+
+
 Return Journey
 ---
 
