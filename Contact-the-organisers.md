@@ -5,6 +5,9 @@
     Farncombe Estate, Broadway, Worcestershire WR12 7LJ 
     0845 230 8580
 
+> Email: [info@socratesuk.org](mailto:info@socratesuk.org)
+> Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
+
 [Carlos Fernandez](http://twitter.com/villademor)
 
 [Emanuele Blanco](http://twitter.com/manub)
