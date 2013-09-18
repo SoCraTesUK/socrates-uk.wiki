@@ -18,8 +18,9 @@ The idea:
  - what mistakes did you make? can you not make any mistakes?
  - check whether result you expected meets reality
  - see how much you can do going as fast as you can
- - see what changes when you do it second, third time
+ - see what is different when you do it second, third time
 - observe [self-serving bias](http://www.psychologytoday.com/blog/in-practice/201301/the-self-serving-bias-definition-research-and-antidotes)
+- this is NOT about getting better at coding (although you might learn something), it's more about self-reflection
 
 **Interested:**
 
