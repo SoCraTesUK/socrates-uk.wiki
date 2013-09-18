@@ -248,7 +248,7 @@ We all love TDD as an approach to discover the design for our code. I've heard i
 
 I would like to add open authentication to our [website] (http://www.co-learning.be) for people to log on with their favorite social network account. I have never worked with this before and instead of looking at youtube videos or scrolling through tutorial blog posts, I am looking for someone to pair up with to help  me set this up in our code base. The language we work in is C# but I'm sure I can translate any "big" language into C# without too much trouble.
 
-**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone)
+**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone) We use OpenID on our [website](http://softwerkskammer.org), contact me [leider](https://twitter.com/leiderleider)
 
 ---
 
