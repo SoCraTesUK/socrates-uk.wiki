@@ -25,3 +25,4 @@ Philipp Riemer | Plane + Train | Th. afternoon | my plan is to visit Oxford over
 [Teo Danciu](https://twitter.com/teozaurus) | Train | Depart PAD around 1730 | No strict schedule, happy to adapt to share a cab
 [Will Thomas](https://twitter.com/willjthomas) | Train | Arrive late afternoon (flexible) | Keen to share a cab if anyone has space. I can time my train to suit others, but can't really leave central London before midday. will@theappbusiness.com
 [Miles Burton](https://twitter.com/teammcs) | Rental Car | Departing London Bridge 3-5pm | Given the weather is terrible I'm probably going a car. If you want to chip in drop me a DM
+[Kostas Skourtis](https://twitter.com/kskourtis) | Train | Departing PAD 17:22 - arriving MiM 18:54 | Will be ordering a cab, let me know if you want to share
