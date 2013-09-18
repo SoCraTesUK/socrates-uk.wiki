@@ -206,6 +206,16 @@ We all love TDD as an approach to discover the design for our code. I've heard i
 *Hosted by [Erik Talboom](https://twitter.com/talboomerik)
 
 I would like to add open authentication to our [website] (http://www.co-learning.be) for people to log on with their favorite social network account. I have never worked with this before and instead of looking at youtube videos or scrolling through tutorial blog posts, I am looking for someone to pair up with to help  me set this up in our code base. The language we work in is C# but I'm sure I can translate any "big" language into C# without too much trouble.
+
+**Interested:** 
+
+---
+
+### Discovering the possibilities of the raspberryPI
+*Hosted by [Erik Talboom](https://twitter.com/talboomerik)
+
+I have two raspberryPIs lying around at my house and haven't really done anything useful with them over the last few months. I am looking for some cool things I can do with them. Have you played around with one and can you share some of your ideas? Let's come together and see how we can stretch our imagination and run some experiments. I'll bring my two PIs and a small keyboard. I hope there will be a screen that we can use to hook them up to.
+
 **Interested:** 
 
 ---
