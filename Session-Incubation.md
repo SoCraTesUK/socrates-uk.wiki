@@ -2,6 +2,29 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Code kata arcade-style
+*Hosted by Dmitry Kandalov (or whoever cares to facilitate)
+
+How to do it:
+- choose a language and simple algorithm/problem you know well (e.g. scala and merge sort)
+- write acceptance test for the algorithm/problem
+- set up a timer for 10 minutes and try to implement solution in one go (just in like in arcade games where you cannot save), where "10 minutes" mean minimum time you think it will take you to finish
+- compile code and run acceptance tests
+- delete code and let your pair give it a try
+
+The idea:
+- explore your limits:
+ - obstacles you find even in well-known language/environment
+ - what mistakes did you make? can you not make any mistakes?
+ - check whether result you expected meets reality
+ - see how much you can do going as fast as you can
+ - see what changes when you do it second, third time
+- observe [self-serving bias](http://www.psychologytoday.com/blog/in-practice/201301/the-self-serving-bias-definition-research-and-antidotes)
+
+**Interested:**
+
+---
+
 ### The Importance of Metrics & Logging
 *Hosted by Whoever cares to facilitate
 
