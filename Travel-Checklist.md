@@ -14,7 +14,7 @@
 
 ## Clothing
 
-  * Rachel Davies, our facilitator, will hopefully be leading a long walk around the Cotswolds on Sunday. If you'd like to take part, bring **rainproof clothing**, in case it starts to pour. England has a habit of doing that.
+  * Rachel Davies, our facilitator, will hopefully be leading a long walk around the Cotswolds on Sunday. If you'd like to take part, bring **rainproof clothing**, in case it starts to pour. England has a habit of doing that. Best to wear boots or shoes that you don't mind getting muddy rather than your favourite pair of trainers, which might get ruined!
   * Your **exercise gear** is very welcome. Some people will no doubt be organising group runs or other events. If you're interested, pack accordingly.
 
 ## What else? 
