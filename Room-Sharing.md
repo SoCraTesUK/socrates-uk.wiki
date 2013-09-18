@@ -1,4 +1,4 @@
-Got a roommate sorted already? Put your names down here:
+### Got a roommate sorted already? Put your names down here:
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
@@ -15,7 +15,8 @@ Samir Talwar              | Irene Papakonstantinou
 Luigi Agosti | Andrea Boriero
 Ruben Egiluz | Javier Hernández
 
-Randomly chosen by us
+
+### Randomly allocated
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
@@ -25,3 +26,4 @@ Thomas Brand | Javier Hernández
 Shivam Gadi | Xavi Rigau
 Frankie Sardo | Antonio Bertucci
 Ruben Eguiluz | James Lewis
+Andrea Weir |
