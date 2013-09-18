@@ -8,7 +8,7 @@
 > Email: [info@socratesuk.org](mailto:info@socratesuk.org)    
 > Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 
-* [Carlos Fernandez](http://twitter.com/villademor)
+* [Carlos Fernandez](http://twitter.com/villademor) - Phone: +44 (0) 7847771601
 * [Emanuele Blanco](http://twitter.com/manub) - Phone: +44 (0) 7547 108828
 * [Goncalo Silva](http://twitter.com/gnorsilva) - Phone: +44 (0) 7790 484 729
 * [Mashooq Badar](http://twitter.com/mashooq)
