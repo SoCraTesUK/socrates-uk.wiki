@@ -260,3 +260,13 @@ I have two raspberryPIs lying around at my house and haven't really done anythin
 **Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)(I never tried it though)
 
 ---
+
+### Start a website for Software Craftsmen and Software Craftsmanship Communities (Scala) ### 
+
+*Hosted by [Sandro Mancuso](https://twitter.com/sandromancuso)
+
+I have this idea to build a single website where Software Craftsmen and Software Craftsmanship Communities around the world could have their profiles. This would make it easy for all of us to communicate and share ideas. I have loads of ideas for features. I would like to do it in Scala but I'm could be convinced to use Ruby as well. If you want to ~~hack~~ craft some Scala (or Ruby), let me know. I don't know much about Ruby thought. 
+
+**Interested:**
+
+---
