@@ -13,6 +13,7 @@ Alastair Smith [@alastairs](https://twitter.com/alastairs) | Car | 15:00 Thursda
 Carlos Ble [@carlosble](https://twitter.com/carlosble) - (ble DOT jurado AT gmail)        | Train | 13:59 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 11:03
 Ivan Stepaniuk [@istepaniuk](https://twitter.com/istepaniuk) | Train | 13:59 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 11:03
 Andrew Parker [@aparker42](https://twitter.com/aparker42) | Train | 13:59 Thursday (Moreton-in-Marsh)|
+Dmitry Kandalov [@dmitrykandalov](https://twitter.com/dmitrykandalov) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 [James Lewis](https://twitter.com/getsometoast) | Train | Arrive MIM 14:54 | let me know if you want to share a cab - james.lewis@7digital.com |
 [Carlos Fernandez](https://twitter.com/villademor) | Train | Arrive MIM 14:54 | Depart PAD 13:21. Cab booked for 15:00 at the station. Sharing with Mani Sarkar and James Lewis|
 Markus Gärtner | Plane (BHX) | 15:35 Thursday |
