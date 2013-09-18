@@ -42,7 +42,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](https://twitter.com/sandromancuso)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](https://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -80,7 +80,7 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -89,7 +89,7 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
 
-**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitorth)
+**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitorth), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -111,7 +111,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox), [@cfogelberg](https://twitter.com/cfogelberg)
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox), [@cfogelberg](https://twitter.com/cfogelberg), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -137,7 +137,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -161,7 +161,7 @@ Perhaps this could set the scene for Alex's [Exploring design alternatives using
 
 We all love code retreats, dojos and katas, but what differentiates the good from the average, and the great? Having spent the last two years running the London Code Dojo I'd like to spend a session gathering patterns that people have found to be really effective and trying to figure out what contexts benefit which patterns so that this information can be shared with the community.
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -202,7 +202,7 @@ I propose that we pick a code base and refactor it for 2-3 hours, even during mo
 
 In this session I'll be showing some of the techniques I use when dealing with legacy code. I'll take a piece of legacy code, test it until is 100% covered and then refactor it. During the testing and refactoring phases, I'll be focusing on bringing the business language and requirements to life. This session is full of tips and tricks you can start applying immediately. Although the code is in Java, the same principles can be applied in any language. 
 
-**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone), [Philipp](https://twitter.com/philipp_riemer)
+**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone), [Philipp](https://twitter.com/philipp_riemer), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -213,7 +213,7 @@ In this session I'll be showing some of the techniques I use when dealing with l
 
 I work for Puppet Labs on the Open Source Puppet configuration management system. Something that I get to see day to day is the struggles that organizations have with managing their applications *completely* and from *end to end*. I'd like to talk about what all of those pieces are that we need to manage, but maybe don't, and what would it take to manage them. I'll kick off the discussion with what I see, but I'd like this to be a brainstorm of what else is not being managed, but should be, and maybe even how it could be.
 
-**Interested:** 
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
 
 ---
 
@@ -240,6 +240,6 @@ I would like to add open authentication to our [website] (http://www.co-learning
 
 I have two raspberryPIs lying around at my house and haven't really done anything useful with them over the last few months. I am looking for some cool things I can do with them. Have you played around with one and can you share some of your ideas? Let's come together and see how we can stretch our imagination and run some experiments. I'll bring my two PIs and a small keyboard. I hope there will be a screen that we can use to hook them up to.
 
-**Interested:** 
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)(I never tried it though)
 
 ---
