@@ -3,10 +3,10 @@
 ## Guiding principles and one law
 
 * _Whoever comes is  the right people_
-* _Whenever it starts is the right time _
+* _Whenever it starts is the right time_
 * _Wherever it happens is the right place_
 * _Whatever happens is the only thing that could have_
-* _When it's over, it's over _
+* _When it's over, it's over_
 
 The "Law of two feet" or "the law of mobility", as follows:
 _If at any time during our time together you find yourself in any situation where you are neither learning nor contributing, use your two feet, go someplace else._
