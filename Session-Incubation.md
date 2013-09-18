@@ -192,3 +192,20 @@ I work for Puppet Labs on the Open Source Puppet configuration management system
 **Interested:** 
 
 ---
+
+### How to combine TDD and DDD/CQRS ?
+*Hosted by [Erik Talboom](https://twitter.com/talboomerik)
+
+We all love TDD as an approach to discover the design for our code. I've heard it mentioned times before: "TDD is good for algorithms but it doesn't add any value in data-driven applications." I would like to discover together with you how we can add value with TDD when you have a very fixed architectural pattern like CQRS. How can we combine these two powerful approaches? Let's find out. I will just be facilitating the discussion on this one, so don't expect me to deliver the silver bullet to you. I'm hoping we can find that one together ;-)
+
+**Interested:** 
+
+---
+
+### Pairing session on OpenID
+*Hosted by [Erik Talboom](https://twitter.com/talboomerik)
+
+I would like to add open authentication to our [website] (http://www.co-learning.be) for people to log on with their favorite social network account. I have never worked with this before and instead of looking at youtube videos or scrolling through tutorial blog posts, I am looking for someone to pair up with to help  me set this up in our code base. The language we work in is C# but I'm sure I can translate any "big" language into C# without too much trouble.
+**Interested:** 
+
+---
