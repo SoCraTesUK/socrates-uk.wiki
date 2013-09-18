@@ -10,7 +10,7 @@
 
 * [Carlos Fernandez](http://twitter.com/villademor)
 * [Emanuele Blanco](http://twitter.com/manub) - Phone: +44 (0) 7547 108828
-* [Goncalo Silva](http://twitter.com/gnorsilva)
+* [Goncalo Silva](http://twitter.com/gnorsilva) - Phone: +44 (0) 7790 484 729
 * [Mashooq Badar](http://twitter.com/mashooq)
 * [Rob Taylor](http://twitter.com/roberttaylor426)
 * [Samir Talwar](http://twitter.com/SamirTalwar)
