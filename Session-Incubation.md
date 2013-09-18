@@ -3,7 +3,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 ## Session Ideas
 
 ### Code kata arcade-style
-*Hosted by Dmitry Kandalov (or whoever cares to facilitate)
+*Hosted by [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎) (or whoever cares to facilitate)
 
 How to do it:
 - choose a language and simple algorithm/problem you know well (e.g. scala and merge sort)
