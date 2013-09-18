@@ -16,7 +16,7 @@ Andrew Parker [@aparker42](https://twitter.com/aparker42) | Train | 13:59 Thursd
 Dmitry Kandalov [@dmitrykandalov](https://twitter.com/dmitrykandalov) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 [James Lewis](https://twitter.com/getsometoast) | Train | Arrive MIM 14:54 | let me know if you want to share a cab - james.lewis@7digital.com |
 [Carlos Fernandez](https://twitter.com/villademor) | Train | Arrive MIM 14:54 | Depart PAD 13:21. Cab booked for 15:00 at the station. Sharing with Mani Sarkar and James Lewis|
-Markus Gärtner | Plane (BHX) | 15:35 Thursday |
+Markus Gärtner | Plane (BHX) | 15:35 Thursday | Taking a cab from the airport.
 [Raphael Ackermann](https://twitter.com/acraphae) | Train | Arrive MIM 15:54 | Depart PAD 14:21|
 [Guy Burton](https://twitter.com/guy127917) | Train | Arrive MIM 15:54 | Depart PAD 14:21 | let me know if lift sharing is an option around this time @guy127917)|
 [Alex Bolboaca](https://twitter.com/alexboly) | Train | Arrive MIM around 4 pm, but flexible | Ordered a cab for 4:30, sharing with Will Thomas and probably Raphael Ackerman. alex.bolboaca@mozaicworks.com |
