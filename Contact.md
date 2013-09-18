@@ -9,7 +9,7 @@
 > Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 
 * [Carlos Fernandez](http://twitter.com/villademor)
-* [Emanuele Blanco](http://twitter.com/manub)
+* [Emanuele Blanco](http://twitter.com/manub) - Phone: +44 (0) 7547 108828
 * [Goncalo Silva](http://twitter.com/gnorsilva)
 * [Mashooq Badar](http://twitter.com/mashooq)
 * [Rob Taylor](http://twitter.com/roberttaylor426)
