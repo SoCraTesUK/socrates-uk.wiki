@@ -13,5 +13,5 @@
 * [Goncalo Silva](http://twitter.com/gnorsilva) - Phone: +44 (0) 7790 484 729
 * [Mashooq Badar](http://twitter.com/mashooq)
 * [Rob Taylor](http://twitter.com/roberttaylor426)
-* [Samir Talwar](http://twitter.com/SamirTalwar)
+* [Samir Talwar](http://twitter.com/SamirTalwar) - Phone: +44 (0) 7980 311 553
 * [Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
