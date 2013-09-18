@@ -25,7 +25,7 @@ I tried it once on my own. It was a lot of fun and way more difficult than I exp
 How to do it:
 - choose a language and simple algorithm/problem you know well (e.g. scala and merge sort)
 - write acceptance test for the algorithm/problem
-- set up a timer for 10 minutes and try to implement solution in one go (just in like in arcade games where you cannot save), where "10 minutes" mean minimum time you think it will take you to finish
+- set up a timer for 10 minutes and try to implement solution in one go (just in like in arcade games in which you cannot save), where "10 minutes" mean minimum time you think it will take you to finish
 - compile code and run acceptance tests
 - delete code and let your pair give it a try
 
