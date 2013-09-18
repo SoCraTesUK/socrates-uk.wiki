@@ -8,3 +8,4 @@ Name              | Traveling by | Time of departure     | Comments
 [Sergey Shishkin](https://www.twitter.com/sshishkin) | | | will have to be at Heathrow Airport around 17:30. Anyone going back same time?
 [@cfogelberg](https://twitter.com/cfogelberg) | | | Leaving from MiM for Paddington, prefer to leave early PM but flexible
 Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at Heathrow before 16:30. Anyone going back same time? Considering the 12:09 train from MiM that gets to LHR at 15:51
+Markus Gärtner [@mgaertne](https://twitter.com/mgaertne) | Plane | Saturday, 07:00 | Need to get to Paris that early in the morning.
