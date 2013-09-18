@@ -239,7 +239,7 @@ I work for Puppet Labs on the Open Source Puppet configuration management system
 
 We all love TDD as an approach to discover the design for our code. I've heard it mentioned times before: "TDD is good for algorithms but it doesn't add any value in data-driven applications." I would like to discover together with you how we can add value with TDD when you have a very fixed architectural pattern like CQRS. How can we combine these two powerful approaches? Let's find out. I will just be facilitating the discussion on this one, so don't expect me to deliver the silver bullet to you. I'm hoping we can find that one together ;-)
 
-**Interested:** 
+**Interested:** [Sandro Mancuso](http://twitter.com/sandromancuso)
 
 ---
 
