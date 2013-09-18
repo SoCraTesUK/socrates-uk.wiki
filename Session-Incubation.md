@@ -2,6 +2,23 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Reverse refactoring kata
+*Hosted by [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎) (or whoever cares to facilitate)
+
+How to do it:
+- take already refactored [gilded rose](https://github.com/sandromancuso/Gilded-Rose-Kata) (or any other small piece of code with good test coverage)
+- refactor it to be as bad as you can make it
+
+The idea:
+- practice equivalent code transformations on their own
+- experience transition from reasonable to unintelligable code (because that's how code often evolves in real life)
+
+I tried it once on my own. It was a lot of fun and way more difficult than I expected. 
+
+**Interested:**
+
+---
+
 ### Code kata arcade-style
 *Hosted by [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎) (or whoever cares to facilitate)
 
