@@ -28,3 +28,4 @@ Philipp Riemer | Plane + Train | Th. afternoon | my plan is to visit Oxford over
 [Miles Burton](https://twitter.com/teammcs) | Rental Car | Departing London Bridge 3-5pm | Given the weather is terrible I'm probably going a car. If you want to chip in drop me a DM
 [Kostas Skourtis](https://twitter.com/kskourtis) | Train | Depart PAD 17:22 - arrive MIM 18:54 | Will be ordering a cab, let me know if you want to share
 Iranga Gamage | Car | Planning to arrive MIM between 5PM - 5.30PM | I'd be arriving a bit late. Will have space for 2 (or 3 with a bit of squeeze) from MIM Station. 07794763972
+[Lilia Kraft](https://twitter.com/lilia_kraft)| Train | Thursday at PAD 18:22 arrive MIM 20:00 | let me know if you want to share a taxi
