@@ -7,4 +7,4 @@ Name              | Traveling by | Time of departure     | Comments
 [Ivan Stepaniuk](https://twitter.com/acraphae) | Train | Departing on Sunday from MIM 10:10 | My flight leaves from Gatwick at 17:15. Unfortunately, I couldn't find a direct train so I have to leave from MIM this early to get to Gatwick via a crazy train-bus(!)-train-tube-train combination. I am open to any other option, lift, sharing a car, etc.
 [Sergey Shishkin](https://www.twitter.com/sshishkin) | | | will have to be at Heathrow Airport around 17:30. Anyone going back same time?
 [@cfogelberg](https://twitter.com/cfogelberg) | | | Leaving from MiM for Paddington, prefer to leave early PM but flexible
-Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at Heathrow before 16:30. Anyone going back same time?
+Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at Heathrow before 16:30. Anyone going back same time? Considering the 12:09 train from MiM that gets to LHR at 15:51
