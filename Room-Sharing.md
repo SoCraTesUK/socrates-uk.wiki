@@ -22,8 +22,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Andrew Parker | Nigel Runnels-Moss
 Guy Burton | Kofi Sarfo
-Thomas Brand | Javier Hernández
+Thomas Brand | James Lewis
 Shivam Gadi | Xavi Rigau
 Frankie Sardo | Antonio Bertucci
-Ruben Eguiluz | James Lewis
 Andrea Weir |
