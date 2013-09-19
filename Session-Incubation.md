@@ -79,7 +79,7 @@ Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](h
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Sandro Mancuso](http://twitter.com/sandromancuso), [Tom Westmacott](https://twitter.com/twestmacott) 
 
 ---
 
@@ -97,7 +97,7 @@ More than a session, this event aims to be a workshop/talk about how to effectiv
 
 Refactoring is one of those things that we do as part of the TDD cycle. However, when it isn't done there it needs to be done somewhere else. I often find myself adding refactoring as a step at other points in my process (code exploration, bug understanding, etc.). I'd like to talk about a few of the places where doing this has gotten me out of trouble. I'd also like to here where others have found refactoring practices to fit in and be valuable.
 
-**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Franziska Sauerwein](https://twitter.com/Singsalad), [Mani](https://twitter.com/theNeomatrix369), [Alex Bolboaca](https://twitter.com/alexboly), [Philipp](https://twitter.com/philipp_riemer), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Westmacott](https://twitter.com/twestmacott) 
 
 ---
 
