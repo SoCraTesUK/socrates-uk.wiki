@@ -48,7 +48,7 @@ The idea:
 
 Metrics and logging are super-important, they tell us a story about the usage of our application and help us identify bottlenecks, capacity issues and edge cases that we would otherwise be unaware of.  Moreover they can be used to inform us of the success of a new feature and can be tied into our definition of done.  I would love to attend a session covering the usage of metrics and logging, some common platforms and case studies.  If anyone is experienced in this area and would like to do a session on metrics please edit this as you see fit.
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit), [@cfogelberg](https://twitter.com/cfogelberg), [Tom Westmacott](https://twitter.com/twestmacott) (I could talk briefly about experience using metrics to test hypotheses about new features)
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox) (though will argue the 'super-important' bit), [@cfogelberg](https://twitter.com/cfogelberg), [Tom Westmacott](https://twitter.com/twestmacott) (I could talk briefly about experience using metrics to test hypotheses about new features), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -59,7 +59,7 @@ Katas are great but we only usually do them at the code level.  I'd like us to s
 
 I just found this btw, some inspiration: http://blogs.tedneward.com/2010/06/17/Architectural+Katas.aspx
 
-**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](https://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Westmacott](https://twitter.com/twestmacott) 
+**Interested:** [James Lewis](https://twitter.com/getsometoast), [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [Alastair Smith](http://twitter.com/alastairs), [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](https://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Westmacott](https://twitter.com/twestmacott), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -70,7 +70,7 @@ One of my interests is how people learn, and particularly how adults can continu
 
 Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](http://www.amazon.co.uk/Apprenticeship-Patterns-Guidance-Craftsman-ebook/dp/B002RMSZ7E/)), I'd like to propose a talk and discussion around the topics of teaching and learning to gather ideas on individuals' learning styles and techniques, and how we can better teach the craft of software development to apprentices, and how we can sensitively and appropriately teach the mindset of craftsmanship to experienced developers too. 
 
-**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky), [Fox](https://twitter.com/sleepyfox), [Chris Whitworth](https://twitter.com/cawhitworth)
+**Interested:** [Mani](https://twitter.com/theNeomatrix369), [Franziska Sauerwein](https://twitter.com/Singsalad), [Alex Bolboaca](https://twitter.com/alexboly), [Steve Tooke](https://twitter.com/tooky), [Fox](https://twitter.com/sleepyfox), [Chris Whitworth](https://twitter.com/cawhitworth), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -79,7 +79,7 @@ Inspired by Ade Oshineye and Dave Hoover's *Apprenticeship Patterns* ([Amazon](h
 
 I'd like to run a session explaining the benefits of lazy evaluation and how it can lead to more beautiful and performant code. It's a functional programming talk, but no knowledge of functional programming is necessary—I'll cover everything in the session. Expect whiteboarding and live-coding. It'll probably be about an hour long, including lots of time for questions and experimentation.
 
-**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Sandro Mancuso](http://twitter.com/sandromancuso), [Tom Westmacott](https://twitter.com/twestmacott) 
+**Interested:** [Emanuele Blanco](https://twitter.com/manub), [Alastair Smith](http://twitter.com/alastairs), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Sandro Mancuso](http://twitter.com/sandromancuso), [Tom Westmacott](https://twitter.com/twestmacott), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -106,7 +106,7 @@ Refactoring is one of those things that we do as part of the TDD cycle. However,
 
 We all want to write better code. But what is better code? The two concepts of Great Code and Clean Code are coming from different directions. While Great Code focuses on using the computational resources in the best way, Clean Code focuses on code that is easy to maintain and to understand. I would like to discuss how to merge both ideas. What is needed to fulfil both approaches? Where do these two strategies interfere each other? We write code for other developers but we write this code to run on machines.
 
-**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitorth), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Alastair Smith](http://twitter.com/alastairs), [Emanuele Blanco](https://twitter.com/manub), [Mani](https://twitter.com/theNeomatrix369), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitorth), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -128,7 +128,7 @@ People can bring their code-bases with their favourite project or work on someth
 
 Its a good way to collaborate and learn from each other - i.e. learn to refactor, review and assess someone else's code, help improve the design of their code, practise TDD, etc...
 
-**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox), [@cfogelberg](https://twitter.com/cfogelberg), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Alex Bolboaca](https://twitter.com/alexboly) (consider that I want to pair with you), [Fox](https://twitter.com/sleepyfox), [@cfogelberg](https://twitter.com/cfogelberg), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -154,7 +154,7 @@ Those who do explore do it informally or with design sketches. TDD is however an
 
 In this talk I will show a few patterns of design exploration using TDD. I’ve discovered them with the teams I helped and during community events, mostly during the 30+ code retreats I’ve facilitated or attended.
 
-**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Fox](https://twitter.com/sleepyfox), [Philipp](https://twitter.com/philipp_riemer), [James Lewis](https://twitter.com/getsometoast), [Chris Whitworth](https://twitter.com/cawhitworth), [Sandro Mancuso](http://twitter.com/sandromancuso), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -169,7 +169,7 @@ At least every other participant will need their laptop setup so that they can e
 
 Perhaps this could set the scene for Alex's [Exploring design alternatives using TDD](https://github.com/lscc/socrates-uk/wiki/Session-Incubation#exploring-design-alternatives-using-tdd)?
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer), [@cfogelberg](https://twitter.com/cfogelberg), [Stephen Smithstone](http://twitter.com/ssmithstone)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [@cfogelberg](https://twitter.com/cfogelberg), [Stephen Smithstone](http://twitter.com/ssmithstone), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -189,7 +189,7 @@ I'd like to talk about peoples experiences and opinions on business process mana
 
 This could perhaps be linked with Alex's "Architecture Kata". 
 
-**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Alex Bolboaca](http://twitter.com/alexboly), [Sandro Mancuso](http://twitter.com/sandromancuso)
+**Interested:** [Philipp](https://twitter.com/philipp_riemer), [Alex Bolboaca](http://twitter.com/alexboly), [Sandro Mancuso](http://twitter.com/sandromancuso), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -198,7 +198,7 @@ This could perhaps be linked with Alex's "Architecture Kata".
 
 Besides coding, modelling and storing the business objects plays a big role in software design. Since the NoSQL movement has been going on for about 10 years, I was wondering how much these kinds of databases (Key-Value, Graph, ...) have been influencing software design decisions and how many of you are still big lovers of the relational models. This will be a discussion session to share experiences and to get a common understanding what kind of databases and concepts exist. In my daily working life, I often realize that there is still some work to do as many people seem to not know more than traditional OracleDB...
 
-**Interested:** [Jan Sauerwein](http://github.com/saja79), [Alex Bolboaca](http://twitter.com/alexboly)
+**Interested:** [Jan Sauerwein](http://github.com/saja79), [Alex Bolboaca](http://twitter.com/alexboly), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -209,7 +209,7 @@ Besides coding, modelling and storing the business objects plays a big role in s
 
 I propose that we pick a code base and refactor it for 2-3 hours, even during more sessions. You don't have to sit through the whole time, but can come and go. Depending on the complexity of the code base, we can try out the Mikado method or just the characterization tests + refactoring techniques.
 
-**Interested:** [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](http://twitter.com/sandromancuso), [Stephen Smithstone](http://twitter.com/ssmithstone)
+**Interested:** [@cfogelberg](https://twitter.com/cfogelberg), [Sandro Mancuso](http://twitter.com/sandromancuso), [Stephen Smithstone](http://twitter.com/ssmithstone), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -219,7 +219,7 @@ I propose that we pick a code base and refactor it for 2-3 hours, even during mo
 
 In this session I'll be showing some of the techniques I use when dealing with legacy code. I'll take a piece of legacy code, test it until is 100% covered and then refactor it. During the testing and refactoring phases, I'll be focusing on bringing the business language and requirements to life. This session is full of tips and tricks you can start applying immediately. Although the code is in Java, the same principles can be applied in any language. 
 
-**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone), [Philipp](https://twitter.com/philipp_riemer), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Stephen Smithstone](http://twitter.com/ssmithstone), [Philipp](https://twitter.com/philipp_riemer), [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -230,7 +230,7 @@ In this session I'll be showing some of the techniques I use when dealing with l
 
 I work for Puppet Labs on the Open Source Puppet configuration management system. Something that I get to see day to day is the struggles that organizations have with managing their applications *completely* and from *end to end*. I'd like to talk about what all of those pieces are that we need to manage, but maybe don't, and what would it take to manage them. I'll kick off the discussion with what I see, but I'd like this to be a brainstorm of what else is not being managed, but should be, and maybe even how it could be.
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov‎), [Tom Brand](https://twitter.com/tom_b025)
 
 ---
 
@@ -267,6 +267,6 @@ I have two raspberryPIs lying around at my house and haven't really done anythin
 
 I have this idea to build a single website where Software Craftsmen and Software Craftsmanship Communities around the world could have their profiles. This would make it easy for all of us to communicate and share ideas. I have loads of ideas for features. I would like to do it in Scala but I'm could be convinced to use Ruby as well. If you want to ~~hack~~ craft some Scala (or Ruby), let me know. I don't know much about Ruby though. 
 
-**Interested:**
+**Interested:[Tom Brand](https://twitter.com/tom_b025)**
 
 ---
