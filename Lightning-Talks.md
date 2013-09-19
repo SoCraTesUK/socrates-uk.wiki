@@ -11,3 +11,4 @@ Arturo Herrero              | Command line one-liners
 Andrew Parker               | Correct by design (affordances, immutability, contracts)
 Chris Whitworth             | Naming things is hard but that is no excuse
 Erik Talboom                | Personal responsibility common knowledge for craftsmen and -women
+Tom Westmacott              | Be committed - how often do you commit?
