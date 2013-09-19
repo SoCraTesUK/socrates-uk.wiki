@@ -271,7 +271,7 @@ I have this idea to build a single website where Software Craftsmen and Software
 
 ---
 ### Leave your IDE at home (Cyberdojo)
-* Hosted by [Georgina Mcfadyen] (https://twitter.com/gemcfadyen)& [Mash Badar](https://twitter.com/mashooq)
+* Hosted by [Georgina Mcfadyen] (https://twitter.com/gemcfadyen) & [Mash Badar](https://twitter.com/mashooq)
 
 Pitt your pair against others on a head-to-head kata using only a web form in any languge of your choice using Cyberdojo.org. We'll have a retrospective in the end comparing you TDD cycles and whether you missed your IDE. 
 
