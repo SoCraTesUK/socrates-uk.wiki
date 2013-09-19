@@ -29,4 +29,4 @@ Philipp Riemer | Plane + Train | Arrive MIM 15:54 | my plan is to visit Oxford o
 [Kostas Skourtis](https://twitter.com/kskourtis) | Train | Depart PAD 17:22 - arrive MIM 18:54 | I have booked a cab for 19:00, contact me if you want to share
 Iranga Gamage | Car | Planning to arrive MIM between 5PM - 5.30PM | I'd be arriving a bit late.  Will have space for 2 (or 3 with a bit of squeeze) from MIM Station. 07794763972. Contact me if you want me to pick up from the station.
 [Lilia Kraft](https://twitter.com/lilia_kraft)| Train | Thursday leaving PAD 18:22 arriving MIM 20:00 | Ordered a taxi for 20:00 Let me know if you want to share 07738686170
-Edvinas Maciulis | Train | Thursday leaving PAD 13:21 arriving MIM 14:54 | Might be getting one or sharing, 07935812419
+Edvinas Maciulis | Train | Thursday leaving PAD 13:21 arriving MIM 14:54 | Will be getting a cab or sharing, 07935812419
