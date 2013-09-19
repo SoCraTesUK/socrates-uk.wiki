@@ -10,8 +10,8 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 Alastair Smith [@alastairs](https://twitter.com/alastairs) | Car | 15:00 Thursday (somewhat flexible) | **My car is now full.**
-Carlos Ble [@carlosble](https://twitter.com/carlosble) - (ble DOT jurado AT gmail)        | Train | 13:59 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 11:03
-Ivan Stepaniuk [@istepaniuk](https://twitter.com/istepaniuk) | Train | 13:59 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 11:03
+Carlos Ble [@carlosble](https://twitter.com/carlosble) - (ble DOT jurado AT gmail)        | Train | 14:54 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 12:03
+Ivan Stepaniuk [@istepaniuk](https://twitter.com/istepaniuk) | Train | 14:54 Thursday (Moreton-in-Marsh)| Depart Gatwick Airport, 12:03
 Andrew Parker [@aparker42](https://twitter.com/aparker42) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 Dmitry Kandalov [@dmitrykandalov](https://twitter.com/dmitrykandalov) | Train | 13:59 Thursday (Moreton-in-Marsh)|
 [James Lewis](https://twitter.com/getsometoast) | Train | Arrive MIM 14:54 | let me know if you want to share a cab - james.lewis@7digital.com |
