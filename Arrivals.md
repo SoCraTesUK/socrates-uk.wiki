@@ -30,3 +30,4 @@ Iranga Gamage | Car | Planning to arrive MIM between 5PM - 5.30PM | I'd be arriv
 [Lilia Kraft](https://twitter.com/lilia_kraft)| Train | Thursday leaving PAD 18:22 arriving MIM 20:00 | Ordered a taxi for 20:00 Let me know if you want to share 07738686170
 Edvinas Maciulis | Train | Thursday leaving PAD 13:21 arriving MIM 14:54 | Will be getting a cab or sharing, 07935812419
 [Tom Brand](https://twitter.com/tom_b025)| Trian | Thursday leaving PAD 1922 arriving MIM 2100 | Ordered a taxi for 2100 from MIM, 07771515429 if you want to share. |
+[Igor Latyshev](https://twitter.com/IgorLatyshev)| Train | Friday leaving PAD 1822 arriving MIM 2000 | Ordered a taxi for 2000 from MIM. |
