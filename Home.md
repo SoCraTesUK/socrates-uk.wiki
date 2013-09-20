@@ -14,6 +14,10 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 * **[[Lightning Talks]]:** get your point across in five minutes or less
 * **[[Evening Events]]:** things to do beside drinking until 4am
 
+### Session Results
+
+* **[[Information Radiators]]** lead by Sergey
+
 ### Travel
 
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
