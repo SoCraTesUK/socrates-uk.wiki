@@ -1,1 +1,1 @@
-https://github.com/ssmithstone/socrats_uk_scala_testing/blob/master/src/test/scala/example/SimpleTest.scala
+https://github.com/ssmithstone/socrats_uk_scala_testing
