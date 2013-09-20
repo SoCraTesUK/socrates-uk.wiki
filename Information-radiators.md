@@ -1,4 +1,8 @@
-People who were at the session please add your notes here.
+People who were at the session please add your notes here. In particular, please extend the table below with usages of contextual information and the expected actions upon this information:
+
+| Event | Relevant Information | Expected Actions | Notes |
+|-------|----------------------|------------------|-------|
+| Broken CI build | Build job, commit(s), author(s) | Everyone pay attention, offer help, fix the build | |
 
 Sergey made these notes on the flipchart:
 
