@@ -2,11 +2,11 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from Farncombe to 
 
 Link to Moreton-in-Marsh to Paddington trains from tomorrow 10am: http://ojp.nationalrail.co.uk/service/timesandfares/MIM/PAD/tomorrow/1000/dep. Basically, in case internet is slow:
 
-10:11 - 12:54 (bus from Hanborough to Oxford)
-12:09 - 15:01 (bus from Hanborough to Oxford)
-13:13 - 16:10 normal service
-15:08 - 16:59 normal service
-16:10 - 18:06 normal service
+* 10:11 - 12:54 (bus from Hanborough to Oxford)
+* 12:09 - 15:01 (bus from Hanborough to Oxford)
+* 13:13 - 16:10 normal service
+* 15:08 - 16:59 normal service
+* 16:10 - 18:06 normal service
 
 Whoever goes to Heathrow you have either Heathrow Express or Heathrow Connect (cheaper) to get to Heathrow from Paddington in 15-25 minutes.
 
