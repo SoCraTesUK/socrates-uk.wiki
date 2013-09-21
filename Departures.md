@@ -9,3 +9,4 @@ Name              | Traveling by | Time of departure     | Comments
 [@cfogelberg](https://twitter.com/cfogelberg) | | | Leaving from MiM for Paddington, prefer to leave early PM but flexible
 Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at Heathrow before 16:30. Anyone going back same time? Considering the 12:09 train from MiM that gets to LHR at 15:51
 Markus Gärtner [@mgaertne](https://twitter.com/mgaertne) | Plane | Saturday, 07:00 | Need to get to Paris that early in the morning.
+Emanuele Blanco [@manub](https://twitter.com/manub) | Train | Saturday, 15:15 | I'm getting the train from MIM at 15:45. I booked a cab from reception at 15:15, there should be 1 or 2 spaces left.
