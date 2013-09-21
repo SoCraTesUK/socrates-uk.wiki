@@ -7,7 +7,7 @@ Franziska Sauerwein         | How to improve meetings: old hints and new tricks
 Alastair Smith              | The decline of the IDE?
 Guy Burton                  | What happens if you tell a whole team to stop delivering features and "improve software quality" for a whole year?
 Nicole Rauch                | Craftsman Swaps
-Arturo Herrero              | Command line one-liners
+Arturo Herrero              | Command line one-liners http://git.io/6RFwRA
 Andrew Parker               | Correct by design (affordances, immutability, contracts)
 Chris Whitworth             | Naming things is hard but that is no excuse
 Erik Talboom                | Personal responsibility common knowledge for craftsmen and -women
