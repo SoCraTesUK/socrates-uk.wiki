@@ -25,3 +25,4 @@ Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at H
 Markus Gärtner [@mgaertne](https://twitter.com/mgaertne) | Plane | Saturday, 07:00 | Need to get to Paris that early in the morning.
 Emanuele Blanco [@manub](https://twitter.com/manub) | Train | Saturday, 15:15 | I'm getting the train from MIM at 15:45. I booked a cab from reception at 15:15, there should be 1 or 2 spaces left.
 Guy Burton [@guy127917](https://twitter.com/guy127917) | Train | Sunday tbc | Would like to share a cab, open to suggestions |
+Mani [@theNeomatrix369](https://twitter.com/theNeomatrix369) | Train | Saturday, 15:15 | I'd like to get the train from MIM at 15:45. Happy to travel with anyone who has an empty space. |
