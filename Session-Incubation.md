@@ -276,3 +276,7 @@ I have this idea to build a single website where Software Craftsmen and Software
 Pitt your pair against others on a head-to-head kata using only a web form in any languge of your choice using Cyberdojo.org. We'll have a retrospective in the end comparing you TDD cycles and whether you missed your IDE. 
 
 ---
+
+### Legacy Code Refactoring
+* Andreas Leidig (leider) / Nicole Rauch (NicoleRauch)
+See materials here: https://github.com/NicoleRauch/RefactoringLegacyCode
