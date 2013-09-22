@@ -19,6 +19,10 @@ Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki t
 * **[[Information Radiators]]** lead by Sergey
 * **[[Legacy Code Refactoring]]** by Nicole & Andreas
 
+### Sharing Stuff
+
+* [[Links and Mentions]]
+
 ### Travel
 
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
