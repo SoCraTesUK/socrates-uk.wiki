@@ -24,6 +24,6 @@ Name              | Traveling by | Time of departure     | Comments
 Guillermo [@ggalmazor](https://twitter.com/ggalmazor) | | | Will have to be at Heathrow before 16:30. Anyone going back same time? Considering the 12:09 train from MiM that gets to LHR at 15:51
 Markus Gärtner [@mgaertne](https://twitter.com/mgaertne) | Plane | Saturday, 07:00 | Need to get to Paris that early in the morning.
 Emanuele Blanco [@manub](https://twitter.com/manub) | Train | Saturday, 15:15 | I'm getting the train from MIM at 15:45. I booked a cab from reception at 15:15, there should be 1 or 2 spaces left.
-Guy Burton [@guy127917](https://twitter.com/guy127917) | Train | Sunday tbc | Would like to share a cab, open to suggestions <- joins Philipp |
-Philipp [@philipp_riemer](https://twitter.com/philipp_riemer) | Train | Sunday 13:45 | Booked a taxi for 13:45 and would love to share. With Guy, ___ and ___ (add your name here) |
+Guy Burton [@guy127917](https://twitter.com/guy127917) | Train | Sunday tbc | Would like to share a cab, open to suggestions |
+Philipp [@philipp_riemer](https://twitter.com/philipp_riemer) | Train | Sunday 13:45 | Booked a taxi for 13:45 and would love to share. |
 Mani [@theNeomatrix369](https://twitter.com/theNeomatrix369) | Train | Sunday after 15:00 | I'd like to get the train from MIM after 15:00. Happy to travel with anyone who has an empty space. |
