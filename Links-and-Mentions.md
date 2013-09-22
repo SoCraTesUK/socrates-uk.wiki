@@ -7,3 +7,4 @@
 
 * Richard Hickey: Simple vs Easy
 * Yan Minsky: Effective ML
+* Alastair Smith: Teaching and Learning Software Development ([slides](http://www.slideshare.net/alastairs/teaching-and-learning-software-developmet))
