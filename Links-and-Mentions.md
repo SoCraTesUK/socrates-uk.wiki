@@ -1,6 +1,7 @@
 ### Links
 
 * [Euler Problems](http://projecteuler.net) - interesting mathematical problems, good for practicing functional programming
+* [Cyber Dojo]{http://cyber-dojo.com/} - for practising coding without your IDE
 
 
 ### Talks
