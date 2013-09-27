@@ -2,6 +2,7 @@
 
 * [Euler Problems](http://projecteuler.net) - interesting mathematical problems, good for practicing functional programming
 * [Cyber Dojo](http://cyber-dojo.com/) - for practising coding without your IDE
+* [Personal responsibility process] (http://www.christopheravery.com/responsibility-process) - for more information about how you can use this process for your own benefit and that of others
 
 
 ### Talks
