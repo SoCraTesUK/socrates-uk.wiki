@@ -8,8 +8,8 @@
 
 ### Talks
 
-* Richard Hickey: Simple vs Easy
-* Yan Minsky: Effective ML
+* Richard Hickey: Simple vs Easy -- did you mean this one: [Simple Made Easy](http://www.infoq.com/presentations/Simple-Made-Easy)?
+* Yaron Minsky: [Effective ML](http://vimeo.com/14313378)
 
 ### Session resources
 * Alastair Smith: Teaching and Learning Software Development ([slides](http://www.slideshare.net/alastairs/teaching-and-learning-software-developmet))
