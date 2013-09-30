@@ -13,6 +13,7 @@
 
 ### Session resources
 * Alastair Smith: Teaching and Learning Software Development ([slides](http://www.slideshare.net/alastairs/teaching-and-learning-software-developmet))
+* Mani Sarkar: [SoCraTes UK 2013] (http://neomatrix369.wordpress.com/2013/09/27/socrates-uk-2013-my-experiences/) - The "Refactoring TDD habits" session captured in a blog post.
 
 ### Blog posts
 * Alastair Smith: [SoCraTes UK 2013](http://codebork.com/2013/09/25/socrates-uk-2013.html). A bit of a brain dump of my experiences at SoCraTes this year.
