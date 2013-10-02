@@ -17,3 +17,4 @@
 
 ### Blog posts
 * Alastair Smith: [SoCraTes UK 2013](http://codebork.com/2013/09/25/socrates-uk-2013.html). A bit of a brain dump of my experiences at SoCraTes this year.
+* Alex Bolboaca: [Raising the Bar At SoCraTes UK](http://www.mozaicworks.com/blog/raising-the-bar-at-socrates-uk/). My take on Software Craftsmanship and a brief description of interesting events from the conference.
