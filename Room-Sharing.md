@@ -10,6 +10,8 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Your Name | Another cool person
 
+---
+
 #### Previous Editions
 
 **[[2013-Room-Sharing]]**
