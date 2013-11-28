@@ -1,4 +1,4 @@
-Organisation for SoCraTes UK 2013 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 ## TLDR
 
@@ -47,7 +47,7 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2013 starts at **5pm** on **Thursday 19th September**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+SoCraTes UK 2014 starts at **5pm** on **Thursday 12th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
 
 TODO what is the best time to leave conference?
 
