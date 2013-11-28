@@ -16,7 +16,7 @@ Please organise your cabs and lift sharings guys to avoid missing trains and so 
 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
-__[Your Name](https://twitter.com/yourname)__ | __e.g:Train__ | __e.g:Departing from MIM at 15:08 | Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available.__ 
+_[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from MIM at 15:08_ | _e.g:Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available._
 
 ## Previous Editions
 
