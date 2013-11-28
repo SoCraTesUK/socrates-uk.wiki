@@ -13,3 +13,9 @@ Chris Whitworth             | Naming things is hard but that is no excuse
 Erik Talboom                | Personal responsibility common knowledge for craftsmen and -women
 Tom Westmacott              | Be committed - how often do you commit?
 Dmitry Kandalov             | Code history mining (e.g. http://dkandalov.github.io/code-history-mining/junit.html)
+
+---
+
+#### Previous Editions
+
+**[[2013 Lighting Talks]]**
