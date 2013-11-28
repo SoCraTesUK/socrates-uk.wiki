@@ -27,3 +27,7 @@ Emanuele Blanco [@manub](https://twitter.com/manub) | Train | Saturday, 15:15 | 
 Guy Burton [@guy127917](https://twitter.com/guy127917) | Train | Sunday tbc | Would like to share a cab, open to suggestions |
 Philipp [@philipp_riemer](https://twitter.com/philipp_riemer) | Train | Sunday 13:45 | Booked a taxi for 13:45 and would love to share. |
 Mani [@theNeomatrix369](https://twitter.com/theNeomatrix369) | Train | Sunday after 15:00 | I'd like to get the train from MIM after 15:00. Happy to travel with anyone who has an empty space. |
+
+## Previous Editions
+
+**[[2013-Departures]]
