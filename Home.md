@@ -16,8 +16,8 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 
 ### Session Results
 
-* **[[Information Radiators]]** lead by Sergey
-* **[[Legacy Code Refactoring]]** by Nicole & Andreas
+* **[[2013 Information Radiators]]** lead by Sergey
+* **[[2013 Legacy Code Refactoring]]** by Nicole & Andreas
 
 ### Sharing Stuff
 
