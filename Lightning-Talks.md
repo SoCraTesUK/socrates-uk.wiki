@@ -1,4 +1,4 @@
-On the evening of Thursday 19th September 2013, we'll host a series of lightning talks to kick off SoCraTes UK 2013. If you're interested, get your name down and a title or a very brief description (if it's longer than a tweet, it's too long) of what you'd like to speak about.
+On the evening of Thursday 12th June 2014, we'll host a series of lightning talks to kick off SoCraTes UK. If you're interested, get your name down and a title or a very brief description (if it's longer than a tweet, it's too long) of what you'd like to speak about.
 
 Name                        | Title
 ----------------------------|--------------------------------------------------
