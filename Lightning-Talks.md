@@ -8,4 +8,4 @@ Your Name         | Some cool stuff
 
 #### Previous Editions
 
-**[[2013-Lighting-Talks]]**
+**[[2013-Lightning-Talks]]**
