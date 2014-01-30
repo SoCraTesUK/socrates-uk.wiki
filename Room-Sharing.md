@@ -2,7 +2,7 @@
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-[Your Name](https://twitter.com/yourname)            | Another cool person
+[Jérôme Avoustin](https://twitter.com/jeromeavoustin)            | [Antoine Vernois](https://twitter.com/avernois)
 
 ### Randomly allocated
 
