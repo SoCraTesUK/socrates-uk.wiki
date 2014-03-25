@@ -6,7 +6,7 @@ Room Member 1             | Room Member 2
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Brad Jacques              | Matteo Bonin
+[Brad Jacques](http://www.meetup.com/london-software-craftsmanship/members/9047803/)              | [Matteo Bonin](http://www.meetup.com/london-software-craftsmanship/members/90581652/)
 
 ### Randomly allocated
 
