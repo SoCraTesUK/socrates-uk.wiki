@@ -13,7 +13,7 @@ _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ |
 _Dan Kendall [@danstuken](https://twitter.com/danstuken)_ | _car_ | _Easy, early afternoon?_ | _driving from Worcester/Malvern happy to give ppl lift from Worcester/Malvern or Hereford stations_
 Nicole Rauch [@nicolerauch](https://twitter.com/nicolerauch) | plane | Thursday, Heathrow (no time fixed yet) | Is there any chance that somebody could pick me up or travel with me by train & share a cab? 
 [Brad Jacques](http://www.meetup.com/london-software-craftsmanship/members/9047803/), [Matteo Bonin](http://www.meetup.com/london-software-craftsmanship/members/90581652/) | car | Thursday evening after work | We will be hiring a car from somewhere in central London and returning on Sunday. Happy to include 2 more people if we can agree when/where etc
-Carlos Ble [@carlosble](https://twitter.com/carlosble) | plane | Thursday, landing at 5pm in Gatwick Airport | If it's not too late, I'll share the car with Brad & Matteo 
+Carlos Ble [@carlosble](https://twitter.com/carlosble) | plane | Thursday, landing at 5pm in Gatwick Airport | If it's not too late, I'd be happy to share the car with Brad & Matteo 
     
 ---
     
