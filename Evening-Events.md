@@ -2,6 +2,10 @@ So, what do you want to do to relax and have a good time with other software cra
 
 ---
 
+On Saturday evening, England is playing Italy for the Football World Cup. It would be great to watch the match together - I hope I can get some other people supporting Italy :) [@manub](http://twitter.com/manub)
+
+---
+
 #### Previous Editions
 
 **[[2013-Evening-Events]]**
