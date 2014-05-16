@@ -14,15 +14,6 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 * **[[Lightning Talks]]:** get your point across in five minutes or less
 * **[[Evening Events]]:** things to do beside drinking until 4am
 
-### Session Results
-
-* **[[2013 Information Radiators]]** lead by Sergey
-* **[[2013 Legacy Code Refactoring]]** by Nicole & Andreas
-
-### Sharing Stuff
-
-* **[[2013 Links and Mentions]]**
-
 ### Travel
 
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
@@ -56,3 +47,20 @@ If you want to share a lift to the conference, take a look [[here|Lift Sharing]]
 ## Step 5: Enjoy the conference
 
 We can't wait to see you there.
+
+## Last Year
+
+### Conference
+
+* **[[2013-Session-Incubation]]**
+* **[[2013-Lightning-Talks]]**
+* **[[2013-Evening-Events]]**
+
+### Session Results
+
+* **[[2013 Information Radiators]]**, lead by Sergey
+* **[[2013 Legacy Code Refactoring]]**, by Nicole and Andreas
+
+### Sharing
+
+* **[[2013 Links and Mentions]]**
