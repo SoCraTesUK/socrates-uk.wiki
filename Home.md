@@ -8,7 +8,8 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 
 ### Conference
 
-* **[[Schedule]]:** Rough schedule for the whole weekend
+* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[[Schedule]]:** rough schedule for the whole weekend
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
 * **[[Session Incubation]]:** come up with cool ideas for the conference
 * **[[Lightning Talks]]:** get your point across in five minutes or less
