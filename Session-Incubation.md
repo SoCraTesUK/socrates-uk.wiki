@@ -50,4 +50,8 @@ Some of the topics I can talk about include:
 
 Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available, otherwise there is nothing to analysis and its all hand waving.
 
+**Interested:** No one yet
+
+---
+
 **[[2013-Session-Incubation]]**
