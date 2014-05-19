@@ -26,4 +26,28 @@ This hour-long is going to be part talk, part discussion and part workshop on ho
 
 ---
 
+### Empirical Software Engineering
+
+*Hosted by [Derek Jones](http://www.knosof.co.uk)*
+
+I am [working on a book](http://shape-of-code.coding-guidelines.com/2012/06/22/background-to-my-book-project-empirical-software-engineering-with-r/) and am interested in talking about the material.  The intent is to talk about the software engineering consequences of the results, not the statistics used to do the analysis of the data or the [R language](http://www.r-project.org/) used to write the code that does the analysis.
+
+If you have some software related data you would like analysed, and are happy to share with everybody, please bring it.  The data/code I use is available from the above links and I will probably bring some more.
+
+Some of the topics I can talk about include:
+
+* Code growth over time, i.e., number of lines of code in a project
+
+* economic analysis of investing in creating maintainable code (you are not going to want to hear this)
+
+* fault lifetime, how long do faults last
+
+* benchmarking, how modern hardware/software makes the results very unreliable
+
+* developer performance correlates with source code occurrences, i.e., the more often developers have to do a code related activity the better they are likely to be at it
+
+* empirical software engineering is only about 10 years old and there is little to be lost burning all published research on the topic up until a few years ago.
+
+Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available, otherwise there is nothing to analysis and its all hand waving.
+
 **[[2013-Session-Incubation]]**
