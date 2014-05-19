@@ -12,6 +12,8 @@
 * super-sticky post-its
 * whiteboard markers
 * permanent markers
+* notepads
+* pens
 
 ### Miscellaneous:
 
