@@ -22,7 +22,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This hour-long is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** No one yet
+**Interested:** [alastairs](https://twitter.com/alastairs)
 
 ---
 
@@ -50,7 +50,7 @@ Some of the topics I can talk about include:
 
 Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available, otherwise there is nothing to analysis and its all hand waving.
 
-**Interested:** No one yet
+**Interested:** [alastairs](https://twitter.com/alastairs)
 
 ---
 
