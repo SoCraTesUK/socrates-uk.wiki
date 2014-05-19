@@ -40,15 +40,15 @@ Some of the topics I can talk about include:
 
 * economic analysis of investing in creating maintainable code (you are not going to want to hear this)
 
-* fault lifetime, how long do faults last
+* fault lifetime, how long do faults last?
 
 * benchmarking, how modern hardware/software makes the results very unreliable
 
 * developer performance correlates with source code occurrences, i.e., the more often developers have to do a code related activity the better they are likely to be at it
 
-* empirical software engineering is only about 10 years old and there is little to be lost burning all published research on the topic up until a few years ago.
+* empirical software engineering is only around 10 years old and there is little to be lost in burning all published research on the topic up until a few years ago.
 
-Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available, otherwise there is nothing to analysis and its all hand waving.
+Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available (I might be able to point to existing data I know about), otherwise there is nothing to analysis and its all hand waving.
 
 **Interested:** [alastairs](https://twitter.com/alastairs)
 
