@@ -15,6 +15,10 @@
 * [ ] notepads
 * [ ] pens
 
+### Branding:
+
+* [ ] SoCraTes UK 2014 laptop stickers
+
 ### Miscellaneous:
 
 * [ ] stickers for name badges
