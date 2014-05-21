@@ -12,8 +12,8 @@
 * [ ] super-sticky post-its
 * [ ] whiteboard markers
 * [ ] permanent markers
-* [ ] notepads
-* [ ] pens
+* [x] notepads
+* [x] pens
 
 ### Branding:
 
