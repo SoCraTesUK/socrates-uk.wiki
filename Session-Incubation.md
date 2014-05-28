@@ -34,7 +34,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This hour-long is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** [alastairs](https://twitter.com/alastairs)
+**Interested:** [alastairs](https://twitter.com/alastairs), [NicoleRauch](https://twitter.com/NicoleRauch)
 
 ---
 
