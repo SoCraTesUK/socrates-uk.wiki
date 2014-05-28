@@ -9,6 +9,18 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 In this session we will be working on some amazing things. And talking a lot. You should be there.
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+---
+
+### Brain Cycles and efficiency (how we spend our time and what can we do to improve?) 
+
+*Hosted by [Gianfranco Alongi](github.com/Gianfrancoalongi)*
+
+When we work on a problem, we spend our precious cognitive cycle time on different things.
+Looking at the screen, thinking, typing, etc. This is an attempt at a break down with discussions on how these cycles are distributed and what can affect them.
+Are we better of by learning to touch type? What about typing speed?
+Language mastery? What cycle time does an improvement hit?
+
+**Interested:** 
 
 ---
 
