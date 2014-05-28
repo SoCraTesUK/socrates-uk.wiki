@@ -13,7 +13,7 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 * [Rob Taylor](http://twitter.com/roberttaylor426) - Phone +44 (0) 7943789136
 * [Samir Talwar](http://twitter.com/SamirTalwar) - Phone: +44 (0) 7980 311 553
 * [Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
-* [Chris Jeffery](http://twitter.com/) - Phone: +44 (0) 7445252133
+* [Chris Jeffery](http://twitter.com/Chris_Jeffery) - Phone: +44 (0) 7445252133
 
 ### Venue contact details:
 
