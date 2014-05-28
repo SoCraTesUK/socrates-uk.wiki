@@ -13,6 +13,7 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 * [Rob Taylor](http://twitter.com/roberttaylor426) - Phone +44 (0) 7943789136
 * [Samir Talwar](http://twitter.com/SamirTalwar) - Phone: +44 (0) 7980 311 553
 * [Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
+* [Chris Jeffery](http://twitter.com/) - Phone: +44 (0) 7445252133
 
 ### Venue contact details:
 
@@ -20,3 +21,6 @@ Cotswold Conference Centre Ltd<br/>
 Farncombe Estate, Broadway, Worcestershire WR12 7LJ<br/>
 Phone: 0845 230 8580<br/>
 [Webpage](http://farncombeconferencecentre.com/venue/)
+
+#### Previous Editions
+**[[2013-Contact]]**
