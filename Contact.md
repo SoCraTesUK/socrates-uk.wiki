@@ -9,7 +9,7 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 * [Emanuele Blanco](http://twitter.com/manub) - Phone: +44 (0) 7547 108828
 * [Goncalo Silva](http://twitter.com/gnorsilva) - Phone: +44 (0) 7790 484 729
 * [Mashooq Badar](http://twitter.com/mashooq) - Phone: +44 (0) 7787 290 531
-* [Rachel Davies](http://twitter.com/rachelcdavies) - Phone +44 (0) 7951 168 408 -- I'll be facilitating Open Space
+* [Rachel Davies](http://twitter.com/rachelcdavies) - Phone +44 (0) 7964 915 353 -- I'll be facilitating Open Space
 * [Rob Taylor](http://twitter.com/roberttaylor426) - Phone +44 (0) 7943789136
 * [Samir Talwar](http://twitter.com/SamirTalwar) - Phone: +44 (0) 7980 311 553
 * [Sandro Mancuso](http://twitter.com/sandromancuso) - Phone: +44 (0) 7915 068 066
