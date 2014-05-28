@@ -13,6 +13,7 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
 * **[[Session Incubation]]:** come up with cool ideas for the conference
 * **[[Lightning Talks]]:** get your point across in five minutes or less
+* **[[Fishbowl Discussion]]:** propose topics for our evening discussion
 * **[[Evening Events]]:** things to do beside drinking until 4am
 
 ### Travel
