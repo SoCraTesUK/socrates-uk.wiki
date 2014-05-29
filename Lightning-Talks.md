@@ -3,6 +3,7 @@ On the evening of Thursday 12th June 2014, we'll host a series of lightning talk
 Name                        | Title
 ----------------------------|--------------------------------------------------
 Your Name         | Some cool stuff
+[Nicole Rauch](http://twitter.com/NicoleRauch) | After [SoCraTes](http://socratesuk.org) is before [SoCraTes](http://www.socrates-conference.de) :-)
 
 ---
 
