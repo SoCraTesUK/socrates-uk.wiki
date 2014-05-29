@@ -21,7 +21,7 @@ I will be running a (partly hands-on) session on this at SPA, and I'd like to pr
 
 The session will consist of a number of largely independent testing topics, and so we can pick and choose which topics we want to look into at SoCraTes.
 
-**Interested:**
+**Interested:** [Jérôme](https://twitter.com/aprettycoolperson), definitely :)
 
 ---
 
