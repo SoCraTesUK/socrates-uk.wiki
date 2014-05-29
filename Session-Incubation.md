@@ -12,6 +12,19 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### (Advanced?) Testing techniques for Node.js 
+
+*Hosted by [Nicole Rauch](https://twitter.com/NicoleRauch)*
+
+In our [Node.js project](https://github.com/softwerkskammer/Agora), we've come up with a number of interesting ways to test stuff that we haven't seen anywhere yet (or we were too stupid to find it).
+I will be running a (partly hands-on) session on this at SPA, and I'd like to practise and get feedback :-)
+
+The session will consist of a number of largely independent testing topics, and so we can pick and choose which topics we want to look into at SoCraTes.
+
+**Interested:**
+
+---
+
 ### Brain Cycles and efficiency (how we spend our time and what can we do to improve?) 
 
 *Hosted by [Gianfranco Alongi](github.com/Gianfrancoalongi)*
@@ -35,7 +48,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This hour-long is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [NicoleRauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
 ---
 
