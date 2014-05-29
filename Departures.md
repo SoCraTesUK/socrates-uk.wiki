@@ -9,6 +9,7 @@ Please organise your cabs and lift sharings guys to avoid missing trains and so 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from MIM at 15:08_ | _e.g:Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available._
+[Jérôme Avoustin](https://twitter.com/jeromeavoustin) | train | Moreton-and-Marsh, Saturday at 18h45 | I'll take the train from Moreton-and-Marsh on Saturday, at 18h45. I'd like to share a cab from the venue to the station. Just let me know ;)
 
 ---
 
