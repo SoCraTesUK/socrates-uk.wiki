@@ -12,6 +12,27 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Play with Context Free Art
+
+*Hosted by [Dmitry Kandalov](https://twitter.com/dmitrykandalov)*
+
+Some time ago at software crafstmanship round table someone mentioned [Context Free Art](http://www.contextfreeart.org/) project.
+Basically, this is a standalone program with DSL for creating images like [this](http://www.contextfreeart.org/gallery/view.php?id=859),
+[this](http://www.contextfreeart.org/gallery/view.php?id=1841) or [this](http://www.contextfreeart.org/gallery/view.php?id=2967).
+The DSL is based on context free grammar and is quite functional and concise.
+It is particularly good for creating recursive images but there are no restrictions.
+(For language overview see this [table of contents](https://gist.github.com/dkandalov/10779638)).
+
+In this session I could show context free art basics, techniques to understand examples from gallery
+and because it's all quite simple, you could try and create something yourself.
+
+(I'm not context free expert, more like [advanced beginner](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition).
+If you know context free art, please come over! :))
+
+**Interested:**
+
+---
+
 ### (Advanced?) Testing techniques for Node.js 
 
 *Hosted by [Nicole Rauch](https://twitter.com/NicoleRauch)*
