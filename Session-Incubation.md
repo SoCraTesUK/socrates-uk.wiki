@@ -34,7 +34,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery)
 
 ---
 
@@ -76,7 +76,7 @@ Some of the topics I can talk about include:
 
 Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available (I might be able to point to existing data I know about), otherwise there is nothing to analysis and its all hand waving.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
 ---
 
