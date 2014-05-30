@@ -11,7 +11,7 @@ Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Moreton-in-Marsh)_ | _e.g:No strict schedule, happy to adapt to share a cab_
 Dan Kendall [@danstuken](https://twitter.com/danstuken) | car | Thursday flexible on time of day | driving from Worcester/Malvern happy to give ppl lift from Worcester/Malvern or Hereford stations
-[@Chris_Jeffery](https://twitter.com/chris_jeffery) | Bicycle | 107 miles after 06:00 | **Who wants to cycle with me from London?** 
+[@Chris_Jeffery](https://twitter.com/chris_jeffery) | Bicycle | Thursday, 107 miles after 06:00 | **Who wants to cycle with me from London?** 
 Nicole Rauch [@nicolerauch](https://twitter.com/nicolerauch) | plane | Thursday, Heathrow (wheels down 12:40 Terminal 1) | Is there any chance that somebody could pick me up or travel with me by train & share a cab? Train would be 13:48 from Heathrow, 14:21 from Paddington, arriving 15:54 in Moreton-in-Marsh. _You might like to check out Heathrow (coach) -> Reading (train) -> Moreton-in-Marsh_
 [Brad Jacques](http://www.meetup.com/london-software-craftsmanship/members/9047803/), [Matteo Bonin](http://www.meetup.com/london-software-craftsmanship/members/90581652/) | car | Thursday evening after work | We will be hiring a car from somewhere in central London and returning on Sunday. Happy to include 2 more people if we can agree when/where etc
 Carlos Ble [@carlosble](https://twitter.com/carlosble) | car | I'll be in London from Wednesday | I'd like to share a car and get to the venue early on Thursday
