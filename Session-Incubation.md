@@ -131,4 +131,18 @@ This is a 2.5 hour session I co-presented with Mike Hill (sorry - he won't be at
 
 ---
 
+### Refactoring Golf
+
+*Hosted by [Ivan Moore](http://puttingtheteaintoteam.blogspot.co.uk/)*
+
+The idea is to share refactoring tricks with an element of competition. We’ll give people a starting point of some (Java) code that needs refactoring, and an endpoint of the code after refactoring (the point is emphatically NOT to criticise our choice of endpoint).
+
+People then have to get from start to finish with as few refactoring moves as possible. There will be penalties for unsafe moves (that don’t preserve the code’s behaviour). The lowest score will then present to the group, then we’ll try another challenge.
+
+This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry - neither will be at SoCraTes) at [Software Craftsmanship 2010](http://sc2010subs.wordpress.com/2010/08/13/refactoring-golf-dave-cleal-ivan-moore/) and elsewhere.
+
+**Interested:** none
+
+---
+
 **[[2013-Session-Incubation]]**
