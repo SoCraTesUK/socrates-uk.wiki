@@ -119,4 +119,16 @@ The session will consist loosely of the following
 
 ---
 
+### Replacing inheritance with composition
+
+*Hosted by [Ivan Moore](http://puttingtheteaintoteam.blogspot.co.uk/)*
+
+Inheritance is one of the defining characteristics of object-oriented programming. However, overuse of inheritance makes code more difficult to understand, limits how it can be reused and leads to a muddling of concerns. This workshop takes some (Java) code from an Open Source project and leads participants through replacing an inheritance hierarchy in it with composition. Participants will see that it is easy enough to do and leads to improved code. This will encourage participants to replace inheritance with composition in their own code bases, leading to improved code and more tea breaks.
+
+This is a 2.5 hour session I co-presented with Mike Hill (sorry - he won't be at SoCraTes) at [SPA 2013](http://www.spaconference.org/spa2013/sessions/session504.html) and [Software Craftsmanship 2013](http://www.eventbrite.co.uk/e/software-craftsmanship-2013-tickets-7667276029).
+
+**Interested:** none
+
+---
+
 **[[2013-Session-Incubation]]**
