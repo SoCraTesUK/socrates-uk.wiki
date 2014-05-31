@@ -67,7 +67,7 @@ Strings suck. They don't give you any information about what you can and can't d
 
 So let's stop using them. And when we have to, we'll make sure they can't just float around anywhere.
 
-This hour-long is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
+This session is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
 **Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
