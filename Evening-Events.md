@@ -4,6 +4,8 @@ So, what do you want to do to relax and have a good time with other software cra
 
 On Saturday evening, England is playing Italy for the Football World Cup. It would be great to watch the match together - I hope I can get some other people supporting Italy :) [@manub](http://twitter.com/manub)
 
+I'll definitely be watching the football! [Brad](http://www.meetup.com/london-software-craftsmanship/members/9047803/)
+
 ---
 
 #### Previous Editions
