@@ -101,4 +101,22 @@ Please add any topics that interest you.  The only restriction I place on a topi
 
 ---
 
+### Scrum in the Enterprise 
+
+*Hosted by [Brad Jacques](http://www.meetup.com/london-software-craftsmanship/members/9047803/)*
+
+An hour long session doing a deep dive into my experiences in using [Scrum](http://en.wikipedia.org/wiki/Scrum_(software_development)) within an Investment bank working within a team working to fixed mandatory release dates, and a using a team working in separate locations.
+
+The session will consist loosely of the following
+* Defining the team structure and release processes in a typical Enterprise
+* Presentation of a Scrum process I have used
+* What works well in Scrum
+* What sucks in Scrum
+* Does Scrum-Ban fix this? (Scrum + Kanban)
+* Q&A Discussion
+
+**Interested:** none
+
+---
+
 **[[2013-Session-Incubation]]**
