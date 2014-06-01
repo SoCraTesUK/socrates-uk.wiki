@@ -5,14 +5,14 @@ Room Member 1             | Room Member 2
 [Jérôme Avoustin](https://twitter.com/jeromeavoustin)            | [Antoine Vernois](https://twitter.com/avernois)
 [Brad Jacques](http://www.meetup.com/london-software-craftsmanship/members/9047803/)              | [Matteo Bonin](http://www.meetup.com/london-software-craftsmanship/members/90581652/)
 [Carlos Blé](https://twitter.com/carlosble) | [Nicole Rauch](https://twitter.com/nicolerauch)
-
+[Gianfranco Alongi](http://www.github.com/gianfrancoalongi/) | [Sebastian Larsson](https://twitter.com/00Zeb)
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-[Gianfranco Alongi](http://www.github.com/gianfrancoalongi/) | 
+
 
 ---
 
