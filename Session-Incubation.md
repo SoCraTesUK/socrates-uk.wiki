@@ -141,7 +141,7 @@ People then have to get from start to finish with as few refactoring moves as po
 
 This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry - neither will be at SoCraTes) at [Software Craftsmanship 2010](http://sc2010subs.wordpress.com/2010/08/13/refactoring-golf-dave-cleal-ivan-moore/) and elsewhere.
 
-**Interested:** none
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
 ---
 
@@ -151,7 +151,7 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
 
-**Interested:** none
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
 ---
 
