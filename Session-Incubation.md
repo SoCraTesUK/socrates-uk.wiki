@@ -145,4 +145,14 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 ---
 
+### Refactoring via the Mikado Method
+
+*Hosted by [Alastair Smith](https://twitter.com/alastairs)*
+
+I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
+
+**Interested:** none
+
+---
+
 **[[2013-Session-Incubation]]**
