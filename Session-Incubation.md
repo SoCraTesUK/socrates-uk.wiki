@@ -12,6 +12,17 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Resources for practicing your craft
+
+*Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
+
+A common way for developers to practice their coding skills is to do programming tasks at work. While on-the-job training is a good thing, it is not always suitable for trying out new technologies or software practices (TDD, design patterns, etc). The connected world that we live in today have given us a lot more of learning resources and opportunities.
+
+In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
+
+**Interested:**
+
+---
 ### Play with Context Free Art
 
 *Hosted by [Dmitry Kandalov](https://twitter.com/dmitrykandalov)*
