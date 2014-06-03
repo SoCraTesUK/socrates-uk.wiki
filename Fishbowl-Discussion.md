@@ -4,6 +4,7 @@ Put your idea at the top of the following list, separated by horizontal bars (us
 
 ## Discussion Topic Ideas
 
+---
 Is TDD dead? (No longer an example)
 
 Well, DHH did declare it so. Maybe we could watch, discuss the related video series and come up with further discussion points.
