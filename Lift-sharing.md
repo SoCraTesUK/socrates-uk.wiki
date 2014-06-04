@@ -2,4 +2,4 @@ If you'd like to share a lift to SocratesUK, leave your details (incl. contact d
 
 ***
 
-I will be going from Manchester to Socrates with my car, so I can pick up anyone around the city. [Twitter](https://twitter.com/khanser)
+[Ruben Diaz](https://twitter.com/khanser): I will be going from Manchester to Socrates with my car, so I can pick up anyone around the city. 
