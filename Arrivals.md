@@ -18,6 +18,7 @@ Nicole Rauch [@nicolerauch](https://twitter.com/nicolerauch) | plane | Thursday,
 [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/), [Dmitry Kandalov](https://twitter.com/dmitrykandalov) | car | Thursday evening | driving from Stoke Newington (Hackney/Islington-ish) in north london, probably via M25/M40, happy to pick anyone up from vaguely on that [route] (https://www.google.com/maps/dir/Stoke+Newington,+London,+UK/WR12+7LJ,+UK/@51.6464458,-0.354231,11z/data=!4m19!4m18!1m10!1m1!1s0x48761c638e4f7f49:0x20182b20743dbc19!2m2!1d-0.07937!2d51.5596758!3m4!1m2!1d-0.0906516!2d51.6895147!3s0x487621e331a27855:0xdd435151b297bee3!1m5!1m1!1s0x4870d8db3d61410d:0xf4fecddd2a05c791!2m2!1d-1.8345525!2d52.0404279!3e0).
 Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | train | Thursday, around 16:00 | I'll take the train from Paddington at 14:21, and I'd like to share a taxi from Moreton-and-Marsh to the venue. Just let me know ;)
 Franziska Sauwein [@singsalad](https://twitter.com/singsalad) | rental car | Thursday afternoon | leaving 11:30-12:00 from Birmingham Airport
+[Ruben Diaz](https://twitter.com/khanser)  | car | Thursday morning | leaving in the morning from Manchester
 ---
     
 
