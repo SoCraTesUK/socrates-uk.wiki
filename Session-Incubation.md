@@ -20,7 +20,7 @@ A common way for developers to practice their coding skills is to do programming
 
 In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
 
-**Interested:**
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 ### Play with Context Free Art
@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 
@@ -108,7 +108,7 @@ Some of the topics I can talk about include:
 
 Please add any topics that interest you.  The only restriction I place on a topic is that empirical data has to be publicly available (I might be able to point to existing data I know about), otherwise there is nothing to analysis and its all hand waving.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 
@@ -126,7 +126,7 @@ The session will consist loosely of the following
 * Does Scrum-Ban fix this? (Scrum + Kanban)
 * Q&A Discussion
 
-**Interested:** none
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 
@@ -162,7 +162,7 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 
