@@ -134,7 +134,7 @@ The session will consist loosely of the following
 
 ### Replacing inheritance with composition
 
-*Hosted by [Ivan Moore](http://puttingtheteaintoteam.blogspot.co.uk/)*
+*Hosted by [Ivan Moore](http://puttingtheteaintoteam.blogspot.co.uk/) and [Samir Talwar](https://twitter.com/SamirTalwar)*
 
 Inheritance is one of the defining characteristics of object-oriented programming. However, overuse of inheritance makes code more difficult to understand, limits how it can be reused and leads to a muddling of concerns. This workshop takes some (Java) code from an Open Source project and leads participants through replacing an inheritance hierarchy in it with composition. Participants will see that it is easy enough to do and leads to improved code. This will encourage participants to replace inheritance with composition in their own code bases, leading to improved code and more tea breaks.
 
