@@ -40,7 +40,7 @@ and because it's all quite simple, you could try and create something yourself.
 (I'm not context free expert, more like [advanced beginner](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition).
 If you know context free art, please come over! :))
 
-**Interested:**
+**Interested:** [Chris Whitworth](http://twitter.com/cawhitworth)
 
 ---
 
@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth)
 
 ---
 
@@ -80,7 +80,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This session is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Whitworth](http://twitter.com/cawhitworth)
 
 ---
 
@@ -162,7 +162,19 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth)
+
+---
+
+### Building things is hard (apparently)
+
+*Hosted by [Chris Whitworth](http://twitter.com/cawhitworth)*
+
+"So, yeah, you'll to check out the repo into a path that has no spaces in its name; then you'll need to manually copy these libraries into this subfolder. To build it, you have to manually build the 32- and 64-bit versions of this library first, register that with the OS using this script, then build the UI. Sometimes that fails, though, but rebuilding it a couple more times usually fixes it. What? No, you can't build the installer locally, that depends on the build server magic."
+
+A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. What can we do about it?
+
+**Interested:**
 
 ---
 
