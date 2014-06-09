@@ -174,7 +174,7 @@ I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/0
 
 "So, yeah, you'll to check out the repo into a path that has no spaces in its name; then you'll need to manually copy these libraries into this subfolder. To build it, you have to manually build the 32- and 64-bit versions of this library first, register that with the OS using this script, then build the UI. Sometimes that fails, though, but rebuilding it a couple more times usually fixes it. What? No, you can't build the installer locally, that depends on the build server magic."
 
-A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. What can we do about it?
+A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. Let's have a talk about what to do about it - share your pain, share ways to make it better.
 
 **Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch)
 
