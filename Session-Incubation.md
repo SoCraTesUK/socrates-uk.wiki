@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk)
 
 ---
 
@@ -93,6 +93,8 @@ I am [working on a book](http://shape-of-code.coding-guidelines.com/2012/06/22/b
 If you have some software related data you would like analysed, and are happy to share with everybody, please bring it.  The data/code I use is available from the above links and I will probably bring some more.
 
 Some of the topics I can talk about include:
+
++ Introduction to analysing software engineering data
 
 * Code growth over time, i.e., number of lines of code in a project
 
