@@ -12,4 +12,8 @@ Well, DHH did declare it so. Maybe we could watch, discuss the related video ser
 For more information, have a look at Martin Fowler's summary:
 http://martinfowler.com/articles/is-tdd-dead/
 
+(it's maybe also interesting to consider this in light of Steve Freeman's "TDD - that's not what we meant" talk, too - http://vimeo.com/83960706)
+
+
 ---
+
