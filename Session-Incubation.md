@@ -176,7 +176,7 @@ I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/0
 
 A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. What can we do about it?
 
-**Interested:**
+**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch)
 
 ---
 
