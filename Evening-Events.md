@@ -9,6 +9,7 @@ I'll definitely be watching the football! [Brad](http://www.meetup.com/london-so
 I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
 
 Also, any Hearthstone players about? - [Chris Whitworth](http://twitter.com/cawhitworth)
+
 ---
 
 #### Previous Editions
