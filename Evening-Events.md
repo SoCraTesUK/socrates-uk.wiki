@@ -6,6 +6,9 @@ On Saturday evening, England is playing Italy for the Football World Cup. It wou
 
 I'll definitely be watching the football! [Brad](http://www.meetup.com/london-software-craftsmanship/members/9047803/)
 
+I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
+
+Also, any Hearthstone players about? - [Chris Whitworth](http://twitter.com/cawhitworth)
 ---
 
 #### Previous Editions
