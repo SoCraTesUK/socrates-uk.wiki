@@ -16,7 +16,7 @@ Put your name down, either on your own or next to someone else.
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [Nic Infante](http://www.meetup.com/london-software-craftsmanship/members/3770891/) |
-
+[Amélie Cornélis](http://www.meetup.com/Cambridge-Software-Craftsmanship/members/13468694/) |
 ---
 
 #### Previous Editions
