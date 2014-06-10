@@ -6,7 +6,7 @@ Your Name         | Some cool stuff
 [Nicole Rauch](http://twitter.com/NicoleRauch) | After [SoCraTes](http://socratesuk.org) is before [SoCraTes](http://www.socrates-conference.de) :-)
 [Franziska Sauerwein](http://twitter.com/Singsalad) | http://lafable.com/ The only scalable agile framework you will ever <a name="cfml"><a/>
 [Kev McCabe](http://twitter.com/bigmadkev) | CFML is a grandad of web but it's still here and worth looking at
-[Chris Whitworth](http://twitter.com/cawhitworth) | Best Practise Isn't
+[Chris Whitworth](http://twitter.com/cawhitworth) | Is Best Practise Not?
 ---
 
 #### Previous Editions
