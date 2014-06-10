@@ -192,4 +192,22 @@ After an online chat via Twitter Nicole & Kev came up with a JS Framework Stando
 
 ---
 
+
+<a name="UsingHumanResources"></a>
+### Discussion: How to use _human resources_ most effectively?
+
+*Hosted by [Stefan Hoth](https://twitter.com/stefanhoth)*
+
+_The title is a play on the derogative term used by many corporations for your colleagues._
+
+In our effort to create better software we came up with a lot of concepts that try to incorporate more conversations and "the wisdom of the crowd" into our daily work schedule. The problem with techniques like pair programming, Scrum, code reviews or spontaneous huddles is that you are not only using your time but your colleague(s) time as well in order to finish your tasks. While it's recognized to yield better results **in general** it might not help in **your particular case** yet it blocks your colleague(s) to finish their tasks.
+
+This means each developer is (or should be?) constantly in a limbo between doing the task alone, pairing with someone or discussing the possible solutions to the problem in a bigger group - always on the brink of "wasting" your colleagues work time but value them most effectively.
+
+In this session we will share our approaches and experiences regarding this topic. How do you work? Is there a golden rule? What are the best practices?
+
+**Interested:** ?
+
+---
+
 **[[2013-Session-Incubation]]**
