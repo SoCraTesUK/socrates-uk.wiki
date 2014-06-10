@@ -8,6 +8,7 @@ Room Member 1             | Room Member 2
 [Gianfranco Alongi](http://www.github.com/gianfrancoalongi/) | [Sebastian Larsson](https://twitter.com/00Zeb)
 [Franziska Sauerwein](https://twitter.com/singsalad) | [Jan Sauerwein](http://blog.jsauerwein.de/)
 [Ruben Diaz](https://twitter.com/khanser) | [Ramon Antunez](https://twitter.com/nelk42)
+[Volker Leck](https://twitter.com/devisnik) | [Stefan Hoth](https://twitter.com/stefanhoth)
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
