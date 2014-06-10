@@ -21,7 +21,7 @@ Franziska Sauwein ](
 [Ruben Diaz](
 Kev McCabe ](https://twitter.com/bigmadkev) | train | Thursday, 1pm or 2pm | Getting either PAD 11:20/MIM 12:54 or PAD 12:21/MIM 13:59 I'd like to share a taxi from Moreton-and-Marsh
 Oscar Duignan <> | train | Thursday 2pm | I'm arriving at Moreton on the 13:59 train from paddington! Do we need to book a taxi in advance or can we just as easily arrange on the day with whoever is there at the same time?
-[Ramon Antunez](https://twitter.com/nelk42) | train | Thursday 2pm | I'll be taking the PAD 12:21/ MIM 13:59 Train and attempt to share a taxi with Franziska Sauwein AND/OR with Oscar Duignan if I manage to get in touch with them :)
+Ramon Antunez (https://twitter.com/nelk42) | train | Thursday 2pm | I'll be taking the PAD 12:21/ MIM 13:59 Train and attempt to share a taxi with Franziska Sauwein AND/OR with Oscar Duignan if I manage to get in touch with them :)
 ---
     
 
