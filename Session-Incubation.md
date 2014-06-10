@@ -210,4 +210,13 @@ In this session we will share our approaches and experiences regarding this topi
 
 ---
 
+### Mindful development
+
+*Hosted by [Guy Burton](http://twitter.com/guy127917)*
+
+An experimental hands on session exploring meditation and how it can potentially be interesting or useful to us as developers. I don't want to give too much away about exact format, but expect some gentle guided meditation (no sitting on the floor or chanting or anything like that) and pair programming (using TDD of course!).
+
+**Interested:** ?
+
+---
 **[[2013-Session-Incubation]]**
