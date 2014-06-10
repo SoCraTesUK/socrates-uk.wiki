@@ -9,7 +9,7 @@ Your Name         | Some cool stuff
 [Chris Whitworth](http://twitter.com/cawhitworth) | Is Best Practise Not?
 [Guy Burton](http://twitter.com/guy127917) | Test Driven Life
 [Derek Jones](http://www.knosof.co.uk) | Relationship that must be met for a refactoring to be cost effective
-[Dmitry Kandalov](https://twitter.com/dmitrykandalov) | Behavioral economics in programming
+[Dmitry Kandalov](https://twitter.com/dmitrykandalov) | Behavioural economics in programming
 ---
 
 #### Previous Editions
