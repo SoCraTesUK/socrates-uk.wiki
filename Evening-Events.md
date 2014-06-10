@@ -10,6 +10,7 @@ I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitwo
 
 Also, any Hearthstone players about? - [Chris Whitworth](http://twitter.com/cawhitworth)
 
+Any Go players, or anyone wanting to learn? [Derek Jones](http://www.knosof.co.uk)
 ---
 
 #### Previous Editions
