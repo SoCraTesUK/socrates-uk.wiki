@@ -53,7 +53,7 @@ I will be running a (partly hands-on) session on this at SPA, and I'd like to pr
 
 The session will consist of a number of largely independent testing topics, and so we can pick and choose which topics we want to look into at SoCraTes.
 
-**Interested:** [Jérôme](https://twitter.com/aprettycoolperson), definitely :)
+**Interested:** [Jérôme](https://twitter.com/aprettycoolperson), definitely :), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
@@ -80,7 +80,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This session is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Whitworth](http://twitter.com/cawhitworth)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
@@ -128,7 +128,7 @@ The session will consist loosely of the following
 * Does Scrum-Ban fix this? (Scrum + Kanban)
 * Q&A Discussion
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
@@ -164,7 +164,7 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
@@ -176,7 +176,7 @@ I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/0
 
 A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. Let's have a talk about what to do about it - share your pain, share ways to make it better.
 
-**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
+**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 
