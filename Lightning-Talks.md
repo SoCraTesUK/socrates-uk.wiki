@@ -8,6 +8,7 @@ Your Name         | Some cool stuff
 [Kev McCabe](http://twitter.com/bigmadkev) | CFML is a grandad of web but it's still here and worth looking at
 [Chris Whitworth](http://twitter.com/cawhitworth) | Is Best Practise Not?
 [Guy Burton](http://twitter.com/guy127917) | Test Driven Life
+[Derek Jones](http://www.knosof.co.uk) | Relationship that must be met for a refactoring to be cost effective
 ---
 
 #### Previous Editions
