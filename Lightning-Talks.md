@@ -4,7 +4,7 @@ Name                        | Title
 ----------------------------|--------------------------------------------------
 Your Name         | Some cool stuff
 [Nicole Rauch](http://twitter.com/NicoleRauch) | After [SoCraTes](http://socratesuk.org) is before [SoCraTes](http://www.socrates-conference.de) :-)
-
+[Franziska Sauerwein](http://twitter.com/Singsalad) | http://lafable.com/ The only scalable agile framework you will ever need
 ---
 
 #### Previous Editions
