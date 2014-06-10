@@ -20,6 +20,7 @@ Jérôme Avoustin [@jeromeavoustin](https://twitter.com/jeromeavoustin) | train 
 Franziska Sauwein [@singsalad](https://twitter.com/singsalad) | rental car | Thursday afternoon | leaving 11:30-12:00 from Birmingham Airport
 [Ruben Diaz](https://twitter.com/khanser)  | car | Thursday morning | leaving in the morning from Manchester
 Kev McCabe [@bigmadkev](https://twitter.com/bigmadkev) | train | Thursday, 1pm or 2pm | Getting either PAD 11:20/MIM 12:54 or PAD 12:21/MIM 13:59 I'd like to share a taxi from Moreton-and-Marsh
+Oscar Duignan <oscarduignan@gmail.com> | train | Thursday 2pm | I'm arriving at Moreton on the 13:59 train from paddington! Do we need to book a taxi in advance or can we just as easily arrange on the day with whoever is there at the same time?
 ---
     
 
