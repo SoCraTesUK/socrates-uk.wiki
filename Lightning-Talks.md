@@ -7,6 +7,7 @@ Your Name         | Some cool stuff
 [Franziska Sauerwein](http://twitter.com/Singsalad) | http://lafable.com/ The only scalable agile framework you will ever <a name="cfml"><a/>
 [Kev McCabe](http://twitter.com/bigmadkev) | CFML is a grandad of web but it's still here and worth looking at
 [Chris Whitworth](http://twitter.com/cawhitworth) | Is Best Practise Not?
+[Guy Burton](http://twitter.com/guy127917) | Test Driven Life
 ---
 
 #### Previous Editions
