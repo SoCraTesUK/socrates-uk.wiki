@@ -180,11 +180,13 @@ A semi-dormant project I worked on last year took a full three person-weeks just
 
 ---
 
-### Ember.js? 
+### ~~Ember.js?~~ Ember / Angular / Backbone / Any other JS Framework Standoff? 
 
-*Hosted by [Nicole Rauch](https://twitter.com/NicoleRauch)*
+*Hosted by [Nicole Rauch](https://twitter.com/NicoleRauch) & [Kev McCabe](https://twitter.com/bigmadkev)*
 
-I am just about to learn some Ember.js. So far, I have no clue about it whatsoever, not even of its underlying frameworks (like handlebars). I'd like to integrate it into an existing project of mine, replacing just one page (to start with). Would anybody be interested in walking the first steps together with me?
+~~I am just about to learn some Ember.js. So far, I have no clue about it whatsoever, not even of its underlying frameworks (like handlebars). I'd like to integrate it into an existing project of mine, replacing just one page (to start with). Would anybody be interested in walking the first steps together with me?~~
+
+After an online chat via Twitter Nicole & Kev came up with a JS Framework Standoff. Let's learn one of the many frameworks out there in pairs to build the same application. Then re-group to discuss out findings during the session. This may end up being a 2-3 hour session, or a mini do-jo?
 
 **Interested:** 
 
