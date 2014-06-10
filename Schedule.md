@@ -1,25 +1,24 @@
 Tentative Schedule
 --------------------------
 
-### Thursday: 
+### Thursday (starts at 5:00pm)
   - [People arriving](Arrivals), setup rooms
   - Intro (with stand-up starts)
   - Logistics
-  - Thanks for sponsors
   - Lightning talks
   - Dinner
   - Bar
 
-### Friday:
+### Friday (starts at 9:00am)
   - Opening
   - Session proposals
   - Unconference
-  - Lunch
+  - ???: Lunch
   - Unconference
   - Dinner
   - Fishbowl
 
-### Saturday:
+### Saturday (starts at 9:00am)
   - Session proposals
   - Unconference
   - Lunch
@@ -28,7 +27,7 @@ Tentative Schedule
   - Dinner
   - Closing
 
-### Sunday:
+### Sunday
   - Walk OR bar-coding
   - Lunch
   - [Departures](Departures) (may need to have board so people can share taxis/cars)
