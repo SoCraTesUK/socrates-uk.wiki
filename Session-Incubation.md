@@ -20,7 +20,7 @@ A common way for developers to practice their coding skills is to do programming
 
 In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42)
 
 ---
 ### Play with Context Free Art
