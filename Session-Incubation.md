@@ -20,7 +20,7 @@ A common way for developers to practice their coding skills is to do programming
 
 In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis)
 
 ---
 ### Play with Context Free Art
@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk), [Ramon Antunez](https://twitter.com/nelk42)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis)
 
 ---
 
@@ -128,7 +128,7 @@ The session will consist loosely of the following
 * Does Scrum-Ban fix this? (Scrum + Kanban)
 * Q&A Discussion
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis)
 
 ---
 
@@ -176,7 +176,7 @@ I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/0
 
 A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. Let's have a talk about what to do about it - share your pain, share ways to make it better.
 
-**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Ramon Antunez](https://twitter.com/nelk42)
+**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis)
 
 ---
 
@@ -188,7 +188,7 @@ A semi-dormant project I worked on last year took a full three person-weeks just
 
 After an online chat via Twitter Nicole & Kev came up with a JS Framework Standoff. Let's learn one of the many frameworks out there in pairs to build the same application. Then re-group to discuss our findings during the session. This may end up being a 2-3 hour session, or a mini do-jo?
 
-**Interested:** 
+**Interested:** [Amélie](https://twitter.com/AmelieCornelis) {rusty at JS}
 
 ---
 
@@ -206,7 +206,7 @@ This means each developer is (or should be?) constantly in a limbo between doing
 
 In this session we will share our approaches and experiences regarding this topic. How do you work? Is there a golden rule? What are the best practices?
 
-**Interested:** ?
+**Interested:** [Amélie](https://twitter.com/AmelieCornelis)
 
 ---
 
