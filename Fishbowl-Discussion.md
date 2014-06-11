@@ -24,3 +24,7 @@ What role should higher level languages and DSLs play for software craftspeople 
 What is good software design?
 
 ---
+
+The state of European & UK Software craftsmanship
+
+---
