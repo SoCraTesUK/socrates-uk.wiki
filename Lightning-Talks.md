@@ -11,7 +11,7 @@ Your Name         | Some cool stuff
 [Derek Jones](http://www.knosof.co.uk) | Relationship that must be met for a refactoring to be cost effective
 [Dmitry Kandalov](https://twitter.com/dmitrykandalov) | Behavioural economics in programming
 [Alex Bolboaca](https://twitter.com/alexboly) | The pyramid of developer skillets
-[Steve Tooke](https://twitter.com/tooky) | Cargo Culting Considered Harmful Considered Harmful
+[Steve Tooke](https://twitter.com/tooky) | Permission to Cargo Cult
 ---
 
 #### Previous Editions
