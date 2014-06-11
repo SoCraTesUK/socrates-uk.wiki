@@ -17,6 +17,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [Nic Infante](http://www.meetup.com/london-software-craftsmanship/members/3770891/) |
 [Amélie Cornélis](http://www.meetup.com/Cambridge-Software-Craftsmanship/members/13468694/) |
+[Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/) |
 ---
 
 #### Previous Editions
