@@ -230,6 +230,7 @@ In this session, we will explore fundamental questions:
 
 * what is software design?
 * what is good software design?
+* what is the use of software design?
 
 and do hands-on practice on software design.
 
