@@ -25,6 +25,6 @@ What is good software design?
 
 ---
 
-The state of European & UK Software craftsmanship
+Professional behavior for a software developer
 
 ---
