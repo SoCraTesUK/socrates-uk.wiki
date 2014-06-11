@@ -269,7 +269,7 @@ please come talk to me at any time during the event. You will make me a favour.
 
 Thank you!
 
-**Interested:** ?
+**Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
 
 ---
 
