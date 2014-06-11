@@ -23,7 +23,7 @@ Kev McCabe [@bigmadkev](https://twitter.com/bigmadkev) | train | Thursday, 1pm o
 Oscar Duignan <oscarduignan@gmail.com> | train | Thursday 2pm | I'm arriving at Moreton on the 13:59 train from paddington! Do we need to book a taxi in advance or can we just as easily arrange on the day with whoever is there at the same time?
 Ramon Antunez [@nelk42](https://twitter.com/nelk42) | train | Thursday 14:00 (@Moreton-in-Marsh) | I'll be taking the PAD 12:21/ MIM 13:59 Train and attempt to share a taxi with Franziska Sauwein and/or with Oscar Duignan if I manage to get in touch with them :)
 _Alex Bolboaca [@alexboly](https://twitter.com/alexboly)_ | _car/train/taxi_ | _I'll be arriving Thursday at 14:05 Heathrow and probably  17:26 (Moreton-in-Marsh)_ | _I'd like to share a cab or a car from Heathrow or MIM_
-Duncan Mortimer <dmorti@gmail.com> | car / train | Hoping to get a lift with Matteo and Brad, but otherwise catching a train from Paddington sometime after work
+Duncan Mortimer <dmorti@gmail.com> | car / train | Thursday evening ~8pm | Hoping to get a lift with Matteo and Brad, but otherwise catching a train from Paddington sometime after work
 
 ---
     
