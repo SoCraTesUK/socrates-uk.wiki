@@ -20,7 +20,7 @@ A common way for developers to practice their coding skills is to do programming
 
 In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
 
 ---
 ### Play with Context Free Art
@@ -40,7 +40,7 @@ and because it's all quite simple, you could try and create something yourself.
 (I'm not context free expert, more like [advanced beginner](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition).
 If you know context free art, please come over! :))
 
-**Interested:** [Chris Whitworth](http://twitter.com/cawhitworth)
+**Interested:** [Chris Whitworth](http://twitter.com/cawhitworth), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
 
 ---
 
