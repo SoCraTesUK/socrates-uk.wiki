@@ -250,7 +250,7 @@ OTOH, science needs our help as a community. Designing experiments is hard, but 
 
 I am currently incubating a project with an university assistant professor to bring science back to software development. In this session, I will tell you about it: the core ideas, the next steps and the difficulties we face.
 
-**Interested:** ?
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov)
 
 ---
 
