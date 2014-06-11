@@ -28,3 +28,7 @@ What is good software design?
 Professional behavior for a software developer
 
 ---
+
+What are good Interview questions for hiring a great Code Smith
+
+---
