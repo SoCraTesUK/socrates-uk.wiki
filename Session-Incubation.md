@@ -240,4 +240,23 @@ The full session runs for 3 hrs, but we can probably split it in two: discussion
 
 ---
 
+### Mentoring sessions
+
+*Hosted by [Alex Bolboaca](http://twitter.com/alexboly)*
+
+I need your help to practise my mentoring skills during the unconference. If you are in one of these situations:
+
+* have a piece of code you want to review or improve
+* heard of some concept but don't know what it's about
+* have troubles with a specific problem
+* would like to learn something and don't know how to start
+
+please come talk to me at any time during the event. You will make me a favour.
+
+Thank you!
+
+**Interested:** ?
+
+---
+
 **[[2013-Session-Incubation]]**
