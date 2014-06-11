@@ -7,10 +7,12 @@ On Saturday evening, England is playing Italy for the Football World Cup. It wou
 I'll definitely be watching the football! [Brad](http://www.meetup.com/london-software-craftsmanship/members/9047803/)
 
 I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
+Great --- I'll bring a violin and a melodica... even more annoyance! [Duncan Mortimer]
 
 Also, any Hearthstone players about? - [Chris Whitworth](http://twitter.com/cawhitworth)
 
 Any Go players, or anyone wanting to learn? [Derek Jones](http://www.knosof.co.uk)
+I'd be keen to learn [Duncan Mortimer]
 
 ---
 
