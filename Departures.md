@@ -14,6 +14,7 @@ Franziska Sauwein [@singsalad](https://twitter.com/singsalad) | rental car | Sun
 [Nicole Rauch](https://twitter.com/nicolerauch) | | Sunday | I'm looking for a lift to London on Sunday. 
 Oscar Duignan oscarduignan@gmail.com | taxi to Moreton train | Sunday, flexible on time | I've got an open return train from MIM to London so on Sunday I'm looking to share a taxi back to the station at some point. Don't mind when.
 _[Alex Bolboaca](https://twitter.com/alexboly)_ | Train, Cab, Car | Sunday | Leaving to arrive Heathrow at 13:00
+_[Pawel Duda](https://twitter.com/pawelduda)_ | Train | Sunday | Taking a train from Moreton-in-Marsh to London Paddington at 17:08
 
 ---
 
