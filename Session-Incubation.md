@@ -240,6 +240,20 @@ The full session runs for 3 hrs, but we can probably split it in two: discussion
 
 ---
 
+### Bring science back to software development 
+
+*Hosted by [Alex Bolboaca](https://twitter.com/alexboly)*
+
+The discussions we have as software developers over which practice is better are based on personal and shared experience. This means that they are fundamentally biased. Scientific experiments would help us move the domain further.
+
+OTOH, science needs our help as a community. Designing experiments is hard, but an additional challenge for scientists is the lack of access to the industry. Communities can bridge this gap.
+
+I am currently incubating a project with an university assistant professor to bring science back to software development. In this session, I will tell you about it: the core ideas, the next steps and the difficulties we face.
+
+**Interested:**: ?
+---
+
+
 ### Mentoring sessions
 
 *Hosted by [Alex Bolboaca](http://twitter.com/alexboly)*
