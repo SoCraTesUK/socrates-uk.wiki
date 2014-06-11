@@ -269,6 +269,8 @@ please come talk to me at any time during the event. You will make me a favour.
 
 Thank you!
 
+(psst! Don't tell anyone, but you'll also get a teddy bear for this)
+
 **Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
 
 ---
