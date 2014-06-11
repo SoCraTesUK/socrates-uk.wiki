@@ -1,17 +1,17 @@
 ### Speaking:
 
-* [ ] speaker's token
+* [x] speaker's token
 
 ### Open Space:
 
-* [ ] large super-sticky post-its for the Open Space wall
-* [ ] thick, wall-friendly sticky tape
+* [x] large super-sticky post-its for the Open Space wall
+* [x] thick, wall-friendly sticky tape
 
 ### Sessions:
 
-* [ ] super-sticky post-its
-* [ ] whiteboard markers
-* [ ] permanent markers
+* [x] super-sticky post-its
+* [x] whiteboard markers
+* [x] permanent markers
 * [x] notepads
 * [x] pens
 
