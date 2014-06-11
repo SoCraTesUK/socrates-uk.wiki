@@ -14,6 +14,7 @@ Your Name         | Some cool stuff
 [Dmitry Kandalov](https://twitter.com/dmitrykandalov) | Behavioural economics in programming
 [Alex Bolboaca](https://twitter.com/alexboly) | The pyramid of developer skillets
 [Steve Tooke](https://twitter.com/tooky) | Permission to Cargo Cult
+[Alastair Smith](https://twitter.com/alastairs) | What I Learned from Going into Space*
 ---
 
 #### Previous Editions
