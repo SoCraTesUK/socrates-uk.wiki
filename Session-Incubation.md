@@ -216,7 +216,7 @@ In this session we will share our approaches and experiences regarding this topi
 
 An experimental hands on session exploring meditation and how it can potentially be interesting or useful to us as developers. I don't want to give too much away about exact format, but expect some gentle guided meditation (no sitting on the floor or chanting or anything like that) and pair programming (using TDD of course!).
 
-**Interested:** ?
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev)
 
 ---
 
