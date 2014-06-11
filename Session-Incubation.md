@@ -219,4 +219,24 @@ An experimental hands on session exploring meditation and how it can potentially
 **Interested:** ?
 
 ---
+
+### What is software design? What is good design? How to design?
+
+*Hosted by [Alex Bolboaca](http://twitter.com/alexboly)*
+
+The most common issue we have as developers is working on poorly designed code - be it legacy or their own. One of the reasons for this seems to be the lack of knowledge on software design.
+
+In this session, we will explore fundamental questions:
+
+* what is software design?
+* what is good software design?
+
+and do hands-on practice on software design.
+
+The full session runs for 3 hrs, but we can probably split it in two: discussion and practice.
+
+**Interested:** ?
+
+---
+
 **[[2013-Session-Incubation]]**
