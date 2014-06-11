@@ -18,3 +18,9 @@ http://martinfowler.com/articles/is-tdd-dead/
 ---
 
 What role should higher level languages and DSLs play for software craftspeople vs a ubiquitous(ish) stack and tools? 
+
+---
+
+What is good software design?
+
+---
