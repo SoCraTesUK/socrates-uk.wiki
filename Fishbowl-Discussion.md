@@ -32,3 +32,7 @@ Professional behavior for a software developer
 What are good Interview questions for hiring a great Code Smith
 
 ---
+
+Why we need a code of conduct
+
+---
