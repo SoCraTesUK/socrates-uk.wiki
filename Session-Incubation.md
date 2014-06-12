@@ -275,4 +275,33 @@ Thank you!
 
 ---
 
+### "Winner of the FIFA World Cup 2014" - Hands on TDD
+
+*Proposed by [Matt Glover] (http://www.meetup.com/london-software-craftsmanship/members/25197942/)*
+
+Time for a little bit of fun.
+__Can we TDD the Winner of the World Cup__ (based on previous World Cup competitions)
+
+* Can we rank the Teams in Order (where will England be in that order)
+* Who would be the winner if Brazil, Germany and Italy never ever competed 
+* How likely is it that we will have a 1st Time Winner
+* Who is going to reach the Final
+* Will Germany beat Italy
+
+This is an exercise to use our creative minds to come up with clever business rules and applying them in a TDD hand-on session. Probably a 2.5hour session.
+
+| Time | Activity |
+| ------------: |:---------------|
+|30mins|Business Rules|
+|1hr|Capture data and TDD a solution|
+|15mins|Business Rules (Additions or changes)|
+|15-30mins|TDD New Rules|
+|Remaining|Retrospective|
+
+_as this is an unconference, please ignore the above timings_ :smile: 
+
+**Interested:** 
+
+---
+
 **[[2013-Session-Incubation]]**
