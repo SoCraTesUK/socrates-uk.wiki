@@ -15,6 +15,7 @@ Your Name         | Some cool stuff
 [Alex Bolboaca](https://twitter.com/alexboly) | The pyramid of developer skillets
 [Steve Tooke](https://twitter.com/tooky) | Permission to Cargo Cult
 [Alastair Smith](https://twitter.com/alastairs) | What I Learned from Going into Space*
+[Tom Westmacott](https://twitter.com/twestmacott) | Eight Rules for Effective Teams
 ---
 
 #### Previous Editions
