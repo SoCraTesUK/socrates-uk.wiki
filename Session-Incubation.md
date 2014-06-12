@@ -20,7 +20,7 @@ A common way for developers to practice their coding skills is to do programming
 
 In short, this session presents both theoretical and practical resources for continuous learning and improvement. More specifically, if you are interested in online training sites, video series for craftsmen, agile magazines, books, where to practice coding and similar, then this session is for you.
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 ### Play with Context Free Art
@@ -40,7 +40,7 @@ and because it's all quite simple, you could try and create something yourself.
 (I'm not context free expert, more like [advanced beginner](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition).
 If you know context free art, please come over! :))
 
-**Interested:** [Chris Whitworth](http://twitter.com/cawhitworth), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
+**Interested:** [Chris Whitworth](http://twitter.com/cawhitworth), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -66,7 +66,7 @@ Looking at the screen, thinking, typing, etc. This is an attempt at a break down
 Are we better of by learning to touch type? What about typing speed?
 Language mastery? What cycle time does an improvement hit?
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer] (http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Jeffery](https://twitter.com/chris_jeffery), [Sebastian Larsson](https://twitter.com/00Zeb), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth),[Derek Jones](http://www.knosof.co.uk), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer] (http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -80,7 +80,7 @@ So let's stop using them. And when we have to, we'll make sure they can't just f
 
 This session is going to be part talk, part discussion and part workshop on how to eradicate strings and string concatenation from your system, resulting in cleaner, safer, more maintainable and most importantly, **less buggy** code.
 
-**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42), [Duncan Mortimer] (http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [alastairs](https://twitter.com/alastairs), [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42), [Duncan Mortimer] (http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -128,7 +128,7 @@ The session will consist loosely of the following
 * Does Scrum-Ban fix this? (Scrum + Kanban)
 * Q&A Discussion
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -140,7 +140,7 @@ Inheritance is one of the defining characteristics of object-oriented programmin
 
 This is a 2.5 hour session I co-presented with Mike Hill (sorry - he won't be at SoCraTes) at [SPA 2013](http://www.spaconference.org/spa2013/sessions/session504.html) and [Software Craftsmanship 2013](http://www.eventbrite.co.uk/e/software-craftsmanship-2013-tickets-7667276029).
 
-**Interested:** [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -164,7 +164,7 @@ This is a 1.5 hour session I co-presented with Dave Cleal and Mike Hill (sorry -
 
 I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/09/introduction-to-the-mikado-method/) on and off for a month or two, and have found it a valuable technique. I'm interested to discuss its use and application with others, and learn from your experiences. 
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Nicole Rauch](https://twitter.com/NicoleRauch), [Kev McCabe](https://twitter.com/bigmadkev), [Chris Whitworth](http://twitter.com/cawhitworth), [Ramon Antunez](https://twitter.com/nelk42), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -176,7 +176,7 @@ I've been using the [Mikado Method](https://mikadomethod.wordpress.com/2009/12/0
 
 A semi-dormant project I worked on last year took a full three person-weeks just to check out and build successfully. This isn't OK. Let's have a talk about what to do about it - share your pain, share ways to make it better.
 
-**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
+**Interested:** [Nicole Rauch](https://twitter.com/NicoleRauch), [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Ramon Antunez](https://twitter.com/nelk42), [Amélie](https://twitter.com/AmelieCornelis), [Duncan Mortimer](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -206,7 +206,7 @@ This means each developer is (or should be?) constantly in a limbo between doing
 
 In this session we will share our approaches and experiences regarding this topic. How do you work? Is there a golden rule? What are the best practices?
 
-**Interested:** [Amélie](https://twitter.com/AmelieCornelis),[Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
+**Interested:** [Amélie](https://twitter.com/AmelieCornelis),[Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -216,7 +216,7 @@ In this session we will share our approaches and experiences regarding this topi
 
 An experimental hands on session exploring meditation and how it can potentially be interesting or useful to us as developers. I don't want to give too much away about exact format, but expect some gentle guided meditation (no sitting on the floor or chanting or anything like that) and pair programming (using TDD of course!).
 
-**Interested:** [Kev McCabe](https://twitter.com/bigmadkev),[Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Kev McCabe](https://twitter.com/bigmadkev),[Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -236,7 +236,7 @@ and do hands-on practice on software design.
 
 The full session runs for 3 hrs, but we can probably split it in two: discussion and practice.
 
-**Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/)
+**Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
@@ -250,7 +250,7 @@ OTOH, science needs our help as a community. Designing experiments is hard, but 
 
 I am currently incubating a project with an university assistant professor to bring science back to software development. In this session, I will tell you about it: the core ideas, the next steps and the difficulties we face.
 
-**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Derek Jones](http://www.knosof.co.uk)
+**Interested:** [Dmitry Kandalov](https://twitter.com/dmitrykandalov), [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/),[Derek Jones](http://www.knosof.co.uk),[Franziska Sauerwein](https://twitter.com/singsalad)
 
 ---
 
