@@ -271,7 +271,7 @@ Thank you!
 
 (psst! Don't tell anyone, but you'll also get a teddy bear for this)
 
-**Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/)
+**Interested:** [Duncan](http://www.meetup.com/london-software-craftsmanship/members/9754203/), [Nic Infante] (http://www.meetup.com/london-software-craftsmanship/members/3770891/), [Matt Glover] (http://www.meetup.com/london-software-craftsmanship/members/25197942/)
 
 ---
 
