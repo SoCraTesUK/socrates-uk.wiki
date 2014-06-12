@@ -27,6 +27,7 @@ Duncan Mortimer <dmorti@gmail.com> | car / train | Thursday evening ~8pm | Hopin
 Pablo Vicente [@pvcarrera](https://twitter.com/pvcarrera) | train | Thursday 2pm MIM | Getting PAD 12:21/MIM 13:59 I'd like to share a taxi from Moreton-and-Marsh
 Carlos Fernandez Garcia [@villdemor](https://twitter.com/villademor) | train | Thursday 14:54 MIM | Getting PAD 13:21/MIM 14:54 I'd like to share a taxi from Moreton-and-Marsh
 Maxim Eliseev @mx_eliseev maxim_eliseev@yahoo.co.uk |train| Thursday 15:54 MIM |Getting PAD 14:21 - MIM 15:54. I'd like to share a taxi from Moreton-and-Marsh
+Paweł Krupiński pawel.krupinski@gmail.com |train| Thursday 15:54 MIM | MIM 15:54. Up for a taxi share from Moreton-in-Marsh.
 ---
     
 
