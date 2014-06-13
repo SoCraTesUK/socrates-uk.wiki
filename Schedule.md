@@ -10,7 +10,7 @@ Tentative Schedule
   - Bar
 
 ### Friday (starts at 9:00am)
-  - The Published Schedule Board as at 10:00 13-June-2014
+  - [The Published Schedule Board as at 10:00 13-June-2014](http://www.bradley256.webspace.virginmedia.com/download/socrates-board-friday.jpg)
   - Opening
   - Session proposals
   - Unconference
