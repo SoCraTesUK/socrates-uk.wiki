@@ -48,10 +48,12 @@ If you know context free art, please come over! :))
 
 *Hosted by [Nicole Rauch](https://twitter.com/NicoleRauch)*
 
-In our [Node.js project](https://github.com/softwerkskammer/Agora), we've come up with a number of interesting ways to test stuff that we haven't seen anywhere yet (or we were too stupid to find it).
+In a Node.js project, we've come up with a number of interesting ways to test stuff that we haven't seen anywhere yet (or we were too stupid to find it).
 I will be running a (partly hands-on) session on this at SPA, and I'd like to practise and get feedback :-)
 
 The session will consist of a number of largely independent testing topics, and so we can pick and choose which topics we want to look into at SoCraTes.
+
+You can [find the slides and workshop code examples here](https://github.com/NicoleRauch/NodeTestingTechniques).
 
 **Interested:** [Jérôme](https://twitter.com/aprettycoolperson), definitely :), [Ramon Antunez](https://twitter.com/nelk42)
 
