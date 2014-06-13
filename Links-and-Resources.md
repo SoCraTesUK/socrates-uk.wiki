@@ -1,5 +1,9 @@
 # Links and Resources
 
+## When is it worth investing in reducing maintenance costs?
+
+* [Blog article](http://shape-of-code.coding-guidelines.com/2012/10/23/break-even-ratios-for-development-investment-decisions/) giving overview and linking to downloadable code+data.
+
 ## Extreme Startup
 
 Here are some resources for anyone who wants to run this again
