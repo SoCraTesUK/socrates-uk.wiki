@@ -10,6 +10,7 @@ Tentative Schedule
   - Bar
 
 ### Friday (starts at 9:00am)
+  - The Published Schedule Board as at 10:00 13-June-2014
   - Opening
   - Session proposals
   - Unconference
