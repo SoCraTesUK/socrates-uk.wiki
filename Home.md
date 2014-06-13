@@ -15,6 +15,7 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 * **[[Lightning Talks]]:** get your point across in five minutes or less
 * **[[Fishbowl Discussion]]:** propose topics for our evening discussion
 * **[[Evening Events]]:** things to do beside drinking until 4am
+* **[[Links and Resources]]:** Interesting things from the conference...
 
 ### Travel
 
