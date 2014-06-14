@@ -22,6 +22,12 @@ Here are some resources for anyone who wants to run this again
 
 * [Joshua Kerievsky - Narrow change and Parallel change - The limited red society](http://www.infoq.com/presentations/The-Limited-Red-Society)
 
+## MobProgramming (presented by Gianfranco Alongi)
+
+* [Way of Working Article](http://archive.vector.org.uk/content/edit/wow/wow.htm)
+* [MobProgramming Timelapse](http://mobprogramming.org/mob-programming-time-lapse-video-a-day-of-mob-programming/)
+* [MobProgramming blog](http://mobprogramming.org)
+
 ## Erlang (presented by Gianfranco Alongi)
 
 * [Erlang.org](http://www.erlang.org) 
