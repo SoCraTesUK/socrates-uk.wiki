@@ -4,6 +4,10 @@
 
 * [Blog article](http://shape-of-code.coding-guidelines.com/2012/10/23/break-even-ratios-for-development-investment-decisions/) giving overview and linking to downloadable code+data.
 
+## Bounded Contexts and DDD
+
+* Book about DDD and bounded contexts : [Vaughn Vernon - Implementing Domain Driven Design] (http://www.amazon.com/Implementing-Domain-Driven-Design-Vaughn-Vernon/dp/0321834577)
+
 ## Extreme Startup
 
 Here are some resources for anyone who wants to run this again
@@ -11,8 +15,6 @@ Here are some resources for anyone who wants to run this again
 * [Slide Deck](https://speakerdeck.com/tooky/extreme-startup-socrates-uk-2014)
 * [Extreme Startup Repo](https://github.com/rchatley/extreme_startup)
 * [Sample Servers](https://github.com/steria/extreme_startup_servers)
-* Book about DDD and bounded contexts : [Vaughn Vernon - Implementing Domain Driven Design] (http://www.amazon.com/Implementing-Domain-Driven-Design-Vaughn-Vernon/dp/0321834577)
-* Further readings about Event Storming : [Alberto Brandolini 's blog post](http://ziobrando.blogspot.co.uk/2013/11/introducing-event-storming.html)
 
 ## Retrospective blog posts
 
@@ -21,6 +23,10 @@ Here are some resources for anyone who wants to run this again
 ## Refactoring
 
 * [Joshua Kerievsky - Narrow change and Parallel change - The limited red society](http://www.infoq.com/presentations/The-Limited-Red-Society)
+
+## Event Storming
+
+* Further readings about Event Storming : [Alberto Brandolini 's blog post](http://ziobrando.blogspot.co.uk/2013/11/introducing-event-storming.html)
 
 ## MobProgramming (presented by Gianfranco Alongi)
 
