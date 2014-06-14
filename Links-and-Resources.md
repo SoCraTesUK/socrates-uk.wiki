@@ -41,5 +41,5 @@ Here are some resources for anyone who wants to run this again
 
 ## The impact of experience on software developer performance (Derek Jones)
 
-* (Papers describing experiment)[http://www.knosof.co.uk/dev-experiment.html], slides and experiment material (years 2006/2007)
-* (Groups publishing data)[http://shape-of-code.coding-guidelines.com/2013/06/29/empirical-se-groups-doing-interesting-work-2013-version/] in Empirical Software Engineering.  There are individuals dotted around the world.
+* [Papers describing experiment](http://www.knosof.co.uk/dev-experiment.html), slides and experiment material (years 2006/2007)
+* [Groups publishing data](http://shape-of-code.coding-guidelines.com/2013/06/29/empirical-se-groups-doing-interesting-work-2013-version/) in Empirical Software Engineering.  There are individuals dotted around the world.
