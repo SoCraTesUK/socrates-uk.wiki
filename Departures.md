@@ -17,6 +17,7 @@ Oscar Duignan oscarduignan@gmail.com | taxi to Moreton train | Sunday, flexible 
 _[Alex Bolboaca](https://twitter.com/alexboly)_ | Train, Cab, Car | Sunday | Leaving to arrive Heathrow at 13:00
 _[Pawel Duda](https://twitter.com/pawelduda)_ | Train | Sunday | Taking a train from Moreton-in-Marsh to London Paddington at 17:08
 _[Carlos Fernandez](https://twitter.com/villademor)_, _[Pablo Vicente](https://twitter.com/pvcarrera)_ | Train | Sunday | Taking a train from Moreton-in-Marsh to London Paddington at 16:08. Cab booked at 15:30 in front of reception.
+Oscar and Kev | Taxi to Moreton-in-marsh | Sunday | Booking a taxi to moreton-in-marsh for 13:30 so we can get the 2pm train to London. Gives us time for a quick lunch before we go! Grab one of us if you want to share the ride.
 
 ---
 
