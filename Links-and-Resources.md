@@ -43,3 +43,9 @@ Here are some resources for anyone who wants to run this again
 
 * [Papers describing experiment](http://www.knosof.co.uk/dev-experiment.html), slides and experiment material (years 2006/2007)
 * [Groups publishing data](http://shape-of-code.coding-guidelines.com/2013/06/29/empirical-se-groups-doing-interesting-work-2013-version/) in Empirical Software Engineering.  There are individuals dotted around the world.
+
+## CQRS
+
+* [Greg Young, the inventor of CQRS] (http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
+* [Martin Fowler on CQRS] (http://martinfowler.com/bliki/CQRS.html)
+* [Some notes on CQRS/ES class] (http://www.agilification.com/file.axd?file=2010/8/CQRS+DDD+Notes+Greg+Young.pdf)
