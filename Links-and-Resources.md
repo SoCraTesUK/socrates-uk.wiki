@@ -21,3 +21,8 @@ Here are some resources for anyone who wants to run this again
 ## Refactoring
 
 * [Joshua Kerievsky - Narrow change and Parallel change - The limited red society](http://www.infoq.com/presentations/The-Limited-Red-Society)
+
+## Erlang (presented by Gianfranco Alongi)
+
+* [Erlang.org](http://www.erlang.org) 
+* [Erlang TDD](http://erlcode.wordpress.com/2010/08/30/erlang-eunit-introduction/)
