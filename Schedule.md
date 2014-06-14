@@ -20,6 +20,7 @@ Tentative Schedule
   - Fishbowl
 
 ### Saturday (starts at 9:00am)
+  - [The Published Schedule Board as at 10:00 14-June-2014](https://www.flickr.com/photos/34624357@N03/14438389403/lightbox/)
   - Session proposals
   - Unconference
   - Lunch
