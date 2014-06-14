@@ -17,3 +17,7 @@ Here are some resources for anyone who wants to run this again
 ## Retrospective blog posts
 
 * "Test Driven Life" https://medium.com/@guy127917/d869e24e01e3
+
+## Refactoring
+
+* [Joshua Kerievsky - Narrow change and Parallel change - The limited red society](http://www.infoq.com/presentations/The-Limited-Red-Society)
