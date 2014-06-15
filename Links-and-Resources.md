@@ -60,3 +60,8 @@ Here are some resources for anyone who wants to run this again
 * Two bit flips will go undetected by [Internet CRC checks around one in 10^17 bytes](http://shape-of-code.coding-guidelines.com/2014/05/29/source-code-will-soon-need-to-be-radiation-hardened/)
 * It is possible to write [programs whose behavior is unchanged when any byte is removed](https://github.com/mame/radiation-hardened-quine) from their source code
 * Challenge: Write a Javascript program whose external behavior is unchanged when any single bit of its source code is flipped
+
+## Creativity & Building a Creative Environment
+
+* [John Cleese lecture on Creativity](http://www.youtube.com/watch?v=tmY4-RMB0YY)
+
