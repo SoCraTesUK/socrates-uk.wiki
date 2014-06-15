@@ -52,4 +52,4 @@ Here are some resources for anyone who wants to run this again
 
 ## SonarQube - to improve code quality!
 
-[Slides] (http://bit.ly/1lk8NDW)
+* [Slides] (http://bit.ly/1lk8NDW)
