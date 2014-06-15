@@ -53,3 +53,10 @@ Here are some resources for anyone who wants to run this again
 ## SonarQube - to improve code quality!
 
 * [Slides] (http://bit.ly/1lk8NDW)
+
+## Radiation hardened code (lightening talk by Derek Jones)
+
+* Cosmic rays cause [electronic devices to experience random bit flips](http://shape-of-code.coding-guidelines.com/2013/12/13/unreliable-cpus-and-memory-the-end-result-of-moores-law/)
+* Two bit flips will go undetected by [Internet CRC checks around one in 10^17 bytes](http://shape-of-code.coding-guidelines.com/2014/05/29/source-code-will-soon-need-to-be-radiation-hardened/)
+* It is possible to write [programs whose behavior is unchanged when any byte is removed](https://github.com/mame/radiation-hardened-quine) from their source code
+* Challenge: Write a Javascript program whose external behavior is unchanged when any single bit of its source code is flipped
