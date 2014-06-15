@@ -49,3 +49,7 @@ Here are some resources for anyone who wants to run this again
 * [Greg Young, the inventor of CQRS] (http://codebetter.com/gregyoung/2010/02/16/cqrs-task-based-uis-event-sourcing-agh/)
 * [Martin Fowler on CQRS] (http://martinfowler.com/bliki/CQRS.html)
 * [Some notes on CQRS/ES class] (http://www.agilification.com/file.axd?file=2010/8/CQRS+DDD+Notes+Greg+Young.pdf)
+
+## SonarQube - to improve code quality!
+
+[Slides] (http://bit.ly/1lk8NDW)
