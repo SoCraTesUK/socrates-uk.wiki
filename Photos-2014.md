@@ -1,0 +1,1 @@
+Photos by [Stefan Hoth](https://twitter.com/stefanhoth): https://plus.google.com/photos/+StefanHoth/albums/6025441701117371185
