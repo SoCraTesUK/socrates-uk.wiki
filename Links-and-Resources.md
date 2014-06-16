@@ -76,8 +76,11 @@ leanpub.com - a great way for unpubished authors to release a book.
 deal of the day at: oreilly.com, informit.com
 
 **Videos**
+
 cleancoders.com - unble bobs videos building and expanding on his books and talks.
+
 jamesshore.com - 200 episodes of "lets play tdd". Typically 15min videos. Also has a new javascript version on http://www.letscodejavascript.com/.
+
 pragprog - kent beck has a mini series on TDD.
 
 **Development training courses**
@@ -89,12 +92,17 @@ industriallogic.com - Industrial logic's elearning courses offer a very specific
 
 **Online (university like) courses**
 coursera.org
+
 edx
+
 udacity
 
 **Magazines**
+
 nfjs- A magazine edition of the contents of the no fluff just stuff conference tour. $50 for a year's subscription.
+
 pragpub - Formerly a free magazine published by pragmatic programmers. Nowadays, it costs $2 per issue. Often features pragmatic programmers authors. Old editions are for free.
+
 agile record - A magazine primarily focused on agile development. Each issue has a different focus. The current one is about TDD.
 
 **Kata**
