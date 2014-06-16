@@ -82,7 +82,9 @@ pragprog - kent beck has a mini series on TDD.
 
 **Development training courses**
 pluralsight.com - the biggest online training site for software developers. Craftsmen should find the category "software practices" very interesting. It has courses such as TDD, clean code, SOLID, design patterns, refactoring etc. Price plans are either $29 or $49. The latter adds features such as offline content, exercises and certificates.
+
 udemy.com - Udemy has even more courses than pluralsight, but they are less focused and not only developer oriented. In addition to finding courses software courses such as TDD by Roy Osherove you can also find "How to negotiate salary" and "learn close combat training". Price plans differ per course and can even be free - its up to the course instructor.
+
 industriallogic.com - Industrial logic's elearning courses offer a very specific focus with courses such as: code smells, faking and mocking, tdd, refactoring, microtesting, legacy code etc. It is much more practically oriented than both udemy and pluralsight and much more expensive. Their courses can give you _PERSONALIZED_FEEDBACK_!
 
 **Online (university like) courses**
@@ -103,5 +105,4 @@ A bit more realistic and bigger than katas. Pick something that you are passiona
 
 **Open source and on the job training**
 Are great ways to get the daily practice, but its not always suited for learning totally new things.
-------------------------------------------------------------
 
