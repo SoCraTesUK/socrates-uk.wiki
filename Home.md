@@ -16,6 +16,7 @@ Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki t
 * **[[Fishbowl Discussion]]:** propose topics for our evening discussion
 * **[[Evening Events]]:** things to do beside drinking until 4am
 * **[[Links and Resources]]:** Interesting things from the conference...
+* **[[Photos 2014]]:** Photos taken during the conference
 
 ### Travel
 
