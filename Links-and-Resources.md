@@ -69,7 +69,7 @@ Here are some resources for anyone who wants to run this again
 ## Resources for practicing your craft (Sebastian Larsson)
 
 * [Slideshare](http://www.slideshare.net/SebastianLarsson/learning-resources-socrates-35936790)
-The presentation is based on an article written for agile record no 18. You can have a look at the article if you are interested in more information than the slides and comments give. As of today (16th june 2014), the article has not been released yet.
+The presentation is based on an article written for agile record no 18. You can have a look at the article if you are interested in more information than the slides and comments give. As of today (16th june 2014), the article has not been released yet. They are releasing one article per week, please check back later if you are interested.
 
 **Books**
 leanpub.com - a great way for unpubished authors to release a book.
