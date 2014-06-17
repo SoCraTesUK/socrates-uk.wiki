@@ -118,3 +118,11 @@ Are great ways to get the daily practice, but its not always suited for learning
 *Can we learn by creating a code model?
 * [Slides](http://www.slideshare.net/PedroSantos205/learn-music-theory-by-creating-a-code-model)
 
+##Behavioural economics links
+[Predictable irrational book](http://books.google.co.uk/books/about/Predictably_Irrational.html?id=44ecn9XukOoC&safe=on&redir_esc=y)
+
+[Thinking fast and slow book](http://books.google.co.uk/books/about/Thinking_Fast_and_Slow.html?id=oV1tXT3HigoC&safe=on&redir_esc=y)
+
+[Dan Ariely blog](http://danariely.com/)
+
+[My slides](http://slides.com/dmitrykandalov/behavioral-economics-in-programmin#/) from lightening talk
