@@ -115,7 +115,6 @@ A bit more realistic and bigger than katas. Pick something that you are passiona
 Are great ways to get the daily practice, but its not always suited for learning totally new things.
 
 ##Fundamentals of western music theory
-#Can we learn by creating a code model?
-
+*Can we learn by creating a code model?
 * [Slides](http://www.slideshare.net/PedroSantos205/learn-music-theory-by-creating-a-code-model)
 
