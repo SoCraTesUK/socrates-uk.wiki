@@ -125,4 +125,6 @@ Are great ways to get the daily practice, but its not always suited for learning
 
 [Dan Ariely blog](http://danariely.com/)
 
+[Coursera "A Beginner's Guide to Irrational Behavior"](https://www.coursera.org/course/behavioralecon?from_restricted_preview=1&course_id=972152&r=https%3A%2F%2Fclass.coursera.org%2Fbehavioralecon-002) - the course is over now, but you can still watch lectures and do it even though there will be no grading.
+
 [My slides](http://slides.com/dmitrykandalov/behavioral-economics-in-programmin#/) from lightening talk
