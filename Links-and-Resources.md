@@ -130,8 +130,8 @@ Are great ways to get the daily practice, but its not always suited for learning
 [My slides](http://slides.com/dmitrykandalov/behavioral-economics-in-programmin#/) from lightening talk
 
 ## Remote Pairing (Pawel Duda)
-[#pairwithme](https://twitter.com/search?src=typd&q=%23pairwithme)
+[#pairwithme](https://twitter.com/search?src=typd&q=%23pairwithme) - Twitter hashtag for remote pairing
 
-[tmate](http://tmate.io/)
+[tmate](http://tmate.io/) - terminal sharing tool (works well for vim or emacs)
 
-[screenhero](http://screenhero.com/)
+[screenhero](http://screenhero.com/) - screen sharing tool (works well for IDEs like IntelliJ or Eclipse)
