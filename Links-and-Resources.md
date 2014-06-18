@@ -24,6 +24,8 @@ Here are some resources for anyone who wants to run this again
 
 * [Joshua Kerievsky - Narrow change and Parallel change - The limited red society](http://www.infoq.com/presentations/The-Limited-Red-Society)
 
+* [Danilo Sato - Parallel Change](http://martinfowler.com/bliki/ParallelChange.html)
+
 ## Event Storming
 
 * Further readings about Event Storming : [Alberto Brandolini 's blog post](http://ziobrando.blogspot.co.uk/2013/11/introducing-event-storming.html)
