@@ -131,5 +131,7 @@ Are great ways to get the daily practice, but its not always suited for learning
 
 ## Remote Pairing (Pawel Duda)
 [#pairwithme](https://twitter.com/search?src=typd&q=%23pairwithme)
+
 [tmate](http://tmate.io/)
+
 [screenhero](http://screenhero.com/)
