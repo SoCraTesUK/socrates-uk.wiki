@@ -19,6 +19,7 @@ Here are some resources for anyone who wants to run this again
 ## Retrospective blog posts
 
 * "Test Driven Life" https://medium.com/@guy127917/d869e24e01e3
+* "Mindful Development" https://medium.com/@guy127917/mindful-development-f1c90da5f3e4
 
 ## Refactoring
 
