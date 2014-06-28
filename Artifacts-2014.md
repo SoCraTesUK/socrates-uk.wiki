@@ -1,5 +1,7 @@
 ## Blog Posts
 
+[Agile and the sound of one hand clapping](http://shape-of-code.coding-guidelines.com/2014/06/20/agile-and-the-sound-of-one-hand-clapping/)
+
 ## Photos
 
 Photos by [Stefan Hoth](https://twitter.com/stefanhoth): https://plus.google.com/photos/+StefanHoth/albums/6025441701117371185
