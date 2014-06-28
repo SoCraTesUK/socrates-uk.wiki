@@ -1,3 +1,7 @@
+## Blog Posts
+
+## Photos
+
 Photos by [Stefan Hoth](https://twitter.com/stefanhoth): https://plus.google.com/photos/+StefanHoth/albums/6025441701117371185
 
 Photos by [Gianfranco Alongi](https://github.com/Gianfrancoalongi)
