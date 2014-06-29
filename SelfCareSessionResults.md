@@ -1,1 +1,1 @@
-[https://drive.google.com/folderview?id=0B90yjzn99fqfWUNaWFZYQy1KQjg&usp=sharing]
+https://drive.google.com/folderview?id=0B90yjzn99fqfWUNaWFZYQy1KQjg&usp=sharing
