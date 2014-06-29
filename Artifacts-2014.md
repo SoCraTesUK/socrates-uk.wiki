@@ -1,6 +1,6 @@
 ## Blog Posts
 
-[Socrates 2014 unconference in the UK](http://shape-of-code.coding-guidelines.com/2014/06/17/socrates-2014-unconference-in-the-uk/)
+Derek Jones: [Socrates 2014 unconference in the UK](http://shape-of-code.coding-guidelines.com/2014/06/17/socrates-2014-unconference-in-the-uk/)
 
 ## Photos
 
