@@ -138,3 +138,6 @@ Are great ways to get the daily practice, but its not always suited for learning
 [tmate](http://tmate.io/) - terminal sharing tool (works well for vim or emacs)
 
 [screenhero](http://screenhero.com/) - screen sharing tool (works well for IDEs like IntelliJ or Eclipse)
+
+## Self Care
+[SelfCareSessionResults]
