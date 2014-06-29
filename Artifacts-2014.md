@@ -17,3 +17,6 @@ https://drive.google.com/folderview?id=0BznxapE0vYy0WEFaRXUtcXo4Ymc&usp=sharing
 
 Photos by Carlos Ble:
 https://plus.google.com/photos/109344225971145056361/albums/6027009975204467041
+
+Photos by [Brad Jacques](http://www.meetup.com/members/9047803/):
+https://www.flickr.com/photos/34624357@N03/sets/72157645428662364/
