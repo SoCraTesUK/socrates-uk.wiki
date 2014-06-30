@@ -1,6 +1,6 @@
 # Links and Resources
 
-## When is it worth investing in reducing maintenance costs? (Derek Jones)
+## When is it worth investing in reducing maintenance costs?
 
 * [Blog article](http://shape-of-code.coding-guidelines.com/2012/10/23/break-even-ratios-for-development-investment-decisions/) giving overview and linking to downloadable code+data.
 
@@ -42,7 +42,7 @@ Here are some resources for anyone who wants to run this again
 * [Erlang.org](http://www.erlang.org) 
 * [Erlang TDD](http://erlcode.wordpress.com/2010/08/30/erlang-eunit-introduction/)
 
-## The impact of experience on software developer performance (Derek Jones)
+## The impact of experience on software developer performance
 
 * [Papers describing experiment](http://www.knosof.co.uk/dev-experiment.html), slides and experiment material (years 2006/2007)
 * [Groups publishing data](http://shape-of-code.coding-guidelines.com/2013/06/29/empirical-se-groups-doing-interesting-work-2013-version/) in Empirical Software Engineering.  There are individuals dotted around the world.
