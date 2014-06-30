@@ -2,6 +2,7 @@
 
 Derek Jones: [Socrates 2014 unconference in the UK](http://shape-of-code.coding-guidelines.com/2014/06/17/socrates-2014-unconference-in-the-uk/)
 
+Carlos Ble: [I had a blad at SocratesUK 2014](http://www.carlosble.com/2014/06/i-had-a-blast-at-socratesuk-2014/)
 ## Photos
 
 Photos by [Stefan Hoth](https://twitter.com/stefanhoth): https://plus.google.com/photos/+StefanHoth/albums/6025441701117371185
