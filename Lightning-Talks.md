@@ -11,4 +11,6 @@ Your Name         | Some cool stuff
 
 #### Previous Editions
 
+**[[z2014-Lightning-Talks]]**
+
 **[[z2013-Lightning-Talks]]**
