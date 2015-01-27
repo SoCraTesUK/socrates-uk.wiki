@@ -42,9 +42,9 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2014 starts at **5pm** on **Thursday 12th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+SoCraTes UK 2015 starts at **5pm** on **Thursday 4th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
 
-It seems that most people are leaving the conference around 5pm on Sunday.
+It seems that most people are leaving the conference around 5pm on Sunday 7th of June.
 
 If you want to share a lift to the conference, take a look [[here|Lift Sharing]].
 
