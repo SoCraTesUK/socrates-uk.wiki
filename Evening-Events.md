@@ -2,7 +2,7 @@ So, what do you want to do to relax and have a good time with other software cra
 
 ---
 
-I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
+[Example] I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
 
 ---
 
