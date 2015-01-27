@@ -1,6 +1,6 @@
 ### In case of any problems, please contact the organisers:
 
-Email: [info@socratesuk.org](mailto:info@socratesuk.org)<br/>
+Email: [hello@codurance.com](mailto:hello@codurance.com)<br/>
 Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 
 **You can also reach them on their individual Twitter handles or phone numbers:**
