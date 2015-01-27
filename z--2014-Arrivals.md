@@ -20,4 +20,3 @@
 -Maxim Eliseev @mx_eliseev maxim_eliseev@yahoo.co.uk |train| Thursday 15:54 MIM |Getting PAD 14:21 - MIM 15:54. I'd like to share a taxi from Moreton-and-Marsh
 -Paweł Krupiński pawel.krupinski@gmail.com |train| Thursday 15:54 MIM | MIM 15:54. Up for a taxi share from Moreton-in-Marsh.
  ---
-     
