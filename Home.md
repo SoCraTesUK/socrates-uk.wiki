@@ -1,4 +1,4 @@
-Organisation for SoCraTes UK 2014 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 ## TLDR
 
