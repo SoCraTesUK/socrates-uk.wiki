@@ -72,50 +72,9 @@ Here are some resources for anyone who wants to run this again
 ## Resources for practicing your craft (Sebastian Larsson)
 
 * [Slideshare](http://www.slideshare.net/SebastianLarsson/learning-resources-socrates-35936790)
-The presentation is based on an article written for agile record no 18. You can have a look at the article if you are interested in more information than the slides and comments give. As of today (16th june 2014), the article has not been released yet. They are releasing one article per week, please check back later if you are interested.
+The presentation is based on an article written for agile record no 18. You can have a look at the article if you are interested in more information than the slides and comments give. http://www.agilerecord.com/jump-starting-tdd/ 
 
-**Books**
-leanpub.com - a great way for unpubished authors to release a book.
-deal of the day at: oreilly.com, informit.com
 
-**Videos**
-
-cleancoders.com - unble bobs videos building and expanding on his books and talks.
-
-jamesshore.com - 200 episodes of "lets play tdd". Typically 15min videos. Also has a new javascript version on http://www.letscodejavascript.com/.
-
-pragprog - kent beck has a mini series on TDD.
-
-**Development training courses**
-pluralsight.com - the biggest online training site for software developers. Craftsmen should find the category "software practices" very interesting. It has courses such as TDD, clean code, SOLID, design patterns, refactoring etc. Price plans are either $29 or $49. The latter adds features such as offline content, exercises and certificates.
-
-udemy.com - Udemy has even more courses than pluralsight, but they are less focused and not only developer oriented. In addition to finding courses software courses such as TDD by Roy Osherove you can also find "How to negotiate salary" and "learn close combat training". Price plans differ per course and can even be free - its up to the course instructor.
-
-industriallogic.com - Industrial logic's elearning courses offer a very specific focus with courses such as: code smells, faking and mocking, tdd, refactoring, microtesting, legacy code etc. It is much more practically oriented than both udemy and pluralsight and much more expensive. Their courses can give you _PERSONALIZED_FEEDBACK_!
-
-**Online (university like) courses**
-coursera.org
-
-edx
-
-udacity
-
-**Magazines**
-
-nfjs- A magazine edition of the contents of the no fluff just stuff conference tour. $50 for a year's subscription.
-
-pragpub - Formerly a free magazine published by pragmatic programmers. Nowadays, it costs $2 per issue. Often features pragmatic programmers authors. Old editions are for free.
-
-agile record - A magazine primarily focused on agile development. Each issue has a different focus. The current one is about TDD.
-
-**Kata**
-look at cyberdojo.org and codewars.com to find exercises to code.
-
-**Pet projects**
-A bit more realistic and bigger than katas. Pick something that you are passionate about so that it does not become a nuisance to work on it.
-
-**Open source and on the job training**
-Are great ways to get the daily practice, but its not always suited for learning totally new things.
 
 ##Fundamentals of western music theory
 *Can we learn by creating a code model?
