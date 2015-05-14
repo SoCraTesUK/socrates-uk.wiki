@@ -1,6 +1,6 @@
-**Cotswold Private Hire**
-Mobile: 07980 857833
-paulsinclair@orange.net
+**Cotswold Private Hire**   
+Mobile: 07980 857833    
+paulsinclair@orange.net    
 
 **Anyhour Cars**
 Tel: 01608 666168
