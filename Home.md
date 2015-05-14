@@ -18,6 +18,10 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 * **[[Links and Resources]]:** Interesting things from the conference...
 * **[[Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
 
+### Day Pass holders
+
+* **[[Nearby hotels]]**
+
 ### Travel
 
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
