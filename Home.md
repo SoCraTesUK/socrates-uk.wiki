@@ -27,7 +27,7 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 * **[[Arrivals]]:** share a taxi or car on your way to the venue.
 * **[[Departures]]:** share a taxi or car on your way back from the conference.
 * **[[Travel Checklist]]:** make sure you've got everything.
-* **[[Local taxi companies]]
+* **[[Local taxi companies]]**
 
 Bear in mind taxis often only take cash.
 
