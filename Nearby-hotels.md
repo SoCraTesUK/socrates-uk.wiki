@@ -48,4 +48,4 @@
 | ----------- | ------- | --------- | ----- |
 | The Bell| | 01386 858405 | www.the-bell-willersey.com |
 | The Broadway Hotel | | 01386 852401 | www.cotswold-inns-hotels.co.uk |
-| Lygon Arms Hotel, Broadway | | | 01386 852255 | www.thehotelcollection.co.uk/hotels/the-lygon-arms-hotel-cotswolds |
+| Lygon Arms Hotel, Broadway | | 01386 852255 | www.thehotelcollection.co.uk/hotels/the-lygon-arms-hotel-cotswolds |
