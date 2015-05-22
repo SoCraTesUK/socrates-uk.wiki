@@ -10,7 +10,7 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Moreton-in-Marsh)_ | _e.g:No strict schedule, happy to adapt to share a cab_
-Oscar Duignan <oscarduignan@gmail.com> and Max Appiah | paddington train to moreton-in-marsh then taxi | 13:59 Thursday | Anyone interested in sharing a taxi or meeting up for the train ride let me know (we depart paddington at 12:20) and haven't got reserved seats!
+Oscar Duignan <oscarduignan@gmail.com> and Max Appiah | paddington train to moreton-in-marsh then taxi | 13:59 Thursday | Anyone interested in sharing a taxi or meeting up for the train ride let me know (we depart paddington at 12:20) and haven't got reserved seats! [Kev McCabe] I'll see you guys on the train I have reserved and will share a taxi with you
 ---
     
 
