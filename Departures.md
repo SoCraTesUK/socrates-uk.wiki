@@ -9,8 +9,7 @@ Please organise your cabs and lift sharings guys to avoid missing trains and so 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from MIM at 15:08_ | _e.g:Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available._
----
-
+[Kev McCabe] (https://twitter.com/bigmadkev) | Train | Sunday Departs MIM 14:08 Arrives PAD 16:05 | Anyone want to share a taxi from the grounds to the station 
 #### Previous Editions
 
 **[[z2014-Departures]]**
