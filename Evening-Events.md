@@ -3,6 +3,12 @@ So, what do you want to do to relax and have a good time with other software cra
 ---
 
 [Example] I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
+---
+Games I'm happy to bring [Kev McCabe] (https://twitter.com/bigmadkev)
+* I found an english version of the [werewolf game] (http://www.amazon.co.uk/Asmodee-Editions-849418-Werewolves-Millers/dp/B0009Z3M8S)
+* [Release!] (https://www.kickstarter.com/projects/627324241/release-the-game)
+* [Cards against humanity] (https://cardsagainsthumanity.com/) (UK Edition + 6 US Expansion Packs)
+* [Get Kanban Game] (http://getkanban.com/)
 
 ---
 
