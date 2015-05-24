@@ -10,7 +10,7 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-[A Person](https://twitter.com/#) | [Another Person](https://twitter.com/#)
+Ruben (https://twitter.com/regiluze) | 
 ---
 
 #### Previous Editions
