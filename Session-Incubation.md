@@ -2,15 +2,6 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
-### EXAMPLE 
-
-*Hosted by [Your Name](https://twitter.com/yourname)*
-
-In this session we will be working on some amazing things. And talking a lot. You should be there.
-
-**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
-
----
 ### Apache Spark Case Study
 
 *Hosted by [Brad Jacques](http://www.meetup.com/members/9047803/)*
@@ -22,6 +13,16 @@ Session 1: Presentation on the problem domain and how Apache Spark can be used t
 Session 2: (Depending on Interest) A deep dive into an example project showing how I have used Java 8 + Spring + Maven + Apache Spark API.
 
 **Interested:** [No one yet](https://twitter.com/no-one-yet)
+---
+
+### EXAMPLE 
+
+*Hosted by [Your Name](https://twitter.com/yourname)*
+
+In this session we will be working on some amazing things. And talking a lot. You should be there.
+
+**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+
 ---
 
 **[[z2014-Session-Incubation]]**
