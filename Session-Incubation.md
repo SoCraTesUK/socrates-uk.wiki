@@ -13,6 +13,7 @@ Session 1: Presentation on the problem domain and how Apache Spark can be used t
 Session 2: (Depending on Interest) A deep dive into an example project showing how I have used Java 8 + Spring + Maven + Apache Spark API.
 
 **Interested:** [No one yet](https://twitter.com/no-one-yet)
+
 ---
 
 ### EXAMPLE 
