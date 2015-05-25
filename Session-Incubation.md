@@ -11,6 +11,18 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
 ---
+### Apache Spark Case Study
+
+*Hosted by [Brad Jacques](http://www.meetup.com/members/9047803/)*
+
+I have spent the last 2 months working on a proof of concept for Trade Surveillance within a bank (i.e. trying to catch traders doing something they're not supposed to be doing) using Apache Spark.
+
+Session 1: Presentation on the problem domain and how Apache Spark can be used to solve big data problems better than more traditional RDBMS approaches. I will cover the architecture of the PoC code, and show automated tests, and deployment, so you can get started with your own projects.
+
+Session 2: (Depending on Interest) A deep dive into an example project showing how I have used Java 8 + Spring + Maven + Apache Spark API.
+
+**Interested:** [No one yet](https://twitter.com/no-one-yet)
+---
 
 **[[z2014-Session-Incubation]]**
 
