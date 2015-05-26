@@ -3,6 +3,7 @@
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [A Person](https://twitter.com/#)            | [Another Person](https://twitter.com/#)
+Seb (https://twitter.com/SebHeglmeier) | Daniel Zappold
 
 ### Need a roommate?
 
