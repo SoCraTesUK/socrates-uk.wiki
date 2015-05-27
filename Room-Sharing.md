@@ -3,7 +3,7 @@
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [A Person](https://twitter.com/#)            | [Another Person](https://twitter.com/#)
-Seb (https://twitter.com/SebHeglmeier) | Daniel Zappold
+[Seb](https://twitter.com/SebHeglmeier) | [Daniel Zappold](https://twitter.com/dzappold)
 [Erik Talboom](https://twitter.com/talboomerik) | [Koen Metsu](https://twitter.com/koenmetsu)
 [Ruben](https://twitter.com/regiluze) | [Vicenç](https://twitter.com/vgaltes)
 
