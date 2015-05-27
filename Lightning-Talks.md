@@ -7,6 +7,7 @@ Name                        | Title
 Your Name         | Some cool stuff
 [Example] [Kev McCabe](http://twitter.com/bigmadkev) | CFML is a grandad of web but it's still here and worth looking at
 [Alastair Smith](https://www.twitter.com/alastairs) | Minimum Viable Cathedrals
+[Mash](https://www.twitter.com/mashooq) | Mindful Pairing
 
 ---
 
