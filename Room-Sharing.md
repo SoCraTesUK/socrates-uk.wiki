@@ -5,6 +5,7 @@ Room Member 1             | Room Member 2
 [A Person](https://twitter.com/#)            | [Another Person](https://twitter.com/#)
 Seb (https://twitter.com/SebHeglmeier) | Daniel Zappold
 [Erik Talboom](https://twitter.com/talboomerik) | [Koen Metsu](https://twitter.com/koenmetsu)
+Ruben (https://twitter.com/regiluze) | [David Heath](https://twitter.com/dgheath21)
 
 ### Need a roommate?
 
@@ -12,7 +13,6 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Ruben (https://twitter.com/regiluze) | 
 [Gil](https://github.com/LuRsT) |
 ---
 
