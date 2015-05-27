@@ -13,6 +13,12 @@ Games I'm happy to bring [Kev McCabe] (https://twitter.com/bigmadkev)
 
 ---
 
+### Hiking!
+
+* [Henrik](http://twitter.com/henrik), [Tomas](http://twitter.com/tskogberg) and [Victor](http://twitter.com/ariassp) from [Auctionet](http://dev.auctionet.com/) will probably go hiking when we get a chance. We've arranged a few programmer hikes in Sweden and they're good fun.
+
+---
+
 #### Previous Editions
 
 **[[z2014-Evening-Events]]**
