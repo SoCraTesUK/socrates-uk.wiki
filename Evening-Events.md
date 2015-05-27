@@ -10,8 +10,9 @@ Games I'm happy to bring [Kev McCabe] (https://twitter.com/bigmadkev)
 * [Release!] (https://www.kickstarter.com/projects/627324241/release-the-game)
 * [Cards against humanity] (https://cardsagainsthumanity.com/) (UK Edition + 6 US Expansion Packs)
 * [Get Kanban Game] (http://getkanban.com/)
+
 ---
-[Daniel Zappold](https://twitter.com/dzappold)
+Games offered by [Daniel Zappold](https://twitter.com/dzappold)
 * I've german version of werewolf game (including such customised roles like Jason ;-p )
 ---
 
