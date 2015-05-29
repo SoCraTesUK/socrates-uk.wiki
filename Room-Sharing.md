@@ -16,7 +16,7 @@ Put your name down, either on your own or next to someone else.
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 [Gil](https://github.com/LuRsT) | [David Heath](https://twitter.com/dgheath21)
- | [Julian](https://twitter.com/julianghionoiu)
+ | [Julian](https://twitter.com/julianghionoiu) | [Ivan Kusalic](https://twitter.com/ikusalic)
 ---
 
 #### Previous Editions
