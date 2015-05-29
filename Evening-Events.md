@@ -16,6 +16,12 @@ Games offered by [Daniel Zappold](https://twitter.com/dzappold)
 * I've german version of werewolf game (including such customised roles like Jason ;-p )
 
 ---
+I have practice and studied Tai Chi and other Chinese martial arts for many years. If anyone is interested, I'm happy to lead an introduction/practice of either:
+
+1. relaxed stretching and movement for health
+2. the practical martial application of Tai Chi in a fun, safe and controlled manner
+
+---
 
 ### Hiking!
 
