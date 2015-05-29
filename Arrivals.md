@@ -15,6 +15,7 @@ Oscar Duignan <oscarduignan@gmail.com> and Max Appiah | paddington train to more
 [Nicholas Earnshaw](mailto:nick@earnshaw.org.uk) | Train from Paddington to Moreton-in-marsh | Thursday afternoon | Flexible. Happy to adapt time to suit.
 Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Hereford) to Moreton-in-marsh | 16:42 Thursday | Keen to share a taxi if possible
 [Henrik Nyh](http://henrik.nyh.se) | Train from Paddington to Moreton-in-Marsh | 15:54 Thursday | Travelling with 2 co-workers so we'll share a taxi.
+[Julian](https://twitter.com/julianghionoiu) | Train from Paddington / Taxi | 15:54 Thursday | No strict schedule, happy to adapt to share a cab
 
 ---
     
