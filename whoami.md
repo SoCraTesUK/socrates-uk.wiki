@@ -3,3 +3,4 @@
 * [Alastair Smith](https://twitter.com/alastairs): Dev at [Redgate](http://www.red-gate.com/) in Cambridge. Founder of the Cambridge Software Craftsmanship Community, co-organiser of DDD East Anglia. Mostly C# and desktop .NET, some web .NET with JavaScript and Typescript.
 * [Ryan Alexander](https://twitter.com/rnalexander): Lead Dev at [Money Advice Service](https://www.moneyadviceservice.org.uk/) in London.  Ruby, Python, Java, Scala, Javascript... 
 * [Franziska (Franzi) Sauerwein](https://twitter.com/singsalad): Software Crafter from Germany, mostly working on business software with Java, organizing local code retreats, hackathons, coding dojos and tech talks.
+* [Samir Talwar](https://twitter.com/SamirTalwar): LSCC organiser, software crafter and Spongebob Squarepants fanboy.
