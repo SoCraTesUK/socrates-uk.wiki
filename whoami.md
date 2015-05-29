@@ -5,3 +5,4 @@
 * [Franziska (Franzi) Sauerwein](https://twitter.com/singsalad): Software Crafter from Germany, mostly working on business software with Java, organizing local code retreats, hackathons, coding dojos and tech talks.
 * [Samir Talwar](https://twitter.com/SamirTalwar): LSCC organiser, software crafter and Spongebob Squarepants fanboy.
 * [Ross Huggett](https://twitter.com/rosshuggett): Software Engineer in London. I spend most of my time making software for a company called [Envirtual](http://www.envirtual.co.uk).
+* [Chris Whitworth](https://twitter.com/cawhitworth): Also a [Redgater](http://www.red-gate.com/). I've never founded anything, and I don't organise anything.
