@@ -6,6 +6,7 @@ Room Member 1             | Room Member 2
 [Seb](https://twitter.com/SebHeglmeier) | [Daniel Zappold](https://twitter.com/dzappold)
 [Erik Talboom](https://twitter.com/talboomerik) | [Koen Metsu](https://twitter.com/koenmetsu)
 [Ruben](https://twitter.com/regiluze) | [Vicenç](https://twitter.com/vgaltes)
+[Chris](https://twitter.com/c089) | [Franzi](https://twitter.com/Singsalad)
 
 ### Need a roommate?
 
