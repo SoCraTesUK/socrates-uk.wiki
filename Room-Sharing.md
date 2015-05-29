@@ -8,6 +8,9 @@ Room Member 1             | Room Member 2
 [Chris](https://twitter.com/c089) | [Franzi](https://twitter.com/Singsalad)
 Michael Brearley | Dinesh Sharma
 Ramesan Naik | Sameer Garg
+Samir Talwar | Felipe Fernandez
+Amir Bazazi | Robert Firek
+Mateu Adsuara | Jim Suchy
 
 ### Need a roommate?
 
