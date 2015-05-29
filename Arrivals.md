@@ -14,6 +14,8 @@ Oscar Duignan <oscarduignan@gmail.com> and Max Appiah | paddington train to more
 [Brad Jacques](http://www.meetup.com/members/9047803/) | Would like to share a car on Thursday after work if anyone is driving. Otherwise I'll be catching a train from Paddington | 18:22 Thursday | Happy to pay share in petrol, or taxi from moreton-in-marsh to the venue
 [Nicholas Earnshaw](mailto:nick@earnshaw.org.uk) | Train from Paddington to Moreton-in-marsh | Thursday afternoon | Flexible. Happy to adapt time to suit.
 Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Hereford) to Moreton-in-marsh | 16:42 Thursday | Keen to share a taxi if possible
+[Henrik Nyh](http://henrik.nyh.se) | Train from Paddington to Moreton-in-Marsh | 15:54 Thursday | Travelling with co-workers so we'll share a taxi.
+
 ---
     
 
