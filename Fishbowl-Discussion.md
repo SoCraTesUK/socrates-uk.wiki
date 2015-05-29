@@ -6,6 +6,10 @@ Put your idea at the top of the following list, separated by horizontal bars (us
 
 ---
 
+Lean Product Development: friend or foe of Software Craftsmanship?
+
+---
+
 [Example] Why do we need a code of conduct?
 
 ---
