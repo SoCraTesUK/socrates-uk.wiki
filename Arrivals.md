@@ -17,6 +17,7 @@ Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Here
 [Henrik Nyh](http://henrik.nyh.se) | Train from Paddington to Moreton-in-Marsh | 15:54 Thursday | Travelling with 2 co-workers so we'll share a taxi.
 [Julian](https://twitter.com/julianghionoiu) | Train from Paddington / Taxi | 15:54 Thursday | No strict schedule, happy to adapt to share a cab
 [Gil](https://twitter.com/lurst) | Train from Oxford to Moreton-in-Marsh | 15:54 Thursday | Would share a cab with anyone
+[Ross Huggett](https://twitter.com/rosshuggett) | Car from Clapham South, London | Thursday Afternoon | I've got a couple of spaces in my (little!) car if anyone wants to jump in.
 ---
     
 
