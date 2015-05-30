@@ -7,6 +7,7 @@ Name                        | Title
 [Alastair Smith](https://www.twitter.com/alastairs) | Minimum Viable Cathedrals
 [Mash](https://www.twitter.com/mashooq) | Mindful Pairing
 [Gil](https://twitter.com/lurst) | Naming Things
+[Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
 
 ---
 
