@@ -18,6 +18,7 @@ Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Here
 [Julian](https://twitter.com/julianghionoiu) | Train from Paddington / Taxi | 15:54 Thursday | No strict schedule, happy to adapt to share a cab
 [Gil](https://twitter.com/lurst) | Train from Oxford to Moreton-in-Marsh | 15:54 Thursday | Would share a cab with anyone
 [Ross Huggett](https://twitter.com/rosshuggett) | Car from Clapham South, London | Thursday Afternoon | I've got a couple of spaces in my (little!) car if anyone wants to jump in.
+[Georgina McFadyen](https://twitter.com/gemcfadyen) | Train from London Paddington to Moreton-in-Marsh departing: 13:22, then taxi | Thursday, Moreton-in-Marsh 14:53 | Happy to share a taxi from Moreton-in-Marsh to the Farncombe center if anyone else is on the same train
 ---
     
 
