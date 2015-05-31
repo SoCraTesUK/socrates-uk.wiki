@@ -35,7 +35,7 @@ Champions league final
 ---
 Crossfit [fakih]
 
-*  Let's have a SoCraTes WOD!
+* Let's have a SoCraTes WOD!
 ---
 
 #### Previous Editions
