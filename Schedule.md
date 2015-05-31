@@ -30,4 +30,4 @@
 - 09:00-12:00 Option 1: walking in countryside or code retreat if rainy weather - mud likely, bring boots!
 - 09:00-12:00 Option 2: hack and tell session
 - 12:00-13:30 Lunch
-- Departures
+- [Departures](https://github.com/lscc/socrates-uk/wiki/Departures)
