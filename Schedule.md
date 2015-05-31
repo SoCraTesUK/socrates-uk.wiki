@@ -1,33 +1,33 @@
-### Thursday (starts at 5:00pm)
-- [People arriving](Arrivals), setup rooms
-- Intro (with stand-up starts)
-- Logistics
-- Lightning talks
-- Dinner
-- Bar
-
+### Thursday
+- 14:00 [People arriving](Arrivals), setup rooms
+- 17:00 Introductions around the circle
+- 18:00 Lightning talks
+- 19:00 Dinner
+- 20:00 Informal sessions and conversation
  
-### Friday (starts at 9:00am)
-- [The Published Schedule Board as at 10:00 13-June-2014](http://www.bradley256.webspace.virginmedia.com/download/socrates-board-friday.jpg)
-- Opening
-- Session proposals
-- Unconference
-- ???: Lunch
-- Unconference
-- Dinner
-- Fishbowl
+### Friday
+- 07:45-08:45 Breakfast
+- 09:00-10:00 Opening circle and session proposals
+- 10:00-13:00 Sessions
+- 13:00-14:00 Lunch
+- 14:00-17:00 Sessions
+- 17:00-18:00 Reflections on the day
+- 19:00 Dinner
+- 20:00 Informal sessions and conversation
  
-### Saturday (starts at 9:00am)
-- [The Published Schedule Board as at 10:00 14-June-2014](https://www.flickr.com/photos/34624357@N03/14438389403/lightbox/)
-- Session proposals
-- Unconference
-- Lunch
-- Unconference
-- Retrospective
-- Dinner
-- Closing
+### Saturday
+- 08:00-09:00 Breakfast
+- 09:00-10:00 Opening circle and session proposals
+- 10:00-13:00 Sessions
+- 13:00-14:00 Lunch
+- 14:00-17:00 Sessions
+- 17:00-18:00 Reflections on the day / Close the Open Space
+- 19:00 Dinner
+- 20:00 Informal sessions and conversation
 
 ### Sunday
-- Walk OR bar-coding
-- Lunch
-- [Departures](Departures) (may need to have board so people can share taxis/cars)
+- 08:00-09:00 Breakfast
+- 09:00-12:00 Option 1: walking in countryside or code retreat if rainy weather - mud likely, bring boots!
+- 09:00-12:00 Option 2: hack and tell session
+- 12:00-13:30 Lunch
+- Departures
