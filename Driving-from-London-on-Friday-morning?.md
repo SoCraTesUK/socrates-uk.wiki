@@ -1,0 +1,1 @@
+There are three of us who might need a lift (pending rail strikes!) from London on the Friday morning. Let me know and we can split costs etc.
