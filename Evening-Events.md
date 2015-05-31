@@ -30,7 +30,7 @@ I have practice and studied Tai Chi and other Chinese martial arts for many year
 ---
 Champions league final
 
-* I ([Vicenç](http://twitter.com/vgaltes) am a FC Barcelona fan. What better way to relax (?) than watching the final and taking a beer? :-)
+* I ([Vicenç](http://twitter.com/vgaltes)) am a FC Barcelona fan. What better way to relax (?) than watching the final and taking a beer? :-)
 
 ---
 
