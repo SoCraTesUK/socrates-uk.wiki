@@ -2,13 +2,25 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Deliberate practice (renamed session from xp2015)
+
+*Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
+
+Although there has never been easier to find information for learning purposes, it is also increasingly difficult to find the best alternatives. In this session Sebastian shares resources, methods and other tips for learning that will make developers better at their work. Being better at work, will ultimately make work itself more rewarding. It is targeted at both junior and senior developers who want to learn more about:
+1. Theoretical resources such as books, courses, developer magazines, code casts and pod casts.
+2. Practical resources such as programming katas, pet projects, courses, open source and how to maximize on-the-job training.
+3. How to use technology to aid in learning.
+4. Ensure that value is added on learning investments, and how to avoid common pitfalls.
+
+**Interested:** [No one yet](https://twitter.com/no-one-yet)
+
 ### Code comprehension survey (research)
 
 *Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
 
 I've been in contact with one of the professor's at the local university (Blekinge Institute of Technology). They have been trying to conduct a survey on code comprehension on students, but the results were inconclusive. Ive been given the survey along with permission to carry it out. Can you think of a better place to conduct such a thing than at a Software Craftsmanship Conference? 
 
-**Interested:** [No one yet](https://twitter.com/00Zeb)
+**Interested:** [No one yet](https://twitter.com/no-one-yet)
 
 ---
 ### Apache Spark Case Study
