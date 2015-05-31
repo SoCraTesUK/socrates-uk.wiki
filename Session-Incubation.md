@@ -4,8 +4,8 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ### Deliberate practice (renamed session from xp2015)
 
-*Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
-30s video pitch: https://vimeo.com/128718994
+*Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*  
+30s video pitch: https://vimeo.com/128718994  
 Although there has never been easier to find information for learning purposes, it is also increasingly difficult to find the best alternatives. In this session Sebastian shares resources, methods and other tips for learning that will make developers better at their work. It is targeted at both junior and senior developers who want to learn more about:  
 1. Theoretical resources such as books, courses, developer magazines, code casts and pod casts.  
 2. Practical resources such as programming katas, pet projects, courses, open source and how to maximize on-the-job training.  
