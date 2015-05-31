@@ -8,6 +8,7 @@ Name                        | Title
 [Mash](https://www.twitter.com/mashooq) | Mindful Pairing
 [Gil](https://twitter.com/lurst) | Naming Things
 [Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
+[Vicenç](https://twitter.com/vgaltes) | Mutation testing
 
 ---
 
