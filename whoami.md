@@ -8,3 +8,4 @@
 * [Chris Whitworth](https://twitter.com/cawhitworth): Also a [Redgater](http://www.red-gate.com/). I've never founded anything, and I don't organise anything.
 * [Gil](https://twitter.com/lurst): Software developer based in Oxford, I work at [2degreesnetwork](https://2degreesnetwork) and I am the organizer of the [Oxford Python Meetup](http://www.meetup.com/oxfordpython/).
 * [Danny Shisler](https://twitter.com/dannyshisler): CTO at Crowdmix in London, currently employing (and learning an enormous amount from) a large and growing team of Software Craftsmen.
+* [John Corcoran](http://twitter.com/johnj_corcoran): Software developer at [7digital](http://www.7digital.com) in London.
