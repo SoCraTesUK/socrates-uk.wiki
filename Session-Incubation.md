@@ -2,7 +2,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
-### Code comprehension survey
+### Code comprehension survey (research)
 
 *Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
 
