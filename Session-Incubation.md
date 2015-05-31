@@ -2,6 +2,15 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Code comprehension survey
+
+*Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
+
+I've been in contact with one of the professor's at the local university (Blekinge Institute of Technology). They have been trying to conduct a survey on code comprehension on students, but the results were inconclusive. Ive been given the survey of the professor, and have gotten the permission to carry it out on Socrates. Can you think of a better place to conduct such a thing than at a Software Craftsmanship Conference? 
+
+**Interested:** [No one yet](https://twitter.com/00Zeb)
+
+---
 ### Apache Spark Case Study
 
 *Hosted by [Brad Jacques](http://www.meetup.com/members/9047803/)*
