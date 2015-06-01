@@ -11,6 +11,7 @@ Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Moreton-in-Marsh)_ | _e.g:No strict schedule, happy to adapt to share a cab_
 Oscar Duignan <oscarduignan@gmail.com> and Max Appiah | paddington train to moreton-in-marsh then taxi | 13:59 Thursday | Anyone interested in sharing a taxi or meeting up for the train ride let me know (we depart paddington at 12:20) and haven't got reserved seats! [Kev McCabe] I'll see you guys on the train and will share a taxi with you
+Clément @clem_bouillier | Heathrow, then paddington train to moreton-in-marsh then taxi | arrival at 7:40 in Heathrow, no special schedule, probably take train at 12:20 Thursday | Happy to share time in London before taking train, or even get some suggestions of great things to do in London Thursday morning :).
 [Brad Jacques](http://www.meetup.com/members/9047803/) | Train from Clapham Junction (change at Reading) | 15:54 Thursday | Would like to share a taxi from moreton-in-marsh to the venue
 [Nicholas Earnshaw](mailto:nick@earnshaw.org.uk) | Train from Paddington to Moreton-in-marsh | Thursday afternoon | Flexible. Happy to adapt time to suit.
 Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Hereford) to Moreton-in-marsh | 16:42 Thursday | Keen to share a taxi if possible
