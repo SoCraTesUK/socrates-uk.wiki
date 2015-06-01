@@ -10,3 +10,4 @@
 * [Danny Shisler](https://twitter.com/dannyshisler): CTO at Crowdmix in London, currently employing (and learning an enormous amount from) a large and growing team of Software Craftsmen.
 * [John Corcoran](http://twitter.com/johnj_corcoran): Software developer at [7digital](http://www.7digital.com) in London.
 * [Clément Bouillier](http://twitter.com/clem_bouillier): freelance software craftsman (or trying to be ;)) in Lyon (France). Fan of community meetups, co-organize Microsoft User Group, Coding Dojos and Human Talks in Lyon. Have worked mainly in .NET for 10y, but some experiences in PHP, Java, Android last 3y.
+* [Matthew Butt](http://twitter.com/bnathyuw): Software developer at [7digital](http://www.7digital.com) where I also coordinate our Technical Academy.
