@@ -6,6 +6,12 @@ Put your idea at the top of the following list, separated by horizontal bars (us
 
 ---
 
+"How to avoid" what happen to agile for software craftsmanship
+
+_(i.e being reduced to some practices and methodologies, badly applied by some by-the-book readers!)_
+
+---
+
 Lean Product Development: friend or foe of Software Craftsmanship?
 
 ---
