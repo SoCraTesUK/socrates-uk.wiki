@@ -13,6 +13,7 @@ Although there has never been easier to find information for learning purposes, 
 4. Ensure that value is added on learning investments, and how to avoid common pitfalls.
 
 **Interested:** [No one yet](https://twitter.com/no-one-yet)
+[sameergarg](https://twitter.com/sameergarg)
 
 ### Code comprehension survey (research)
 
