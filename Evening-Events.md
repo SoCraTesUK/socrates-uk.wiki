@@ -42,6 +42,10 @@ Crossfit ([Houssam](http://twitter.com/houssamfakih))
 
 ---
 
+As per the example, I will bring a guitar to annoy the other guests with. ([Chris W](https://twitter.com/cawhitworth))
+
+---
+
 #### Previous Editions
 
 **[[z2014-Evening-Events]]**
