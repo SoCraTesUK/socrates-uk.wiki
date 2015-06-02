@@ -9,7 +9,7 @@ Name                        | Title
 [Gil](https://twitter.com/lurst) | Naming Things
 [Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
 [Vicenç](https://twitter.com/vgaltes) | Mutation testing
-
+[Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 ---
 
 #### Previous Editions
