@@ -11,4 +11,4 @@
 * [John Corcoran](http://twitter.com/johnj_corcoran): Software developer at [7digital](http://www.7digital.com) in London.
 * [Clément Bouillier](http://twitter.com/clem_bouillier): freelance software craftsman (or trying to be ;)) in Lyon (France). Fan of community meetups, co-organize Microsoft User Group, Coding Dojos and Human Talks in Lyon. Have worked mainly in .NET for 10y, but some experiences in PHP, Java, Android last 3y.
 * [Matthew Butt](http://twitter.com/bnathyuw): Software developer at [7digital](http://www.7digital.com) where I also coordinate our Technical Academy.
-* [Christo Fogelberg](http://twitter.com/cfogelberg): Product Support Engineer at [Palantir](https://www.palantir.com)
+* [Christo Fogelberg](http://twitter.com/cfogelberg): Support Engineer at [Palantir](https://www.palantir.com)
