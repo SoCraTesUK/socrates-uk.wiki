@@ -10,6 +10,7 @@ Michael Brearley | Dinesh Sharma
 Ramesan Naik | Sameer Garg
 Amir Bazazi | Robert Firek
 Mateu Adsuara | Jim Suchy
+[Gil](https://github.com/LuRsT) | [David Heath](https://twitter.com/dgheath21)
 
 ### Need a roommate?
 
@@ -17,7 +18,6 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-[Gil](https://github.com/LuRsT) | [David Heath](https://twitter.com/dgheath21)
  | [Julian](https://twitter.com/julianghionoiu)
 [Sebastian Larsson](https://twitter.com/00Zeb)| [Ivan Kusalic](https://twitter.com/ikusalic)
 ---
