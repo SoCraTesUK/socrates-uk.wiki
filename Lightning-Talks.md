@@ -10,6 +10,7 @@ Name                        | Title
 [Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
 [Vicenç](https://twitter.com/vgaltes) | Mutation testing
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
+[TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
 ---
 
 #### Previous Editions
