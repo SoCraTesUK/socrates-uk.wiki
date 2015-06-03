@@ -79,6 +79,30 @@ This excellent game was created by [Olivier Azeau](https://twitter.com/oaz)*
 **Interested:** 
 
 ---
+
+---
+
+### JavaScript state of the union 
+
+*Hosted by [Chris](https://twitter.com/c089)*
+
+A show-and-tell session for all your favourite JavaScript-related things. Awesome libraries and better tooling like assertion libs, type checker addons, refactoring tools, ES6, etc. Whatever helps you craft good JavaScript, please share it in this session.
+
+**Interested:** 
+
+---
+
+### PowerPoint Karaoke
+
+*Hosted by [Chris](https://twitter.com/c089)*
+
+you come with a drink, get a random topic/slide deck and can train your public speaking skills. it's also incredibly fun. if you have awesome slide decks suitable for this please send them to me :)
+
+**Interested:** 
+
+---
+
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
