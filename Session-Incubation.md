@@ -61,6 +61,24 @@ XP Practices are built on a strong set of values. These are: Simplicity, Communi
 
 ---
 
+### Software Ball
+*Hosted by [Johan Martinsson](https://twitter.com/johan_alps)*
+
+Play a game without computers, you'll work as a team during 6 sprints trying to satisfy you costumer with the least amount of effort
+
+The scoring system of the game is designed such that when the programmers fulfill the user needs, they score points and the more they need to change their code, the more they lose points.
+As a consequence, the way to highest scores is to
+create adaptable components that can be easily re-arranged when the user needs change
+not over-generalize when simple code does the job
+keep a clean code base (for example, no code duplication) to avoid costly code changes
+
+Once at home you can play this game even with non technical people. Developers might learn some design, and non technical people will get a better idea of the tradeoffs developers face (make it general or specific? refactor now later?)
+
+This excellent game was created by [Olivier Azeau](https://twitter.com/oaz)*
+
+**Interested:** 
+
+---
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
