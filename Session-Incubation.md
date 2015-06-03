@@ -37,6 +37,20 @@ Session 2: (Depending on Interest) A deep dive into an example project showing h
 
 ---
 
+### Information Radiators 2015
+
+*Hosted by [Chris W](https://twitter.com/cawhitworth)*
+
+We had an interesting session last year on information radiators; it focused quite heavily on what I'd think of now as fairly traditional approaches - primarily, build-status dashboards and graphs on big TV screens.
+
+Since then, at Redgate we've been experimenting with some other approaches, combining conventional whiteboards and dashboards on screens with LED light strips and microcontrollers, to see if anything grabs people attention a bit more.
+
+If anyone else has any interesting thoughts/ideas/things they've built in this area, come along and share - or if you're just interested in finding out what other people are doing in this area, also come along. I'm really specifically interested in non-traditional ideas here - klaxons, flashing lights, automated poking-sticks - rather than just the usual 'sad face on a monitor' type deals.
+
+**Interested:**
+
+---
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
