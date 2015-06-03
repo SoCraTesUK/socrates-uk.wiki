@@ -36,6 +36,8 @@ Champions league final
 
 +1 for beer & football and FC Barcelona fan :) ([Victor](http://twitter.com/ariassp))
 
+One more Barça supporter ([Felipe] (https://twitter.com/felipefzdz))
+
 ---
 
 Crossfit ([Houssam](http://twitter.com/houssamfakih))
