@@ -13,6 +13,7 @@ Name                        | Title
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
 [Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
+[Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
 ---
 
 #### Previous Editions
