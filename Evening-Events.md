@@ -50,6 +50,16 @@ As per the example, I will bring a guitar to annoy the other guests with. I can'
 
 ---
 
+### PowerPoint Karaoke
+
+*Hosted by [Chris](https://twitter.com/c089)*
+
+you come with a drink, get a random topic/slide deck and can train your public speaking skills. it's also incredibly fun. if you have awesome slide decks suitable for this please send them to me :)
+
+**Interested:** 
+
+---
+
 #### Previous Editions
 
 **[[z2014-Evening-Events]]**
