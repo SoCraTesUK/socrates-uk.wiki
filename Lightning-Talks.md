@@ -11,6 +11,7 @@ Name                        | Title
 [Vicenç](https://twitter.com/vgaltes) | Mutation testing
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
+[Chris Whitworth](https://twitter.com/cawhitworth) | You should definitely go on a developer exchange
 ---
 
 #### Previous Editions
