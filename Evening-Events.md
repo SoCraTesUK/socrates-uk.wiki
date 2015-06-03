@@ -27,6 +27,8 @@ I have practice and studied Tai Chi and other Chinese martial arts for many year
 
 * [Henrik](http://twitter.com/henrik), [Tomas](http://twitter.com/tskogberg) and [Victor](http://twitter.com/ariassp) from [Auctionet](http://dev.auctionet.com/) might go hiking. We've arranged a few programmer hikes in Sweden and they're good fun.
 
+* Interested as well --[Jeroen](https://twitter.com/#!/JeroenDeDauw)
+
 ---
 Champions league final
 
@@ -57,6 +59,12 @@ As per the example, I will bring a guitar to annoy the other guests with. I can'
 you come with a drink, get a random topic/slide deck and can train your public speaking skills. it's also incredibly fun. if you have awesome slide decks suitable for this please send them to me :)
 
 **Interested:** 
+
+---
+
+### Team sports
+
+I'd be interested in doing some team sports if the venue allows for it. Did beachvolley at last years SoCraTes (the Soltau one). --[Jeroen](https://twitter.com/#!/JeroenDeDauw)
 
 ---
 
