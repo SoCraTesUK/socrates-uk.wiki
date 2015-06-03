@@ -16,4 +16,4 @@
 * [Victor Arias](http://twitter.com/ariassp): Developer on [Auctionet](https://auctionet.com) in Sweden, but living in London. Using mostly Ruby nowadays, but interested in math (noob) and computer science.
 * [Sebastian Larsson](http://twitter.com/00Zeb): Swedish developer working as a consultant for Cybercom.
 * [Koen Metsu](http://twitter.com/koenmetsu): Freelance software dev in Belgium. Co-organize Belgian Software Craftsmanship round tables. Mostly use .NET/C#, learning F#.
-* [Ivan Kusalic](https://twitter.com/ikusalic): Coorganizing Berlin’s Software Craftsmanship meetup, Germany's SoCraTes and Global Day of Coderetreat. I've also organized various meetups and Coderetreats. Passionate about well-crafted software. Lately I've developed a taste for functional programming.
+* [Ivan Kusalic](https://twitter.com/ikusalic): Coorganizing Berlin’s Software Craftsmanship meetup, Germany's SoCraTes and Global Day of Coderetreat. Passionate about well-crafted software. Lately developed a taste for functional programming.
