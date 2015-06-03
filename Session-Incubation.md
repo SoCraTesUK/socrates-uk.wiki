@@ -51,6 +51,16 @@ If anyone else has any interesting thoughts/ideas/things they've built in this a
 
 ---
 
+### The values behind XP Practices  
+
+*Hosted by [Mash](https://twitter.com/mashooq)*
+
+XP Practices are built on a strong set of values. These are: Simplicity, Communication, Respect, Courage, and Feedback. In this session I will briefly describe these values and what they mean to me. Then we'll have an open discussion going through the various XP Practices and how they are underpinned by a subset (or some times all) of these values.
+
+**Interested:** [None one yet](https://twitter.com/no-one-yet)
+
+---
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
