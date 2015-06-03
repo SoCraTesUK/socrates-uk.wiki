@@ -34,6 +34,8 @@ Champions league final
 
 +1 for beer & football. i might support Juve just to annoy you Vicenç ([Brad](http://www.meetup.com/members/9047803/))
 
++1 for beer & football and FC Barcelona fan :) ([Victor](http://twitter.com/ariassp))
+
 ---
 
 Crossfit ([Houssam](http://twitter.com/houssamfakih))
