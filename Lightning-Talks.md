@@ -12,6 +12,7 @@ Name                        | Title
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
 [Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange
+[Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 ---
 
 #### Previous Editions
