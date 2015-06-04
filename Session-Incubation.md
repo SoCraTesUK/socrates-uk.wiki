@@ -80,8 +80,6 @@ This excellent game was created by [Olivier Azeau](https://twitter.com/oaz)*
 
 ---
 
----
-
 ### 100% confident with legacy code
 *Hosted by [Johan Martinsson](https://twitter.com/johan_alps)*
 
