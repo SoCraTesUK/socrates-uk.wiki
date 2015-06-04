@@ -33,7 +33,7 @@ Session 1: Presentation on the problem domain and how Apache Spark can be used t
 
 Session 2: (Depending on Interest) A deep dive into an example project showing how I have used Java 8 + Spring + Maven + Apache Spark API.
 
-**Interested:** [Mash](https://twitter.com/mashooq)
+**Interested:** [Mash](https://twitter.com/mashooq), [Felipe](https://twitter.com/felipefzdz)
 
 ---
 
@@ -101,7 +101,7 @@ Find the [setup instructions here](https://github.com/martinsson/EncodeAudioLega
 
 A show-and-tell session for all your favourite JavaScript-related things. Awesome libraries and better tooling like assertion libs, type checker addons, refactoring tools, ES6, etc. Whatever helps you craft good JavaScript, please share it in this session.
 
-**Interested:** [Johan Martinsson](https://twitter.com/johan_alps)*
+**Interested:** [Johan Martinsson](https://twitter.com/johan_alps), [Felipe] (https://twitter.com/felipefzdz)
 
 ---
 ### Code cooking
