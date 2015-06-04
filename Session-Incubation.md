@@ -137,6 +137,16 @@ Following some ideas presented in [TDD, where did it all wrong?](https://vimeo.c
 
 ---
 
+### Mob Programming: Refactoring legacy code
+
+*Hosted by [Franziska](https://twitter.com/singsalad)*
+
+We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) together and hopefully learn from each other. I especially invite beginners to join!
+
+**Interested:** 
+
+---
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
