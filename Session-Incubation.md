@@ -2,6 +2,21 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Competitive Kata Workshop
+
+*Hosted by [Julian Ghionoiu](https://twitter.com/julianghionoiu)* 
+
+I am incubating a new style of coderetreat which focuses on obtaining feedback by competing with other people.
+The session is intensive and aims to make you think about:
+* What slows you down ?
+* What others are doing that makes them faster ?
+ 
+This is a hands-on session where everyone performs the same kata at the same time. The tools I crafted to facilitate this are still in their inception but they are viable. I tried this session at a Code & Beer event and we had good fun.
+
+The ideal number of people is between: 4-8.
+
+Interested: You?
+
 ### Introduction to Nonviolent communication
 
 Hosted by David Heath
