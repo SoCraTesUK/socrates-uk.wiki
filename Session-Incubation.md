@@ -122,6 +122,17 @@ Find the [setup instructions here](https://github.com/martinsson/EncodeAudioLega
 [Julian](https://twitter.com/julianghionoiu)
 
 ---
+
+### Changing Code, Changing Culture
+*Hosted by [Mateu Adsuara](https://twitter.com/demonh3x) and [Georgina McFadyen](https://twitter.com/gemcfadyen)*
+
+If you are struggling with teams resisting to improve their code quality, we are going to provide an exercise that has helped team members to start being comfortable with adding tests to legacy code.
+
+Using the Gilded Rose kata, we will explore using characterisation tests to understand the application after which you could lead by example and host with your legacy teammates.
+
+**Interested:** 
+
+---
 ### JavaScript state of the union 
 
 *Hosted by [Chris](https://twitter.com/c089)*
