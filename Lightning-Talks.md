@@ -4,7 +4,7 @@ Lightning talks should be five minutes or less in length.
 
 Name                        | Title
 ----------------------------|--------------------------------------------------
-[Alastair Smith](https://www.twitter.com/alastairs) | Minimum Viable Cathedrals
+[Alastair Smith](https://www.twitter.com/alastairs) | Minimum Viable Cathedrals [The Craftsman}(http://www.amazon.co.uk/Craftsman-Richard-Sennett-x/dp/0141022094/)
 [Mash](https://www.twitter.com/mashooq) | Mindful Pairing
 [Gil](https://twitter.com/lurst) | Naming Things
 [Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
