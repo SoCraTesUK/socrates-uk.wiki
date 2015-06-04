@@ -21,6 +21,8 @@ I have practice and studied Tai Chi and other Chinese martial arts for many year
 1. relaxed stretching and movement for health
 2. the practical martial application of Tai Chi in a fun, safe and controlled manner
 
+*Interested:* [Christo](http://twitter.com/cfogelberg)
+
 ---
 
 ### Hiking!
@@ -58,7 +60,7 @@ As per the example, I will bring a guitar to annoy the other guests with. I can'
 
 you come with a drink, get a random topic/slide deck and can train your public speaking skills. it's also incredibly fun. if you have awesome slide decks suitable for this please send them to me :)
 
-**Interested:** [Gil](https://twitter.com/lurst)
+**Interested:** [Gil](https://twitter.com/lurst), [Christo](http://twitter.com/cfogelberg)
 
 ---
 
