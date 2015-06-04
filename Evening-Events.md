@@ -30,7 +30,7 @@ I have practice and studied Tai Chi and other Chinese martial arts for many year
 ### Hiking!
 
 * [Henrik](http://twitter.com/henrik), [Tomas](http://twitter.com/tskogberg) and [Victor](http://twitter.com/ariassp) from [Auctionet](http://dev.auctionet.com/) might go hiking. We've arranged a few programmer hikes in Sweden and they're good fun.
-
+* [Rachel](http://twitter.com/rachelcdavies) I already know some hikes around this area and brought a OS map with me which is in the main meeting room for people to look at. I would be happy to share ideas of where we can go easily. In past couple of years I led a hike on Sunday morning but this year I am leaving early this year on Saturday evening. We could do a different walk on one of the evenings or some other time in the day?
 * Interested as well --[Jeroen](https://twitter.com/#!/JeroenDeDauw)
 
 ---
