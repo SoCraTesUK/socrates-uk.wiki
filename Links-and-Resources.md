@@ -100,3 +100,9 @@ The presentation is based on an article written for agile record no 18. You can 
 
 ## Self Care
 [[SelfCareSessionResults]]
+
+## Companies who do developer exchanges/craftsman swaps
+
+[Unruly](http://unruly.co) - speak to Rachel
+
+[Redgate](http://www.red-gate.com) - speak to [Chris](https://twitter.com/cawhitworth)
