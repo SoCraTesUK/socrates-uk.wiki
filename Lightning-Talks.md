@@ -11,7 +11,7 @@ Name                        | Title
 [Vicenç](https://twitter.com/vgaltes) | Mutation testing
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
-[Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange
+[Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange (https://github.com/lscc/socrates-uk/wiki/Places-That-Want-To-Do-Developer-Exchanges)
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 [Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
