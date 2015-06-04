@@ -14,7 +14,7 @@ Name                        | Title
 [Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 [Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
-[Mateu Adsuara](https://twitter.com/demonh3x) | Be more efficient learning
+[Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
 ---
 
 #### Previous Editions
