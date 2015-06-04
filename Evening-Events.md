@@ -22,6 +22,7 @@ I have practice and studied Tai Chi and other Chinese martial arts for many year
 2. the practical martial application of Tai Chi in a fun, safe and controlled manner
 
 *Offered By:* [Tom Oram](http://twitter.com/tomphp)
+
 *Interested:* [Christo](http://twitter.com/cfogelberg)
 
 ---
