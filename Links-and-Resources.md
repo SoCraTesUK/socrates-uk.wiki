@@ -103,8 +103,4 @@ The presentation is based on an article written for agile record no 18. You can 
 
 ## Companies who do developer exchanges/craftsman swaps
 
-[Unruly](http://unruly.co) - speak to Rachel
-
-[Redgate](http://www.red-gate.com) - speak to [Chris](https://twitter.com/cawhitworth)
-
-[7digital](http://www.7digital.com) - speak to [Matthew](https://twitter.com/bnathyuw)
+[[Places That Want To Do Developer Exchanges]]
