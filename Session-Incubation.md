@@ -104,7 +104,19 @@ A show-and-tell session for all your favourite JavaScript-related things. Awesom
 **Interested:** [Johan Martinsson](https://twitter.com/johan_alps)*
 
 ---
+### Code cooking
 
+*Hosted by [Clément Bouillier](https://twitter.com/clem_bouillier)*
+
+Code cooking workshop is inspired from language Learning. The goal is to learn something new in a small group of 3/4 people and a "teacher", practicing and without any explanations of concepts. For a speaking language, you would not explain sentence structure, for code you would not explain functions, vars and so on...
+
+The workflow is : "teacher" write something from scratch, then each people try to rewrite the same from scratch, then quick feedback on how you feel this iteration, then continue on top of previous code, "teacher" add some new things, and so on...the only constraint is that "teacher" can just hint on syntax, but no one has to talk about concepts.
+
+I can just facilitate it if someone wants to try to "teach" something. I can also "teach" basic F#. We can have several groups, observators are welcome, you also learn when observing.
+
+Note: it is totally experimental :). Tried at Ncrafts conf in Paris last month, great feeling for me.
+
+---
 
 ### EXAMPLE 
 
