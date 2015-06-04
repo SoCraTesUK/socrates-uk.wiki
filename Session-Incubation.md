@@ -114,7 +114,7 @@ The workflow is : "teacher" write something from scratch, then each people try t
 
 I can just facilitate it if someone wants to try to "teach" something. I can also "teach" basic F#. We can have several groups, observators are welcome, you also learn when observing.
 
-Note: it is totally experimental :). Tried at Ncrafts conf in Paris last month, great feeling for me.
+Note: it is totally experimental :). Tried at Ncrafts conf in Paris last month, great feeling for me. Credits to [Emmanuel Gaillot](https://twitter.com/egaillot)
 
 ---
 
