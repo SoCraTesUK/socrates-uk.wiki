@@ -15,7 +15,7 @@ Name                        | Title
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 [Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
-[Kev McCabe](https://twitter.com/bigmadkev) | UDP & EUM - (if I can get a demo done today)
+[Kev McCabe](https://twitter.com/bigmadkev) | UDP & UEM - (if I can get a demo done today)
 ---
 
 #### Previous Editions
