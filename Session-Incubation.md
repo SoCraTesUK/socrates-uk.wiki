@@ -2,6 +2,17 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Introduction to Nonviolent communication
+
+Hosted by David Heath
+
+[Nonviolent communication](http://en.wikipedia.org/wiki/Nonviolent_Communication) (also called compassionate communication) was created by Marshall Rosenberg in the 1960s. Its aim is to foster connection between people, and provide a humane way to resolve conflict and strengthen relationships. It emphasises an understanding of universal human needs and recognises that feelings are a signal of unmet (or met) needs. Conflict arises when strategies for meeting needs clash, and if we can express our feelings and needs without judgement we have a much better chance to find mutually compatible strategies.
+
+I could give a short presentation explaining what I have learned about NVC over the past year, and open it up to a group discussion.
+
+Interested: You?
+
+
 ### Deliberate practice (renamed session from xp2015)
 
 *Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*  
