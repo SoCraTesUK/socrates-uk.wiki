@@ -59,7 +59,7 @@ Session 1: Presentation on the problem domain and how Apache Spark can be used t
 
 Session 2: (Depending on Interest) A deep dive into an example project showing how I have used Java 8 + Spring + Maven + Apache Spark API.
 
-**Interested:** [Mash](https://twitter.com/mashooq), [Felipe](https://twitter.com/felipefzdz)
+**Interested:** [Mash](https://twitter.com/mashooq), [Felipe](https://twitter.com/felipefzdz), [Julian](https://twitter.com/julianghionoiu)
 
 ---
 
@@ -119,6 +119,7 @@ Learn how to write non regression tests super-fast! We’ll work in *baby steps*
 Find the [setup instructions here](https://github.com/martinsson/EncodeAudioLegacy).
 
 **Interested:** 
+[Julian](https://twitter.com/julianghionoiu)
 
 ---
 ### JavaScript state of the union 
