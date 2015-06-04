@@ -83,12 +83,12 @@ This excellent game was created by [Olivier Azeau](https://twitter.com/oaz)*
 ### 100% confident with legacy code
 *Hosted by [Johan Martinsson](https://twitter.com/johan_alps)*
 
+[Video demo](https://www.youtube.com/watch?v=qEPb7eqvxes)
 Frustrated you can’t refactor that piece of un-SOLID SH*T because you don’t have tests and it takes too long to write them?
 
 Learn how to write non regression tests super-fast! We’ll work in *baby steps* on a real world application with complex logic and untestable dependencies. We introduce a powerful emerging concept of writing temporary tests that are tailored only for refactoring. It builds upon the techniques Golden Master and approval testing. We show how those work in a world of side effects and untestable dependencies. You’ll also get an understanding of how to apply this approach at any level of testing. We’ll discuss how this goes hand-in-hand with traditional system testing and the practice of TDD.
 
 Find the [setup instructions here](https://github.com/martinsson/EncodeAudioLegacy).
-There's a teaser in the form of a [video here](https://www.youtube.com/watch?v=qEPb7eqvxes)
 
 **Interested:** 
 
