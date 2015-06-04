@@ -82,6 +82,7 @@ This excellent game was created by [Olivier Azeau](https://twitter.com/oaz)*
 
 ### 100% confident with legacy code
 *Hosted by [Johan Martinsson](https://twitter.com/johan_alps)*
+
 [Video demo](https://www.youtube.com/watch?v=qEPb7eqvxes)
 
 Frustrated you can’t refactor that piece of un-SOLID SH*T because you don’t have tests and it takes too long to write them?
