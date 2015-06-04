@@ -118,6 +118,14 @@ Note: it is totally experimental :). Tried at Ncrafts conf in Paris last month, 
 
 ---
 
+### Unit tests should test behaviours but, what does it mean behaviour for you?
+
+*Hosted by [Felipe](https://twitter.com/felipefzdz)*
+
+Following some ideas presented in [TDD, where did it all wrong?](https://vimeo.com/68375232) and [Integrated tests are a scam](https://vimeo.com/80533536) we'll discuss about our definition of behaviour, and therefore, what are the boundaries of our unit tests. 
+
+---
+
 ### EXAMPLE 
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
