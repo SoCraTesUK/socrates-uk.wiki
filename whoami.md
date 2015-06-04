@@ -18,3 +18,4 @@
 * [Koen Metsu](http://twitter.com/koenmetsu): Freelance software dev in Belgium. Co-organize Belgian Software Craftsmanship round tables. Mostly use .NET/C#, learning F#.
 * [Ivan Kusalic](https://twitter.com/ikusalic): Coorganizing Berlin’s Software Craftsmanship meetups, Germany's SoCraTes and Global Day of Coderetreat. Passionate about well-crafted software. Recently developed a taste for functional programming.
 * [Jeroen De Dauw](http://bn2vs.com/): Developer at [Wikimedia Deutschland](https://www.wikimedia.de), working on [Wikidata](https://www.wikidata.org) and associated projects. Interested in optimizing the software development process (and other things). 
+* [Tom Oram](http://twitter.com/tomphp): Developer from West Wales, worked primarily for web in PHP but have a passion for all thing development related. Currently excited about BDD, DDD, Clojure & Haskell.
