@@ -25,6 +25,7 @@ Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Here
 [Vicenç](https://twitter.com/vgaltes) | Train from Paddington / Taxi | 15:54 Thursday | Happy to share a taxi from Moreton-in-Marsh
 [Houssam](https://twitter.com/houssamfakih) | eurostar/train/taxi | Thursday 14:39 (London St Pacreas) 17h24 (Moreton-In-Marsh)| Anyone interested in sharing a taxi or meeting up for the train ride let me know
 [MattF](https://twitter.com/https://twitter.com/forbesmyester) | Train (from Paddington) | 15:54 | Taxi booked for 4pm if anyone wants to share car/cost
+@Brad will join you! 07932 746 361
 [Christo](https://twitter.com/cfogelberg) | Train (from PAD) | 17:24 | Taxi from MiM - nothing booked yet
 [David Heath](https://twitter.com/dgheath21) | Train | 15:54 | Would be great to share taxi/meet others on the train (14:21 from Paddington) 
 [Oliver Nautsch](https://twitter.com/ollispieps) | Train from London Paddington to Moreton-in-Marsh departing: 13:22, taxi  | Thursday, Moreton-in-Marsh 14:53 | taxi 1-2 spaces left |
