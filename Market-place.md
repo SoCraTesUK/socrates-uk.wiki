@@ -1,1 +1,1 @@
-![Market places day 1](https://blog.crafting-labs.fr/images/socratesuk/marketplace.jpg)
+[Direct link to the picture (5mb)](https://blog.crafting-labs.fr/images/socratesuk/marketplace.jpg)![Market places day 1](https://blog.crafting-labs.fr/images/socratesuk/marketplace.jpg)
