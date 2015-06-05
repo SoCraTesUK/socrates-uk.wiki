@@ -2,6 +2,18 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 
 ## Session Ideas
 
+### Test-driven infrastructure
+
+*Hosted by [Julian Ghionoiu](https://twitter.com/julianghionoiu)* 
+
+There is a lot of value in using XP practices to craft and design infrastructure. As a team leader of a infrastructure team I can share some insights with you. I am also interested in hearing your stories.
+
+The session is structured in two parts:
+1. Short presentation about test-driven infrastructure (15 min)
+2. Open discussion about infrastructure design and testing (30 min)
+
+Interested: You?
+
 ### Competitive Kata Workshop
 
 *Hosted by [Julian Ghionoiu](https://twitter.com/julianghionoiu)* 
