@@ -39,3 +39,6 @@ https://github.com/tomphp/phpbook-prototype/tree/master/reactjs
 
 ## Fusion-Reactor
 http://www.fusion-reactor.com/ Great tool for JVM monitoring and insight version 6 in beta it's going to rock production :)
+
+## Functional Calisthenics
+A brief summary of Functional Calisthenics is now available from my blog http://blog.ninjaferret.co.uk/2015/06/05/Introducing-Functional-Calisthenics.html
