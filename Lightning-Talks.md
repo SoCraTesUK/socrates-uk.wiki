@@ -21,7 +21,7 @@ Name                        | Title
 ----------------------------|--------------------------------------------------
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
-[Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
+[Steve Lydford](https://twitter.com/stevelydford) | [Hierarchy of Software Needs](http://www.slideshare.net/SteveLydford1/hierarchy-of-softwareneeds)
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
 [Kev McCabe](https://twitter.com/bigmadkev) | UDP & UEM - (if I can get a demo done today)
 [Rachel Davies](https://twitter.com/rachelcdavies) | Modern XP
