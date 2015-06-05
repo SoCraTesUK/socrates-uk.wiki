@@ -10,7 +10,7 @@ Name                        | Title
 [Mash](https://www.twitter.com/mashooq) | Mindful Pairing
 [Gil](https://twitter.com/lurst) | Naming Things
 [Rob Taylor](https://twitter.com/roberttaylor426) | Always favour the reader
-[Vicenç](https://twitter.com/vgaltes) | Mutation testing
+[Vicenç](https://twitter.com/vgaltes) | Mutation testing [Slides](https://spines.me/p/vgaltes/mutation-testing)
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 [Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange (https://github.com/lscc/socrates-uk/wiki/Places-That-Want-To-Do-Developer-Exchanges)
 ---
