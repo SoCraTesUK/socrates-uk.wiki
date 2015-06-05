@@ -38,6 +38,7 @@ Name                        | Title
 Name                        | Title
 ----------------------------|--------------------------------------------------
 [Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek) | [Shazamcrest](https://github.com/shazam/shazamcrest) - very useful Java testing tool
+[Ryan Alexander](https://twitter.com/rnalexander) | Occupy Hand Signals and why to use them
 ---
 
 #### Previous Editions
