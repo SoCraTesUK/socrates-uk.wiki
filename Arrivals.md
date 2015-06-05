@@ -30,6 +30,7 @@ Tom Oram [@tomphp](https://twitter.com/tomphp) | Train from Carmarthen (via Here
 [Oliver Nautsch](https://twitter.com/ollispieps) | Train from London Paddington to Moreton-in-Marsh departing: 13:22, taxi  | Thursday, Moreton-in-Marsh 14:53 | taxi 1-2 spaces left |
 [Johan Martinsson](https://twitter.com/johan_alps) | Car from Heathrow  | Thursday, Heathrow landing 10:50 | lots of space in car :) |
 [Carlos Fernandez](https://twitter.com/villademor) | Train from London Paddington to Moreton-in-Marsh departing: 13:22, taxi booked at 3pm in Moreton-in-Marsh  | Thursday, Moreton-in-Marsh 14:53 | taxi 1 space left |
+[Asier Barrenetxea ](https://twitter.com/asier_ba) | Train from London Paddington to Moreton-in-Marsh departing: 17:22, taxi booked at 7pm in Moreton-in-Marsh  | Friday, Moreton-in-Marsh 18:54 | taxi |
  
 ---
     
