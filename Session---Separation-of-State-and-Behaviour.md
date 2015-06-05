@@ -1,0 +1,1 @@
+Paper discussing separation of mutable state and behaviour: [Out of the Tarpit](http://shaffner.us/cs/papers/tarpit.pdf)
