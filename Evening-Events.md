@@ -64,6 +64,8 @@ you come with a drink, get a random topic/slide deck and can train your public s
 
 I'd be interested in doing some team sports if the venue allows for it. Did beachvolley at last years SoCraTes (the Soltau one). --[Jeroen](https://twitter.com/#!/JeroenDeDauw)
 
+I have a cricket/baseball set if anyone is interested? - [Ross](https://twitter.com/rosshuggett). Think Tom Brand said he was interested?
+
 ---
 
 ### A High-intensity interval training ([Houssam](http://twitter.com/houssamfakih))
