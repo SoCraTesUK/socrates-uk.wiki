@@ -17,7 +17,6 @@ Name                        | Title
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
 [Kev McCabe](https://twitter.com/bigmadkev) | UDP & UEM - (if I can get a demo done today)
 [Rachel Davies](https://twitter.com/rachelcdavies) | Modern XP
-[Oliver Nautsch](https://twitter.com/ollispieps) | Metaphors
 [Franzi] (https://twitter.com/singsalad) | [How to make more people feel welcome and safe at your conference] (http://slides.com/franziskasauerwein/how-to-make-more-people-feel-welcome-and-safe-at-your-conference/live#/)
 [Amir Bazazi] (https://twitter.com/amirbazazi) | Finding the biting point in pair programming.
 ---
