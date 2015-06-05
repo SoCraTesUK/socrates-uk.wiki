@@ -44,7 +44,7 @@ Champions league final
 
 One more Barça supporter ([Felipe] (https://twitter.com/felipefzdz))
 
-+1 for beer & football :) [Asier](https://twitter.com/asierba_ba)
++1 for beer & football :) [Asier](https://twitter.com/asier_ba)
 
 ---
 
