@@ -143,7 +143,9 @@ If you are struggling with teams resisting to improve their code quality, we are
 Using the Gilded Rose kata, we will explore using characterisation tests to understand the application after which you could lead by example and host with your legacy teammates.
 
 [Gilded Rose source code](https://github.com/emilybache/GildedRose-Refactoring-Kata)
+
 [Gilded Rose source code with approval tests](https://github.com/martinsson/DevelopersAnonymous)
+
 **Interested:** 
 
 ---
