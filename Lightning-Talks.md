@@ -31,6 +31,13 @@ Name                        | Title
 [Matthew Butt](https://twitter.com/bnathyuw) | My experience coordinating the 7digital Technical Academy
 ---
 
+## Saturday 6th June 2015
+
+Name                        | Title
+----------------------------|--------------------------------------------------
+[Your Name](https://twitter.com/yourhandle) | Your Title
+---
+
 #### Previous Editions
 
 **[[z2014-Lightning-Talks]]**
