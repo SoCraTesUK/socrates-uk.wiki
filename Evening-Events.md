@@ -44,6 +44,8 @@ Champions league final
 
 One more Barça supporter ([Felipe] (https://twitter.com/felipefzdz))
 
++1 for beer & football :) [Asier](https://twitter.com/asierba_ba)
+
 ---
 
 As per the example, I will bring a guitar to annoy the other guests with. I can't promise to be any good, though. ([Chris W](https://twitter.com/cawhitworth))
