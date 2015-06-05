@@ -81,7 +81,7 @@ Let's have a SoCraTes Workout (teamwork - 2 persons)
 150 squats, 
 200m run
 
-* check-out
+* check-out : mobility
 
 ---
 
