@@ -1,6 +1,8 @@
 Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
+[**Chat Room**](https://gitter.im/lscc/socrates-uk)
+[**Discourse Forum**](http://www.lsccdiscourse.co.uk/)
 
 ## TLDR
 
