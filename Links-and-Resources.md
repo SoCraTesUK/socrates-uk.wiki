@@ -12,4 +12,4 @@
 
 ## XP Practices & Values
 Following from @mashooq's session [Here is the survey](https://www.surveymonkey.com/r/xpSoCraTesUK2015)
-Here is the results from the votes (https://www.dropbox.com/s/jsql6gz1nhg9n4x/2015-06-05%2011.54.13.jpg?dl=0)
+Here is the results from the votes ![](https://photos-6.dropbox.com/t/2/AACbFndEsgEsgXN66J5aPF9MDA8VUyQgJsxQ_FoUQHg-aw/12/65527/jpeg/32x32/1/_/1/2/2015-06-05%2011.54.13.jpg/CPf_AyABIAIgAyAEIAUgBiAHKAEoAg/PvmQkSbYYG8jyoKyoCPaggDLxFUgPotj-zz3a1VURWE?size=1280x960&size_mode=2)
