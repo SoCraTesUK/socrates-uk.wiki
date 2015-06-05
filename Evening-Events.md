@@ -46,12 +46,6 @@ One more Barça supporter ([Felipe] (https://twitter.com/felipefzdz))
 
 ---
 
-Crossfit ([Houssam](http://twitter.com/houssamfakih))
-
-* Let's have a SoCraTes WOD!
-
----
-
 As per the example, I will bring a guitar to annoy the other guests with. I can't promise to be any good, though. ([Chris W](https://twitter.com/cawhitworth))
 
 ---
@@ -69,6 +63,25 @@ you come with a drink, get a random topic/slide deck and can train your public s
 ### Team sports
 
 I'd be interested in doing some team sports if the venue allows for it. Did beachvolley at last years SoCraTes (the Soltau one). --[Jeroen](https://twitter.com/#!/JeroenDeDauw)
+
+---
+
+A High-intensity interval training ([Houssam](http://twitter.com/houssamfakih))
+
+* Let's have a SoCraTes WOD! 
+Workout (teamwork - 2 persons)
+we start with a: 
+checkin to learn the technique of every movement (pushup, situp, squat)  
+
+then the wod to do with a partner: 
+50 pushups, 
+200m run, 
+100 situps, 
+200m run, 
+150 squats, 
+200m run
+
+then a checkout
 
 ---
 
