@@ -1,0 +1,1 @@
+![Market places day 1](https://blog.crafting-labs.fr/images/socratesuk/marketplace.jpg)
