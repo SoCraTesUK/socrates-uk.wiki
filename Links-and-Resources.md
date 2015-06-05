@@ -31,3 +31,7 @@ Here is the results from the votes https://www.dropbox.com/s/jsql6gz1nhg9n4x/201
 
 ## TDD with Lego
 A discussed with a few people here is the presentation on [TDD with Lego](http://www.infoq.com/presentations/tdd-lego). There is a paid for version from InfoQ Live Sessions which covers the refactoring side a lot better http://www.informit.com/store/test-driven-development-tdd-refactoring-and-pair-programming-9780134035390 (Sorry for promotion but I found this sessions very interesting)
+
+## ReactJS
+Here's the simple example code I showed in the ReactJS/Flux session
+https://github.com/tomphp/phpbook-prototype/tree/master/reactjs
