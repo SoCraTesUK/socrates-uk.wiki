@@ -18,6 +18,7 @@ Name                        | Title
 [Kev McCabe](https://twitter.com/bigmadkev) | UDP & UEM - (if I can get a demo done today)
 [Rachel Davies](https://twitter.com/rachelcdavies) | Modern XP
 [Oliver Nautsch](https://twitter.com/ollispieps) | Metaphors
+[Franzi] (https://twitter.com/singsalad) | How to make your conference more accessible 
 ---
 
 #### Previous Editions
