@@ -20,6 +20,7 @@ Name                        | Title
 [Franzi] (https://twitter.com/singsalad) | [How to make more people feel welcome and safe at your conference] (http://slides.com/franziskasauerwein/how-to-make-more-people-feel-welcome-and-safe-at-your-conference/live#/)
 [Amir Bazazi] (https://twitter.com/amirbazazi) | Finding the biting point in pair programming.
 [Tom Oram] (https://twitter.com/tomphp) | Using Gherkin to Explore a New Language
+[Matthew Butt](https://twitter.com/bnathyuw) | My experience coordinating the 7digital Technical Academy
 ---
 
 #### Previous Editions
