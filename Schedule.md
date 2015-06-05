@@ -6,6 +6,9 @@
 - 20:00 Informal sessions and conversation
  
 ### Friday
+
+[Photo of the Schedule Board for Friday](https://github.com/lscc/socrates-uk/wiki/Market-place)
+
 - 07:45-08:45 Breakfast
 - 09:00-10:00 Opening circle and session proposals
 - 10:00-13:00 Sessions
