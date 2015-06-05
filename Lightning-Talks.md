@@ -37,8 +37,7 @@ Name                        | Title
 
 Name                        | Title
 ----------------------------|--------------------------------------------------
-[Your Name](https://twitter.com/yourhandle) | Your Title
-[Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek) | Shazamcrest - very useful Java testing tool
+[Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek) | [Shazamcrest](https://github.com/shazam/shazamcrest) - very useful Java testing tool
 ---
 
 #### Previous Editions
