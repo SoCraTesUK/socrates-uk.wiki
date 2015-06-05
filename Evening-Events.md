@@ -69,7 +69,7 @@ I'd be interested in doing some team sports if the venue allows for it. Did beac
 ### A High-intensity interval training ([Houssam](http://twitter.com/houssamfakih))
 
 Let's have a SoCraTes Workout (teamwork - 2 persons)
-* Check-in : a warmup to learn the technique of every movement (pushup, situp, squat), then: 
+* Check-in : a warmup to learn the technique of every movement (pushup, situp, squat) 
 
 * WOD to do with a partner: 
 50 pushups, 
@@ -77,7 +77,7 @@ Let's have a SoCraTes Workout (teamwork - 2 persons)
 100 situps, 
 200m run, 
 150 squats, 
-200m run, then
+200m run
 
 * check-out
 
