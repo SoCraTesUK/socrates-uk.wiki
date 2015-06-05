@@ -12,6 +12,7 @@
 - 13:00-14:00 Lunch
 - 14:00-17:00 Sessions
 - 17:00-18:00 Reflections on the day
+- 18:00-19:00 Lightning talks
 - 19:00 Dinner
 - 20:00 Informal sessions and conversation
  
