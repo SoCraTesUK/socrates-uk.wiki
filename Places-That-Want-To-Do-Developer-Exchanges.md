@@ -2,3 +2,4 @@
 - [Redgate](http://www.red-gate.com) - speak to [Chris](https://twitter.com/cawhitworth)
 - [7digital](http://www.7digital.com) - speak to [Matthew](https://twitter.com/bnathyuw)
 - [Mendeley](https://www.mendeley.com/) - speak to [Victor](https://twitter.com/yefforiak)
+- [TIM Group] - speak to [Tom](https://twitter.com/twestmacott)
