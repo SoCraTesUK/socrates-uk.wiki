@@ -8,3 +8,4 @@ References:
 * [Workflows refactoring - Martin Fowler](http://martinfowler.com/articles/workflowsOfRefactoring/#final)
 * [Sandi metz talk 1](https://www.youtube.com/watch?v=8bZh5LMaSmE)
 * [Sandi Metz talk 2](https://www.youtube.com/watch?v=9lv2lBq6x4A)
+* [Refactoring to patterns](http://www.amazon.co.uk/Refactoring-Patterns-Addison-Wesley-Signature-Kerievsky/dp/0321213351)
