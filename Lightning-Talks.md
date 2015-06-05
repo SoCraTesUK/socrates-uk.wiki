@@ -19,6 +19,7 @@ Name                        | Title
 [Rachel Davies](https://twitter.com/rachelcdavies) | Modern XP
 [Oliver Nautsch](https://twitter.com/ollispieps) | Metaphors
 [Franzi] (https://twitter.com/singsalad) | How to make your conference more accessible 
+[Amir Bazazi] (https://twitter.com/amirbazazi) | Finding the biting point in pair programming.
 ---
 
 #### Previous Editions
