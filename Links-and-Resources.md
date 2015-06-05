@@ -36,3 +36,6 @@ A discussed with a few people here is the presentation on [TDD with Lego](http:/
 ## ReactJS
 Here's the simple example code I showed in the ReactJS/Flux session
 https://github.com/tomphp/phpbook-prototype/tree/master/reactjs
+
+## Fusion-Reactor
+http://www.fusion-reactor.com/ Great tool for JVM monitoring and insight version 6 in beta it's going to rock production :)
