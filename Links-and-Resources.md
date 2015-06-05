@@ -1,7 +1,7 @@
 # Links and Resources
 ## Nonviolent communication
 
-Thanks to all who came along to the session on Nonviolent communcation. 
+Thanks to all who came along to [the session on Nonviolent communcation](https://twitter.com/ariassp/status/606763977293578240). 
 
 The [wikipedia article](en.wikipedia.org/wiki/Nonviolent_Communication) gives a good introduction.
 
