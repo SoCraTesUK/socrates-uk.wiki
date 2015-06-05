@@ -1,6 +1,8 @@
-On the evening of Thursday 4th June 2015, we'll host a series of lightning talks to kick off SoCraTes UK. If you're interested, get your name down and a title or a very brief description (if it's longer than a tweet, it's too long) of what you'd like to speak about.
+In the evenings, we'll host a series of lightning talks to kick off SoCraTes UK. If you're interested, get your name down and a title or a very brief description (if it's longer than a tweet, it's too long) of what you'd like to speak about.
 
 Lightning talks should be five minutes or less in length.
+
+## Thursday 4th June 2015
 
 Name                        | Title
 ----------------------------|--------------------------------------------------
@@ -12,6 +14,12 @@ Name                        | Title
 [Georgina](https://twitter.com/gemcfadyen) | Characterisation Tests
 [TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It
 [Chris Whitworth](https://twitter.com/cawhitworth) | You Should Definitely Go On A Developer Exchange (https://github.com/lscc/socrates-uk/wiki/Places-That-Want-To-Do-Developer-Exchanges)
+---
+
+## Friday 5th June 2015
+
+Name                        | Title
+----------------------------|--------------------------------------------------
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 [Steve Lydford](https://twitter.com/stevelydford) | Hierarchy of Software Needs
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
