@@ -13,3 +13,6 @@
 ## XP Practices & Values
 Following from @mashooq's session [Here is the survey](https://www.surveymonkey.com/r/xpSoCraTesUK2015)
 Here is the results from the votes https://www.dropbox.com/s/jsql6gz1nhg9n4x/2015-06-05%2011.54.13.jpg?dl=0
+
+## TDD with Lego
+A discussed with a few people here is the presentation on [TDD with Lego](http://www.infoq.com/presentations/tdd-lego). There is a paid for version from InfoQ Live Sessions which covers the refactoring side a lot better http://www.informit.com/store/test-driven-development-tdd-refactoring-and-pair-programming-9780134035390 (Sorry for promotion but I found this sessions very interesting)
