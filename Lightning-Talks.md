@@ -29,7 +29,7 @@ Name                        | Title
 [Amir Bazazi] (https://twitter.com/amirbazazi) | Finding the biting point in pair programming.
 [Tom Oram] (https://twitter.com/tomphp) | Using Gherkin to Explore a New Language
 [Matthew Butt](https://twitter.com/bnathyuw) | My experience coordinating the 7digital Technical Academy
-[David Heath](https://twitter.com/dgheath21) | Contract testing on GOV.UK
+[David Heath](https://twitter.com/dgheath21) | [Contract testing on GOV.UK](https://github.com/alphagov/govuk-content-schemas)
 
 ---
 
