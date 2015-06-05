@@ -19,6 +19,7 @@ Name                        | Title
 [Rachel Davies](https://twitter.com/rachelcdavies) | Modern XP
 [Franzi] (https://twitter.com/singsalad) | [How to make more people feel welcome and safe at your conference] (http://slides.com/franziskasauerwein/how-to-make-more-people-feel-welcome-and-safe-at-your-conference/live#/)
 [Amir Bazazi] (https://twitter.com/amirbazazi) | Finding the biting point in pair programming.
+[Tom Oram] (https://twitter.com/tomphp) | Using Gherkin to Explore a New Language
 ---
 
 #### Previous Editions
