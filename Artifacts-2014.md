@@ -1,3 +1,4 @@
+[Links & Resources](https://github.com/lscc/socrates-uk/wiki/Links-and-Resources-2014)
 ## Blog Posts
 
 Derek Jones: [Socrates 2014 unconference in the UK](http://shape-of-code.coding-guidelines.com/2014/06/17/socrates-2014-unconference-in-the-uk/)
