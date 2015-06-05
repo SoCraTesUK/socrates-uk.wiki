@@ -1,4 +1,19 @@
 # Links and Resources
+## Nonviolent communication
+
+Thanks to all who came along to the session on Nonviolent communcation. 
+
+The [wikipedia article](en.wikipedia.org/wiki/Nonviolent_Communication) gives a good introduction.
+
+[Laura Harvey](http://sharedspace.org.uk) is an NVC trainer based in Oxford who offers the two day foundation training on a regular basis. Highly recommended!
+
+I used [NVC Dancefloors](http://nvcdancefloors.com) to explain NVC.
+
+There are lots of videos on youtube, here's [a ten minute introduction](https://www.youtube.com/watch?v=-dpk5Z7GIFs).
+
+The [Centre for Nonviolent Communication](https://www.cnvc.org/) coordinates NVC training internationally.
+
+If you have questions feel free to connect on twitter [@dgheath21](https://twitter.com/@dgheath21). Thanks! David Heath
 
 ## Companies who do developer exchanges/craftsman swaps
 
