@@ -22,26 +22,26 @@ GHC has three main components:<br/>
 
 Commands for command-line<br/>
 <br/>
-  ghci --version
-	The Glorious Glasgow Haskell Compilation System, version 7.6.3
+	ghci --version
+		The Glorious Glasgow Haskell Compilation System, version 7.6.3
 
-  ghc --version 
-	The Glorious Glasgow Haskell Compilation System, version 7.6.3
+	ghc --version 
+		The Glorious Glasgow Haskell Compilation System, version 7.6.3
 
-  runghc --version
-	runghc 7.6.3
+	runghc --version
+		runghc 7.6.3
 
 <br/>
-  :h or :?
-	Help command
+	:h or :?
+		Help command
 
-  :set prompt "java> "
-	Change the prompt from ghci into java
+	:set prompt "java> "
+		Change the prompt from ghci into java
 
-  :module + Data.Ratio or :m +Data.Ratio
-	Loaded module Data.Ratio
+	:module + Data.Ratio or :m +Data.Ratio
+		Loaded module Data.Ratio
 
-  :t 
-	Helps query the type of any entity
+	:t 
+		Helps query the type of any entity
 
-  ** and ^ are the same
+	** and ^ are the same
