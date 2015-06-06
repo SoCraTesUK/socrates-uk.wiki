@@ -36,6 +36,10 @@ Run a docker image in detached mode
 
 `$ docker run -d -P <port>:<port> <imageId>`
 
+Query for the port that a running container is exposed on:
+
+`$ docker port <imageName/ImageId>`
+
 Build a docker file:
 
 `$ docker build <directoryOfYourDockerFile> --tag=<YourTagName>`
