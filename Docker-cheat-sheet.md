@@ -4,9 +4,13 @@ View running images:
 
 `$ docker images`
 
-View running docker processes:
+View running docker container:
 
 `$ docker ps -a`
+
+Kill a docker container:
+
+`$ docker kill <processId>
 
 Run a docker image inside an **interactive shell**:
 
