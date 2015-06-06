@@ -188,6 +188,16 @@ We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose
 
 **Interested:** 
 
+### Haskell Coding Dojo
+
+*Hosted by [Mani](https://twitter.com/theNeomatrix369)*
+
+After dinner informal we-learn-together-as-we-go Coding Dojo session. Check out this [link to get started](https://twitter.com/theNeomatrix369/status/606902406824226816), also has links for the next level.
+
+Come along with your laptop or pair with someone already at the session.
+
+**Interested:**
+
 ---
 
 ### EXAMPLE 
@@ -197,6 +207,8 @@ We will refactor the [Gilded Rose Kata](https://github.com/emilybache/GildedRose
 In this session we will be working on some amazing things. And talking a lot. You should be there.
 
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+
+
 
 ---
 
