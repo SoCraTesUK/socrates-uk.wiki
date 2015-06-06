@@ -19,3 +19,4 @@
 * [Jeroen De Dauw](http://bn2vs.com/): Developer at [Wikimedia Deutschland](https://www.wikimedia.de), working on [Wikidata](https://www.wikidata.org) and associated projects. Interested in optimizing the software development process (and other things). 
 * [Tom Oram](http://twitter.com/tomphp): Developer from West Wales, worked primarily for web in PHP but have a passion for all thing development related. Currently excited about BDD, DDD, Clojure & Haskell.
 * [Vicenç García](http://twitter.com/vgaltes): Software developer at [Valtech](http://www.valtech.com) Mostly use .NET/C#, some Javascript and learning F#.
+* [Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek): Software Engineer in Zuhlke Engeenering, currently working on internal ITV systems. I work mostly in Java but also used Prolog, C++, Scala, JavaScript and AngularJS.
