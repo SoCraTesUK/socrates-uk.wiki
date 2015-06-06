@@ -14,7 +14,7 @@ _[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from 
 [Rob Taylor] (https://twitter.com/roberttaylor426) | Car | Sunday ~2pm | If anyone wants a lift to Heathrow or Gatwick, I have room for 3. First come, first serve. :-) Joining: Ivan Kusalic
 [Vicenç] (https://twitter.com/vgaltes) | Train | Sunday Departs MIM 14:08 Arrives PAD 16:05 | Happy to share a taxi from the grounds to the station 
 [Carlos Fernandez] (https://twitter.com/villademor) | Train | Sunday Departs MIM 17:09 Arrives PAD 19:05 | Taxi booked for 4:30pm from recepction, 1 free spot for share
-[Ross](https://twitter.com/rosshuggett) | Car | Sunday AM | Clapham South, London.
+[Ross](https://twitter.com/rosshuggett) | Car | Sunday PM | Happy to for anyone to jump into my (little!) car. Heading back to Clapham South, London.
 [Franzi] (https://twitter.com/singsalad) | Train | Sunday Departs MIM 12:09 Arrives PAD 14:05 | nothing booked yet
 
 #### Previous Editions
