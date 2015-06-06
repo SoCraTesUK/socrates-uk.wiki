@@ -70,4 +70,6 @@ View the docker hub:
 
 Pull your docker image
 
-docker -H tcp://services.samirtalwar.com:2375 pull zero2continuousdeployment/<YourServiceName>
+`unset DOCKER_TLS_VERIFY`
+
+`docker -H tcp://services.samirtalwar.com:2375 pull zero2continuousdeployment/<YourServiceName>`
