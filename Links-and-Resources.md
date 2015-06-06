@@ -48,3 +48,11 @@ http://www.fusion-reactor.com/ Great tool for JVM monitoring and insight version
 
 ## Functional Calisthenics
 A brief summary of Functional Calisthenics is now available from my blog http://blog.ninjaferret.co.uk/2015/06/05/Introducing-Functional-Calisthenics.html
+
+## Retrospectives
+Great resource for what to do as activities inside retrospectives:
+http://plans-for-retrospectives.com/
+
+Book by Pat Kua, good review of various retrospective types, great set of references as well:
+https://leanpub.com/the-retrospective-handbook
+
