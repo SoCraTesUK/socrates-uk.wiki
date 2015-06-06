@@ -1,4 +1,10 @@
 # Links and Resources
+
+## Working and living differently (working less)
+
+* http://www.ted.com/talks/ricardo_semler_radical_wisdom_for_a_company_a_school_a_life
+* https://www.ted.com/speakers/jason_fried
+
 ## Nonviolent communication
 
 Thanks to all who came along to [the session on Nonviolent communcation](https://twitter.com/ariassp/status/606763977293578240). 
