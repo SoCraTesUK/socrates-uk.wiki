@@ -10,7 +10,7 @@ View running docker container:
 
 Kill a docker container:
 
-`$ docker kill <processId>
+`$ docker kill <processId>`
 
 Run a docker image inside an **interactive shell**:
 
