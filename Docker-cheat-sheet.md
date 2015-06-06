@@ -32,9 +32,15 @@ Run a docker image inside an **interactive shell**:
 
 `$ docker run --rm -i -t -p <port>:<port> <imageId> sh`
 
+**TO ASSIGN ALL EXPOSED PORTS TO A RANDOM PORT, USE THE UPPER CASE P ARGUEMENT**
+
+`-P`
+
 Run a docker image in detached mode
 
-`$ docker run -d -P <port>:<port> <imageId>`
+`$ docker run -d <imageId>`
+
+
 
 Query for the port that a running container is exposed on:
 
