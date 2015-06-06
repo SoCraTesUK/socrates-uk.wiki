@@ -41,6 +41,7 @@ Name                        | Title
 [Ryan Alexander](https://twitter.com/rnalexander) | Occupy Hand Signals and why to use them
 [Jarkyn Soltobaeva](https://twitter.com/indykidd) | Codebar.io and why you should get involved
 [Christopher Batey](https://twitter.com/chbatey) | Simple vs Easy
+[Steve Lydford](https://twitter.com/stevelydford) | Project Orleans - Virtual Actor Model
 ---
 
 #### Previous Editions
