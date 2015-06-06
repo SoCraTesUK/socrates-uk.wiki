@@ -30,8 +30,16 @@ Remove a inactive docker container
 
 Run a docker image inside an **interactive shell**:
 
-`$ docker run --rm -i -t <imageId> sh`
+`$ docker run --rm -i -t -p <port>:<port> <imageId> sh`
+
+Run a docker image in detached mode
+
+`$ docker run -d -P <port>:<port> <imageId>`
 
 Build a docker file:
 
 `$ docker build <directoryOfYourDockerFile> --tag=<YourTagName>`
+
+View docker logs:
+
+`$ docker logs`
