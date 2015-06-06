@@ -19,7 +19,7 @@ Name                        | Title
 
 Name                        | Title
 ----------------------------|--------------------------------------------------
-[TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It (https://docs.google.com/a/timgroup.com/presentation/d/1DjgCcfcW5o097dAwfSd8Pt4FNxt2c3RsyHWEnjoQHxI/edit?usp=sharing)
+[TomW](https://twitter.com/twestmacott) | You Ain't Gonna Need It (https://docs.google.com/a/timgroup.com/presentation/d/1DjgCcfcW5o097dAwfSd8Pt4FNxt2c3RsyHWEnjoQHxI/pub?start=false&loop=false&delayms=3000)
 [Felipe Fernández](https://twitter.com/felipefzdz) | Empathy Oriented Programming
 [Steve Lydford](https://twitter.com/stevelydford) | [Hierarchy of Software Needs](http://www.slideshare.net/SteveLydford1/hierarchy-of-softwareneeds)
 [Mateu Adsuara](https://twitter.com/demonh3x) | Efficient learning. An apprentice point of view
