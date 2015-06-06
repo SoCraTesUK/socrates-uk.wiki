@@ -51,3 +51,14 @@ Build a docker file:
 View docker logs:
 
 `$ docker logs`
+
+Tag a docker image:
+
+`$ docker tag <imageName> zero2continuousdeployment/<yourServiceName>`
+
+Push a docker image:
+
+`$ docker push zero2continuousdeployment/<yourServiceName>`
+
+User: zero2continuousdeployment
+Pass: zero2continuousdeployment
