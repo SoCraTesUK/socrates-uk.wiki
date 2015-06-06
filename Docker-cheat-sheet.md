@@ -1,5 +1,11 @@
 ## Useful Commands
 
+**IF YOU ARE HAVING TROUBLE WITH BOOT2DOCKER, YOU MAY WANT TO EXPORT YOUR DOCKER ENVIRONMENT VARIABLES:**
+
+export DOCKER_HOST=tcp://192.168.59.103:2376
+export DOCKER_CERT_PATH=/Users/<YOURUSERNAME>/.boot2docker/certs/boot2docker-vm
+export DOCKER_TLS_VERIFY=1
+
 View running images:
 
 `$ docker images`
@@ -23,4 +29,3 @@ Run a docker image inside an **interactive shell**:
 Build a docker file:
 
 `$ docker build <directoryOfYourDockerFile> --tag=<YourTagName>`
-
