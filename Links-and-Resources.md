@@ -43,6 +43,8 @@ A discussed with a few people here is the presentation on [TDD with Lego](http:/
 Here's the simple example code I showed in the ReactJS/Flux session
 https://github.com/tomphp/phpbook-prototype/tree/master/reactjs
 
+link to oscars experiment with react and rxjs https://github.com/oscarduignan/react-rxjs-elasticsearch-faceted-search-example
+
 ## Fusion-Reactor
 http://www.fusion-reactor.com/ Great tool for JVM monitoring and insight version 6 in beta it's going to rock production :)
 
