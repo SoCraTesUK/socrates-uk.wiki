@@ -8,6 +8,10 @@
 
 `export DOCKER_TLS_VERIFY=1`
 
+**Boot2Docker HOST:**
+
+`192.168.59.103`
+
 View running images:
 
 `$ docker images`
