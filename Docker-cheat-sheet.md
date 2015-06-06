@@ -67,3 +67,7 @@ Pass: zero2continuousdeployment
 View the docker hub:
 
 `https://hub.docker.com/u/zero2continuousdeployment/`
+
+Pull your docker image
+
+docker -H tcp://services.samirtalwar.com:2375 pull zero2continuousdeployment/<YourServiceName>
