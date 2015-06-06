@@ -104,3 +104,7 @@ The presentation is based on an article written for agile record no 18. You can 
 ## React + Reflux talk on Friday
 
 * https://github.com/oscarduignan/react-rxjs-elasticsearch-faceted-search-example example from Oscar showing how he is using React and RxJS as an alternative to React and a Flux implementation
+
+## Fundamentals of western music theory
+
+* Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
