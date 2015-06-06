@@ -42,6 +42,7 @@ Name                        | Title
 [Jarkyn Soltobaeva](https://twitter.com/indykidd) | Codebar.io and why you should get involved
 [Christopher Batey](https://twitter.com/chbatey) | Simple vs Easy
 [Steve Lydford](https://twitter.com/stevelydford) | Project Orleans - Virtual Actor Model
+[Erik Talboom](https://twitter.com/talboomerik) | No one knows
 ---
 
 #### Previous Editions
