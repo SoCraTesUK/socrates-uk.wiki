@@ -105,6 +105,6 @@ The presentation is based on an article written for agile record no 18. You can 
 
 * https://github.com/oscarduignan/react-rxjs-elasticsearch-faceted-search-example example from Oscar showing how he is using React and RxJS as an alternative to React and a Flux implementation
 
-## Learn western music theory by coding a software model
+## Modeling music
 
 * Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
