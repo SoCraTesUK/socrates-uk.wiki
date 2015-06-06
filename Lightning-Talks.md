@@ -44,6 +44,7 @@ Name                        | Title
 [Steve Lydford](https://twitter.com/stevelydford) | Project Orleans - Virtual Actor Model
 [Erik Talboom](https://twitter.com/talboomerik) | No one knows
 [Brad Jacques](https://twitter.com/noone) | Stuff
+John Corcoran | Lava layers 
 ---
 
 #### Previous Editions
