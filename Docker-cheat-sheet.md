@@ -10,7 +10,11 @@ View running docker container:
 
 Kill a docker container:
 
-`$ docker kill <processId>`
+`$ docker kill <containerId>`
+
+Remove a inactive docker container
+
+`$ docker rm <containerId>` 
 
 Run a docker image inside an **interactive shell**:
 
@@ -19,3 +23,4 @@ Run a docker image inside an **interactive shell**:
 Build a docker file:
 
 `$ docker build <directoryOfYourDockerFile> --tag=<YourTagName>`
+
