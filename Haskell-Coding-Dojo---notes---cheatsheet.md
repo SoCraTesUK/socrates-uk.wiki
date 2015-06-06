@@ -18,7 +18,8 @@ GHC has three main components:<br/>
 		An interactive interpreter and debugger
 
 	runghc
-		A program for running Haskell programs as scripts, without needing to compile them first
+		A program for running Haskell programs as scripts, without needing to 
+                compile them first
 
 Commands for command-line<br/>
 
