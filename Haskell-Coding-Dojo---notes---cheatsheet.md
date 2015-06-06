@@ -21,7 +21,7 @@ GHC has three main components:<br/>
 		A program for running Haskell programs as scripts, without needing to compile them first
 
 Commands for command-line<br/>
-<br/>
+
 	ghci --version
 		The Glorious Glasgow Haskell Compilation System, version 7.6.3
 
@@ -31,7 +31,6 @@ Commands for command-line<br/>
 	runghc --version
 		runghc 7.6.3
 
-<br/>
 	:h or :?
 		Help command
 
