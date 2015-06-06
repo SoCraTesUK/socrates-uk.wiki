@@ -63,3 +63,7 @@ Push a docker image:
 User: zero2continuousdeployment
 
 Pass: zero2continuousdeployment
+
+View the docker hub:
+
+`https://hub.docker.com/u/zero2continuousdeployment/`
