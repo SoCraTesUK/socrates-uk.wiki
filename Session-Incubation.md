@@ -12,7 +12,8 @@ The session is structured in two parts:
 1. Short presentation about test-driven infrastructure (15 min)
 2. Open discussion about infrastructure design and testing (30 min)
 
-You can find the slides here: [download slides](https://docs.google.com/presentation/d/1F_yTD790ChXOhdaW0agdTTvn8NtkL89KXy_iYh43XmQ/edit?usp=sharing)
+You can find the slides here:
+[Go to Drive](https://docs.google.com/presentation/d/1F_yTD790ChXOhdaW0agdTTvn8NtkL89KXy_iYh43XmQ/edit?usp=sharing)
 
 Interested: You?
 
