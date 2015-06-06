@@ -38,7 +38,7 @@ Name                        | Title
 Name                        | Title
 ----------------------------|--------------------------------------------------
 [Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek) | [Shazamcrest](https://github.com/shazam/shazamcrest) - very useful Java testing tool
-[Ryan Alexander](https://twitter.com/rnalexander) | Occupy Hand Signals and why to use them
+[Ryan Alexander](https://twitter.com/rnalexander) | Occupy Hand Signals and why to use them (http://en.wikipedia.org/wiki/Occupy_movement_hand_signals)
 [Jarkyn Soltobaeva](https://twitter.com/indykidd) | Codebar.io and why you should get involved
 [Christopher Batey](https://twitter.com/chbatey) | Simple vs Easy
 [Steve Lydford](https://twitter.com/stevelydford) | Project Orleans - Virtual Actor Model
