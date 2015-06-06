@@ -40,8 +40,6 @@ Run a docker image in detached mode
 
 `$ docker run -d <imageId>`
 
-
-
 Query for the port that a running container is exposed on:
 
 `$ docker port <imageName/ImageId>`
