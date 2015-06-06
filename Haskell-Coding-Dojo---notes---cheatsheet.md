@@ -1,13 +1,48 @@
 Real World Haskell <br/>
+
 	http://pv.bstu.ru/flp/RealWorldHaskell.pdf<br/>
 
 Haskell OS<br/>
+
 	https://www.haskell.org/platform/index.html<br/>
 
 Haskell linux<br/>
+
 	https://www.haskell.org/platform/linux.html<br/>
-<br/>
 	sudo apt-get install haskell-platform<br/>
+
+Getting Started<br/>
+
+	http://stackoverflow.com/questions/1012573/getting-started-with-haskell <br/>
+
+Haskel IDEs<br/>
+
+	https://wiki.haskell.org/IDEs
+	IntelliJ<br/>
+		https://wiki.haskell.org/IDEs#IntelliJ_plugin_for_Haskell
+	EclipseFP plugin for Eclipse IDE<br/>
+		http://eclipsefp.github.com/
+
+<br/>
+Haskell koans<br/>
+
+	https://t.co/Qjmh8XY2qd
+<br/>
+Try Haskell - online interactive Haskell tutorial<br/>
+
+	https://tryhaskell.org
+<br/>
+
+Frege (Haskell for the JVM)<br/>
+
+	https://github.com/Frege/frege<br/>
+<br/>
+	Build instructions<br/>
+
+	https://github.com/Frege/frege/wiki/Contributing-to-Frege<br/>
+	git clone https://github.com/Frege/frege.git<br/>
+	Download latest frege-nnn.jar from https://github.com/Frege/frege/releases/<br/>
+	$ make runtime compiler<br/>
 <br/>
 GHC has three main components:<br/>
 
