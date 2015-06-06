@@ -32,7 +32,7 @@ Run a docker image inside an **interactive shell**:
 
 `$ docker run --rm -i -t -p <port>:<port> <imageId> sh`
 
-**TO ASSIGN ALL EXPOSED PORTS TO A RANDOM PORT, USE THE UPPER CASE P ARGUEMENT**
+**TO ASSIGN ALL EXPOSED PORTS TO A RANDOM PORT, USE THE UPPER CASE P ARGUMENT ALONE:**
 
 `-P`
 
