@@ -14,4 +14,4 @@ Run a docker image inside an **interactive shell**:
 
 Build a docker file:
 
-`$ docker build <directory> --tag=<YourTagName>`
+`$ docker build <directoryOfYourDockerFile> --tag=<YourTagName>`
