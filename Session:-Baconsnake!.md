@@ -1,4 +1,4 @@
-Baconsnake repository: github.com/CRogers/baconsnake
+Baconsnake repository: https://github.com/CRogers/baconsnake
 
 Branch names: `part1`/`part1-js`, `part2`/`part2-js`, `part3`.
 
