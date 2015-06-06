@@ -1,15 +1,15 @@
-Real World Haskell 
-	http://pv.bstu.ru/flp/RealWorldHaskell.pdf
+Real World Haskell <br/>
+	http://pv.bstu.ru/flp/RealWorldHaskell.pdf<br/>
 
-Haskell OS
-	https://www.haskell.org/platform/index.html
+Haskell OS<br/>
+	https://www.haskell.org/platform/index.html<br/>
 
-Haskell linux
-	https://www.haskell.org/platform/linux.html
-
-	sudo apt-get install haskell-platform
-
-GHC has three main components:
+Haskell linux<br/>
+	https://www.haskell.org/platform/linux.html<br/>
+<br/>
+	sudo apt-get install haskell-platform<br/>
+<br/>
+GHC has three main components:<br/>
 
 	ghc
 		An optimizing compiler that generates fast native code
@@ -20,25 +20,28 @@ GHC has three main components:
 	runghc
 		A program for running Haskell programs as scripts, without needing to compile them first
 
-ghci --version
+Commands for command-line<br/>
+<br/>
+  ghci --version
 	The Glorious Glasgow Haskell Compilation System, version 7.6.3
 
-ghc --version 
+  ghc --version 
 	The Glorious Glasgow Haskell Compilation System, version 7.6.3
 
-runghc --version
+  runghc --version
 	runghc 7.6.3
 
-:h or :?
+<br/>
+  :h or :?
 	Help command
 
-:set prompt "java> "
+  :set prompt "java> "
 	Change the prompt from ghci into java
 
-:module + Data.Ratio or :m +Data.Ratio
+  :module + Data.Ratio or :m +Data.Ratio
 	Loaded module Data.Ratio
 
-:t 
+  :t 
 	Helps query the type of any entity
 
-** and ^ are the same
+  ** and ^ are the same
