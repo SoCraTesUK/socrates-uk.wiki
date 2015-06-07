@@ -59,6 +59,8 @@ Although there has never been easier to find information for learning purposes, 
 
 *Hosted by [Sebastian Larsson](https://twitter.com/00Zeb)*
 
+Link to survey: http://jubo-bth.limequery.com/index.php/741984/lang-en (Ive been asked by the professor to not spread it via twitter or other social media).
+
 I've been in contact with one of the professor's at the local university (Blekinge Institute of Technology). They have been trying to conduct a survey on code comprehension on students, but the results were inconclusive. Ive been given the survey along with permission to carry it out. Can you think of a better place to conduct such a thing than at a Software Craftsmanship Conference? 
 
 **Interested:** [No one yet](https://twitter.com/no-one-yet)
