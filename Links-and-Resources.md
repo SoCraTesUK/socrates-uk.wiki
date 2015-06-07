@@ -58,3 +58,6 @@ http://plans-for-retrospectives.com/
 Book by Pat Kua, good review of various retrospective types, great set of references as well:
 https://leanpub.com/the-retrospective-handbook
 
+## Modeling music
+
+* Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
