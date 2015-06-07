@@ -59,5 +59,4 @@ Book by Pat Kua, good review of various retrospective types, great set of refere
 https://leanpub.com/the-retrospective-handbook
 
 ## Modeling music
-
-* Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
+Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
