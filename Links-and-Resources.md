@@ -1,5 +1,12 @@
 # Links and Resources
 
+## Deliberate Practice
+* Slides: http://www.xp2015.org/wp-content/uploads/2015/05/TU3.2_Larssson.pdf
+* Related article: http://www.agilerecord.com/jump-starting-tdd/
+
+## Code comprehension survey
+* Link to survey: http://jubo-bth.limequery.com/index.php/741984/lang-en (Ive been asked by the professor to not spread it via twitter or other social media).
+
 ## Working and living differently (working less)
 
 * http://www.ted.com/talks/ricardo_semler_radical_wisdom_for_a_company_a_school_a_life
