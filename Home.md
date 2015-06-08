@@ -25,6 +25,7 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 * **[[Evening Events]]:** things to do beside drinking until 4am
 * **[[Links and Resources]]:** Interesting things from the conference...
 * **[[Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
+* **[[Artifacts 2015]]:** Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
