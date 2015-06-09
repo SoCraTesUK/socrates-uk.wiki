@@ -16,7 +16,7 @@
 
 Thanks to all who came along to [the session on Nonviolent communcation](https://twitter.com/ariassp/status/606763977293578240). 
 
-The [wikipedia article](en.wikipedia.org/wiki/Nonviolent_Communication) gives a good introduction.
+The [wikipedia article](http://en.wikipedia.org/wiki/Nonviolent_Communication) gives a good introduction.
 
 [Laura Harvey](http://sharedspace.org.uk) is an NVC trainer based in Oxford who offers the two day foundation training on a regular basis. Highly recommended!
 
