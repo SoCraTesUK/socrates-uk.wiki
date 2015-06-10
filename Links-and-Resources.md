@@ -71,3 +71,6 @@ Slides http://www.slideshare.net/PedroSantos205/leanmusictheorybycoding2
 ## Modeling by Example
 This the BDD talk I mention in my lightning talk about using Gherkin to Explore new languages
 https://skillsmatter.com/skillscasts/5899-modelling-by-example
+
+## Concourse CI
+CI that scales with your project http://concourse.ci/
