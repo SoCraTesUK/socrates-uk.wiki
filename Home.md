@@ -24,7 +24,6 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 * **[[Fishbowl Discussion]]:** propose topics for our evening discussion
 * **[[Evening Events]]:** things to do beside drinking until 4am
 * **[[Links and Resources]]:** Interesting things from the conference...
-* **[[Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
 * **[[Artifacts 2015]]:** Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
@@ -66,7 +65,13 @@ If you want to share a lift to the conference, take a look [[here|Lift Sharing]]
 
 We can't wait to see you there.
 
-## Last Year
+# Previous years
+
+## 2014
+
+* **[[Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
+
+## 2013
 
 ### Conference
 
