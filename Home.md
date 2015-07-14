@@ -1,4 +1,4 @@
-Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
@@ -6,7 +6,7 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 
 * [**Discourse Forum**](http://www.lsccdiscourse.co.uk/)
 
-## 2015
+## 2016
 
 ### Contacts
 
@@ -24,7 +24,7 @@ Organisation for SoCraTes UK 2015 is well underway. We will be using this wiki t
 * **[[Fishbowl Discussion]]:** propose topics for our evening discussion
 * **[[Evening Events]]:** things to do beside drinking until 4am
 * **[[Links and Resources]]:** Interesting things from the conference...
-* **[[Artifacts 2015]]:** Blog posts, photos and everything else produced during the conference
+* **[[Artifacts 2016]]:** Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
@@ -55,9 +55,9 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2015 starts at **5pm** on **Thursday 4th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+SoCraTes UK 2016 starts at **5pm** on **Thursday 2th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
 
-It seems that most people are leaving the conference around 5pm on Sunday 7th of June.
+It seems that most people are leaving the conference around 5pm on Sunday 5th of June.
 
 If you want to share a lift to the conference, take a look [[here|Lift Sharing]].
 
@@ -66,6 +66,10 @@ If you want to share a lift to the conference, take a look [[here|Lift Sharing]]
 We can't wait to see you there.
 
 # Previous years
+
+## 2015
+
+* **[[Artifacts 2015]]:** Blog posts, photos, and everything else produced during the conference
 
 ## 2014
 
