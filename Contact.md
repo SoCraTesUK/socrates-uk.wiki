@@ -16,7 +16,7 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 * [Chris Jeffery](http://twitter.com/Chris_Jeffery) - Phone: +44 (0) 7445252133
 
 ### Venue contact details:
-The Fish
+The Fish<br/>
 Cotswold Conference Centre Ltd<br/>
 Farncombe Estate, Broadway, Worcestershire WR12 7LJ<br/>
 Phone: 0845 230 8580<br/>
