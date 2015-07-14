@@ -69,11 +69,11 @@ We can't wait to see you there.
 
 ## 2015
 
-* **[[Artifacts 2015]]:** Blog posts, photos, and everything else produced during the conference
+* **[[z2015 Artifacts 2015]]:** Blog posts, photos, and everything else produced during the conference
 
 ## 2014
 
-* **[[Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
+* **[[z2014 Artifacts 2014]]:** Blog posts, photos, and everything else produced during the conference
 
 ## 2013
 
