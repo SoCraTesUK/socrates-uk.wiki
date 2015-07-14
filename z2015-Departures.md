@@ -1,3 +1,14 @@
+Are you traveling by train? Maybe sharing car? Taxi is needed from Farncombe to the train station. Maybe people departing at approximately the same time can make groups of four to pick up the taxi.
+
+Whoever goes to Heathrow you have either Heathrow Express or Heathrow Connect (cheaper) to get to Heathrow from Paddington in 15-25 minutes.
+
+For people getting to Gatwick the best thing is to take the same trains from MIM and change at Reading. Bear in mind you might need to wait one hour or more at Reading.
+
+Please organise your cabs and lift sharings guys to avoid missing trains and so on.
+
+Name              | Traveling by | Time of departure     | Comments
+------------------|--------------|---------------------|-----------------------
+_[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from MIM at 15:08_ | _e.g:Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available._
 [Kev McCabe] (https://twitter.com/bigmadkev) | Train | Sunday Departs MIM 14:08 Arrives PAD 16:05 | Anyone want to share a taxi from the grounds to the station 
 [Brad Jacques] (http://www.meetup.com/members/9047803/) | Train | Sunday Departs MIM 10:11 | I'll be catching this train and taxi from the venue to moreton-in-marsh station 
 [Rob Taylor] (https://twitter.com/roberttaylor426) | Car | Sunday ~2pm | If anyone wants a lift to Heathrow or Gatwick, I have room for 3. First come, first serve. :-) Joining: Ivan Kusalic, Oliver Nautsch
