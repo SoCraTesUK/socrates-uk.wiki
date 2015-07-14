@@ -2,7 +2,9 @@ In the evenings, we'll host a series of lightning talks to kick off SoCraTes UK.
 
 Lightning talks should be five minutes or less in length.
 
-
+Name                        | Title
+ ----------------------------|--------------------------------------------------
+ Your Name         | Some cool stuff
 
 #### Previous Editions
 
