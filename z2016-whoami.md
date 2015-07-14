@@ -1,0 +1,24 @@
+
+* [Henrik Nyh](http://henrik.nyh.se): Working for [Auctionet](http://dev.auctionet.com) in Sweden. Web dev, mostly Ruby on Rails.
+* [Alastair Smith](https://twitter.com/alastairs): Dev at [Redgate](http://www.red-gate.com/) in Cambridge. Founder of the Cambridge Software Craftsmanship Community, co-organiser of DDD East Anglia. Mostly C# and desktop .NET, some web .NET with JavaScript and Typescript.
+* [Ryan Alexander](https://twitter.com/rnalexander): Lead Dev at [Money Advice Service](https://www.moneyadviceservice.org.uk/) in London.  Ruby, Python, Java, Scala, Javascript... 
+* [Franziska (Franzi) Sauerwein](https://twitter.com/singsalad): Software Crafter from Germany, mostly working on business software with Java, organizing local code retreats, hackathons, coding dojos and tech talks.
+* [Samir Talwar](https://twitter.com/SamirTalwar): LSCC organiser, software crafter and Spongebob Squarepants fanboy.
+* [Ross Huggett](https://twitter.com/rosshuggett): Software Engineer in London. I spend most of my time making software for a company called [Envirtual](http://www.envirtual.co.uk).
+* [Chris Whitworth](https://twitter.com/cawhitworth): Also a [Redgater](http://www.red-gate.com/). I've never founded anything, and I don't organise anything.
+* [Gil](https://twitter.com/lurst): Software developer based in Oxford, I work at [2degreesnetwork](https://2degreesnetwork) and I am the organizer of the [Oxford Python Meetup](http://www.meetup.com/oxfordpython/).
+* [Danny Shisler](https://twitter.com/dannyshisler): CTO at Crowdmix in London, currently employing (and learning an enormous amount from) a large and growing team of Software Craftsmen.
+* [John Corcoran](http://twitter.com/johnj_corcoran): Software developer at [7digital](http://www.7digital.com) in London.
+* [Clément Bouillier](http://twitter.com/clem_bouillier): freelance software craftsman (or trying to be ;)) in Lyon (France). Fan of community meetups, co-organize Microsoft User Group, Coding Dojos and Human Talks in Lyon. Have worked mainly in .NET for 10y, but some experiences in PHP, Java, Android last 3y.
+* [Matthew Butt](http://twitter.com/bnathyuw): Software developer at [7digital](http://www.7digital.com) where I also coordinate our Technical Academy.
+* [Christo Fogelberg](http://twitter.com/cfogelberg): Support Engineer at [Palantir](https://www.palantir.com)
+* [David Heath](http://twitter.com/dgheath21): Developer on [GOV.UK](https://github.com/alphagov/), mostly ruby (previously PHP, Java). I'm interested in software design, and cultivating great teams. Current working on improving the design and architecture of GOV.UK's publishing tools. Researching contract testing using [pact](https://github.com/realestate-com-au/pact). Interested to learn about event sourcing and would be great to speak with folk who have implemented that pattern. Also very interested in human/social skills such as empathy and nonviolent communication. 
+* [Victor Arias](http://twitter.com/ariassp): Developer on [Auctionet](https://auctionet.com) in Sweden, but living in London. Using mostly Ruby nowadays, but interested in math (noob) and computer science.
+* [Sebastian Larsson](http://twitter.com/00Zeb): Swedish developer working as a consultant for Cybercom.
+* [Koen Metsu](http://twitter.com/koenmetsu): Freelance software dev in Belgium. Co-organize Belgian Software Craftsmanship round tables. Mostly use .NET/C#, learning F#.
+* [Ivan Kusalic](https://twitter.com/ikusalic): Coorganizing Berlin’s Software Craftsmanship meetups, Germany's SoCraTes and Global Day of Coderetreat. Passionate about well-crafted software. Recently developed a taste for functional programming.
+* [Jeroen De Dauw](http://bn2vs.com/): Developer at [Wikimedia Deutschland](https://www.wikimedia.de), working on [Wikidata](https://www.wikidata.org) and associated projects. Interested in optimizing the software development process (and other things). 
+* [Tom Oram](http://twitter.com/tomphp): Developer from West Wales, worked primarily for web in PHP but have a passion for all thing development related. Currently excited about BDD, DDD, Clojure & Haskell.
+* [Vicenç García](http://twitter.com/vgaltes): Software developer at [Valtech](http://www.valtech.com) Mostly use .NET/C#, some Javascript and learning F#.
+* [Jaroslaw (Jarek) Pawlak](https://github.com/jarcionek): Software Engineer in Zuhlke Engeenering, currently working on internal ITV systems. I work mostly in Java but also used Prolog, C++, Scala, JavaScript and AngularJS.
+* [Oliver Nautsch](https://twitter.com/ollispieps) Software Crafter, mostly Java, CI & CD, all the nice and simple things, [jug.ch](jug.ch) leader, co-organizer [hackergarten Zurich](http://www.meetup.com/Hackergarten-Zurich/), member of [Coders Only Zurich](http://www.meetup.com/coders-only-zurich/), member of [Software Craftsmanship Zürich](http://www.meetup.com/Software-Craftsmanship-Zurich/)
