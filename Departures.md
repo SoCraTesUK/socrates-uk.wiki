@@ -4,7 +4,7 @@ Whoever goes to Heathrow you have either Heathrow Express or Heathrow Connect (c
 
 For people getting to Gatwick the best thing is to take the same trains from MIM and change at Reading. Bear in mind you might need to wait one hour or more at Reading.
 
-Please organise your cabs and lift sharings guys to avoid missing trains and so on.
+Please organise your cabs and lift sharings to avoid missing trains and so on.
 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
