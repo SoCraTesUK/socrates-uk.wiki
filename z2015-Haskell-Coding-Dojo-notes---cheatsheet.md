@@ -32,7 +32,15 @@ Try Haskell - online interactive Haskell tutorial<br/>
 
 	https://tryhaskell.org
 <br/>
+A recommended path for learning Haskell
 
+	https://github.com/awgn/learnhaskell
+<br/>
+
+Haskell Hoogle
+
+	https://www.haskell.org/hoogle/
+<br/>
 Frege (Haskell for the JVM)<br/>
 
 	https://github.com/Frege/frege<br/>
