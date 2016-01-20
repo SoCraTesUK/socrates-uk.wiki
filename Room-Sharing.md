@@ -3,6 +3,7 @@
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Reiko Schneider           | Alexandre Soler Sanandres
+Vicenç García             | Javier Gómez
 
 ### Need a roommate?
 
