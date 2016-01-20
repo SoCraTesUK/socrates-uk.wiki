@@ -1,3 +1,5 @@
+NOTE: This page is out of date and refers to a previous venue.
+
 **NOTE:** Prices and information below may have changed and are represented here only as a guideline. We don't have any agreements with the following hotels and B&Bs and cannot vouch or be responsible for their services. 
 
 ### Village: Chipping Campden
