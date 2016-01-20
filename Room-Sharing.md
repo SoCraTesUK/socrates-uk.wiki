@@ -2,7 +2,7 @@
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Reiko Schneider           | Alexandre Soler Sananadres
+Reiko Schneider           | Alexandre Soler Sanandres
 
 ### Need a roommate?
 
