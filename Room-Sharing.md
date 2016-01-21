@@ -4,6 +4,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Reiko Schneider           | Alexandre Soler Sanandres
 Vicenç García             | Javier Gómez
+Wouter De Rijck           | Koen Metsu
 
 ### Need a roommate?
 
@@ -11,7 +12,7 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Wouter De Rijck           | Koen Metsu
+
 
 ---
 
