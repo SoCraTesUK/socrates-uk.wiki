@@ -12,11 +12,10 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
 * [Franziska Sauerwein](http://twitter.com/Singsalad) - Phone: +44 (0) 7479835479
 
 ### Venue contact details:
-The Fish<br/>
-Cotswold Conference Centre Ltd<br/>
-Farncombe Estate, Broadway, Worcestershire WR12 7LJ<br/>
-Phone: 0845 230 8580<br/>
-[Webpage](http://farncombeconferencecentre.com/venue/)
+> [Wotton House, Guildford Road, Dorking, Surrey, RH5 6QQ, England, UK][map]    
+> T: +44 (0) 1306 730 000
+    
+[map]: https://www.google.co.uk/maps/@51.2107798,-0.3962579,17.2z
 
 #### Previous Editions
 **[[z2013-Contact]]**
