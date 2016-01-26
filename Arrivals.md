@@ -1,6 +1,6 @@
-Are you traveling by train? Maybe sharing car? Taxi is needed from the train station to Farncombe. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
+Are you traveling by train? Maybe sharing car? Taxi is needed from the train station to Wotton House. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
 
-> Farncombe contact details:      
+> Wotton House contact details:      
 > [Wotton House, Guildford Road, Dorking, Surrey, RH5 6QQ, England, UK][map]    
 > T: +44 (0) 1306 730 000
     
