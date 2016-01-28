@@ -1,10 +1,6 @@
-Are you traveling by train? Maybe sharing car? Taxi is needed from Farncombe to the train station. Maybe people departing at approximately the same time can make groups of four to pick up the taxi.
+Are you traveling by train? Maybe sharing car? Taxi is needed from Wotton House to the train station. Maybe people departing at approximately the same time can make groups of four to pick up the taxi.
 
-Whoever goes to Heathrow you have either Heathrow Express or Heathrow Connect (cheaper) to get to Heathrow from Paddington in 15-25 minutes.
-
-For people getting to Gatwick the best thing is to take the same trains from MIM and change at Reading. Bear in mind you might need to wait one hour or more at Reading.
-
-Please organise your cabs and lift sharings to avoid missing trains and so on.
+Please organise your cabs and lift sharing to avoid missing trains and so on.
 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
