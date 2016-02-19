@@ -6,6 +6,7 @@ Reiko Schneider           | Alexandre Soler Sanandres
 Vicenç García             | Javier Gómez
 Wouter De Rijck           | Koen Metsu
 Javier Salinas            | Felipe Fernández
+Seb Heglmeier             | Daniel Zappold
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
