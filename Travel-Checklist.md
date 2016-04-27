@@ -1,6 +1,6 @@
 ## Transport
 
-  * Book your **train tickets** ahead of time if possible. Tickets tend to be more expensive on the day. You're looking for for Moreton-in-Marsh station.
+  * Book your **train tickets** ahead of time if possible. Tickets tend to be more expensive on the day. You're [looking for for Dorking station](http://www.wottonhousedorkingsurrey.co.uk/location/).
   * Contact the venue to organise your **taxi** on arrival and on departure. Bring cash for the taxi. Some don't take credit cards.
   * Whether you're driving or getting a taxi, if you have any **spare seats**, put the information on the [[Arrivals]] and [[Departures]] pages so others can see it.
   * If you're **flying**, don't forget your plane tickets. ;-)
