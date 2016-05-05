@@ -4,7 +4,7 @@ Please organise your cabs and lift sharing to avoid missing trains and so on.
 
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
-_[Your Name](https://twitter.com/yourname)_ | _e.g:Train_ | _e.g:Departing from MIM at 15:08_ | _e.g:Arrival to PAD 16:59. I'm sharing a cab with Mani and Dimitri. One more spot might be available._
+_Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _taxi + flight_ | _2PM Sunday_ | _My flight from London Gatwick is at 5PM. Happy to share a cab if someone else is leaving more or less at the same time._
 
 #### Previous Editions
 
