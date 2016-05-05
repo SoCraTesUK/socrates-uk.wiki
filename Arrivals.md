@@ -8,7 +8,7 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
-_Your name [@yourtwitter](https://twitter.com/yourtwitter)_ | _car/train/taxi_ | _e.g: 13:59 Thursday (Moreton-in-Marsh)_ | _e.g:No strict schedule, happy to adapt to share a cab_
+_Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _flight + taxi_ | _12:30 Thursday (London Gatwick)_ | _I'll be at LGW quite early, but I can adapt if someone arrives later so that we can share a cab :)_
 
  
 ---
