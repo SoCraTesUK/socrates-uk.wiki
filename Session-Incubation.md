@@ -13,6 +13,22 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Code review practice
+
+*Hosted by [Suzy Hamilton](https://twitter.com/suzyhamilton)*
+
+How do we approach code reviewing in order to find ways to improve code quality? How do we give helpful feedback to other developers, especially newer ones? Let's use the exercises on [exercism.io](http://exercism.io) to practice giving that feedback. Lots of Exercism users are new devs or people new to a language, so we'd be helping people learn to code as well as practicing our own reviewing skills.
+
+Suggested format:
+* Pair up with someone and pick a language you're both familiar with
+* Pick an interesting problem on Exercism and solve it (you need to do this before Exercism lets you give feedback to other people)
+* Browse other people's submissions and write feedback as a pair
+* Group discussion at the end of what we learned
+
+**Interested:** You?
+
+---
+
 **[[z2015-Session-Incubation]]**
 
 **[[z2014-Session-Incubation]]**
