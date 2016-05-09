@@ -17,7 +17,7 @@
 
 ### Branding:
 
-* [ ] SoCraTes UK 2015 laptop stickers
+* [ ] SoCraTes UK 2016 laptop stickers
 
 ### Miscellaneous:
 
