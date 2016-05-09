@@ -9,7 +9,7 @@
 
 [Market place](https://github.com/lscc/socrates-uk/wiki/Market-place)
 
-- 07:45-08:45 Breakfast
+- 07:00-08:45 Breakfast
 - 09:00-10:00 Opening circle and session proposals
 - 10:00-13:00 Sessions
 - 13:00-14:00 Lunch
@@ -20,7 +20,7 @@
 - 20:00 Informal sessions and conversation
  
 ### Saturday
-- 08:00-09:00 Breakfast
+- 07:30-09:00 Breakfast
 - 09:00-10:00 Opening circle and session proposals
 - 10:00-13:00 Sessions
 - 13:00-14:00 Lunch
