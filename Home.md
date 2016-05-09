@@ -2,15 +2,14 @@ Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki t
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
-* [**Chat Room**](https://gitter.im/lscc/socrates-uk)
-
-* [**Discourse Forum**](http://www.lsccdiscourse.co.uk/)
+* [**Slack**](slack.softwarecraftsmanship.org) (channel #socratesuk)
 
 ## 2016
 
 ### Contacts
 
 * **[[Contact]]:** For any problems during your stay, please contact the organisers
+
 
 ### Conference
 
@@ -55,7 +54,7 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2016 starts at **5pm** on **Thursday 2th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Moreton-in-Marsh station**, and if you're travelling from London, **Paddington station** is your best bet. Don't forget to take the time off work too!
+SoCraTes UK 2016 starts at **5pm** on **Thursday 2th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for ** Dorking station**. Don't forget to take the time off work too!
 
 It seems that most people are leaving the conference around 5pm on Sunday 5th of June.
 
