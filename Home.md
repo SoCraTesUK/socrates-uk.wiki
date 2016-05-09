@@ -58,7 +58,7 @@ SoCraTes UK 2016 starts at **5pm** on **Thursday 2th June**, so you should aim t
 
 It seems that most people are leaving the conference around 5pm on Sunday 5th of June.
 
-If you want to share a lift to the conference, take a look [[here|Lift Sharing]].
+If you want to share a lift to the conference, take a look [[here|Arrivals]].
 
 ## Step 5: Enjoy the conference
 
