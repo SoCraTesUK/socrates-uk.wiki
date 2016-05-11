@@ -6,6 +6,7 @@ Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _bus + train + flight_ | _2PM Sunday_ | _My flight from London Gatwick is at 5PM. I will take the bus at 2PM to get to Dorking station and then the train to LGW._
 Henrik Nyh ([@henrik](https://twitter.com/henrik)) | train | Sunday 12:07, train to Waterloo |
+Emilien Pecoul ([@ouarzy](https://twitter.com/ouarzy)) | flight + train + bus | Sunday 19:45, Gatwick airport |No precise plan yet, open to suggestions!
 
 #### Previous Editions
 
