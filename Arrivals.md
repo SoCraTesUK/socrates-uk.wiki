@@ -12,6 +12,7 @@ _Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _flight+train+bus
 Henrik Nyh ([@henrik](https://twitter.com/henrik)) | train | Thursday 13:42, train from Vauxhall |
 Emilien Pecoul ([@ouarzy](https://twitter.com/ouarzy)) | flight + train + bus | Thursday 15:30, Luton airport |No precise plan yet, open to suggestions!
 _Jason [@jason_peper](https://twitter.com/jason_peper)_ | train+bus | early afternoon, off-peak train from Victoria |
+_Antoine [@avernois](https://twitter.com/avernois)_ | _flight+train+bus_ | _Thursday around 9: at London Gatwick_ | I will probably spend some time in gatwick, having lunch then take a train to Dorking.
 
  
 ---
