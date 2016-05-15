@@ -13,7 +13,7 @@ Henrik Nyh ([@henrik](https://twitter.com/henrik)) | train | Thursday 13:42, tra
 Emilien Pecoul ([@ouarzy](https://twitter.com/ouarzy)) | flight + train + bus | Thursday 15:30, Luton airport |No precise plan yet, open to suggestions!
 _Jason [@jason_peper](https://twitter.com/jason_peper)_ | train+bus | early afternoon, off-peak train from Victoria |
 _Antoine [@avernois](https://twitter.com/avernois)_ | _flight+train+bus_ | _Thursday around 9: at London Gatwick_ | I will probably spend some time in gatwick, having lunch then take a train to Dorking.
-Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | _flight + something | Thu _arrival 8:45am_, London Gatwick | I'll try to locate Antoine, take a couple of nice pictures and find my way to the venue
+Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | flight + something | Thu _arrival 8:45am_, London Gatwick | I'll try to locate Antoine, take a couple of nice pictures and find my way to the venue
  
 ---
     
