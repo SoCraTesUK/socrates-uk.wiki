@@ -7,6 +7,7 @@ Vicenç García             | Javier Gómez
 Wouter De Rijck           | Koen Metsu
 Javier Salinas            | Felipe Fernández
 Seb Heglmeier             | Daniel Zappold
+Franziska Sauerwein       | Christoph Neuroth
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
@@ -14,7 +15,6 @@ Put your name down, either on your own or next to someone else.
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Alex Curran |
-Franziska Sauerwein |
 ---
 
 #### Previous Editions
