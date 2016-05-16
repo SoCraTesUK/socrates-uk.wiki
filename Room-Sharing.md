@@ -9,6 +9,8 @@ Javier Salinas            | Felipe Fernández
 Seb Heglmeier             | Daniel Zappold
 Franziska Sauerwein       | Christoph Neuroth
 Denise Yu                 | Spike Lindsey
+Emilien Pecoul            | Johan Martinsson
+
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
