@@ -10,6 +10,7 @@ Seb Heglmeier             | Daniel Zappold
 Franziska Sauerwein       | Christoph Neuroth
 Denise Yu                 | Spike Lindsey
 Emilien Pecoul            | Johan Martinsson
+Carlos Morera de la Chica | Christian Panadero Martinez 
 
 ### Need a roommate?
 
