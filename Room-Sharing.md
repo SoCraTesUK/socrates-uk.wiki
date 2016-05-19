@@ -7,7 +7,7 @@ Vicenç García             | Javier Gómez
 Wouter De Rijck           | Koen Metsu
 Javier Salinas            | Felipe Fernández
 Seb Heglmeier             | Daniel Zappold
-Franziska Sauerwein       | Christoph Neuroth
+Franziska Sauerwein       | Halima Koundi
 Denise Yu                 | Spike Lindsey
 Emilien Pecoul            | Johan Martinsson
 Carlos Morera de la Chica | Christian Panadero Martinez 
@@ -22,6 +22,7 @@ Room Member 1             | Room Member 2
 Alex Curran |
 Antoine Vernois [@avernois](https://twitter.com/avernois) |
 Samir Talwar |
+Christoph Neuroth |
 ---
 
 #### Previous Editions
