@@ -20,6 +20,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Alex Curran |
 Antoine Vernois [@avernois](https://twitter.com/avernois) |
+Samir Talwar |
 ---
 
 #### Previous Editions
