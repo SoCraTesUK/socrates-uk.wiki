@@ -11,6 +11,7 @@ Franziska Sauerwein       | Christoph Neuroth
 Denise Yu                 | Spike Lindsey
 Emilien Pecoul            | Johan Martinsson
 Carlos Morera de la Chica | Christian Panadero Martinez 
+Steve Lydford             | Sergio Rodrigo Royo
 
 ### Need a roommate?
 
@@ -21,7 +22,6 @@ Room Member 1             | Room Member 2
 Alex Curran |
 Antoine Vernois [@avernois](https://twitter.com/avernois) |
 Samir Talwar |
-Sergio Rodrigo Royo |
 ---
 
 #### Previous Editions
