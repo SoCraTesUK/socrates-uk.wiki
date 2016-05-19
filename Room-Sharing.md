@@ -12,6 +12,7 @@ Denise Yu                 | Spike Lindsey
 Emilien Pecoul            | Johan Martinsson
 Carlos Morera de la Chica | Christian Panadero Martinez 
 Steve Lydford             | Sergio Rodrigo Royo
+Samir Talwar              | Christoph Neuroth
 
 ### Need a roommate?
 
@@ -21,8 +22,6 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Alex Curran |
 Antoine Vernois [@avernois](https://twitter.com/avernois) |
-Samir Talwar |
-Christoph Neuroth |
 ---
 
 #### Previous Editions
