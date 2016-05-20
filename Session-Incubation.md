@@ -25,7 +25,7 @@ Suggested format:
 * Browse other people's submissions and write feedback as a pair
 * Group discussion at the end of what we learned
 
-**Interested:** You?
+**Interested:** @tomphp, you?
 
 ---
 
