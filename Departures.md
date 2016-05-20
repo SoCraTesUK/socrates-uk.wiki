@@ -8,6 +8,7 @@ _Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _bus + train + fl
 Henrik Nyh ([@henrik](https://twitter.com/henrik)) | train | Sunday 12:07, train to Waterloo |
 Emilien Pecoul ([@ouarzy](https://twitter.com/ouarzy)) | flight + train + bus | Sunday 19:45, Gatwick airport |No precise plan yet, open to suggestions!
 Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | _bus + train + flight_ | 18:45 London Gatwick | I'm quite confident I'll find my way.
+Tom Oram [@tomphp](https://twitter.com/tomphp) | bus/taxi + train | 16:33 Dorking Deepdene | Happy to share a taxi if there isn't a bus.
 
 #### Previous Editions
 
