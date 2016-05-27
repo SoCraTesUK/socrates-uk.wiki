@@ -4,7 +4,7 @@ Lightning talks should be five minutes or less in length.
 
 Name                        | Title
  ----------------------------|--------------------------------------------------
- Your Name         | Some cool stuff
+ [Alessandro Baffa](https://twitter.com/alebaffa)         | Why I created the [Software Craftsmanship Newsletter](https://scnewsletter.firebaseapp.com/)
 
 #### Previous Editions
 
