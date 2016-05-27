@@ -36,6 +36,7 @@ Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki t
 * **[[Travel Checklist]]:** make sure you've got everything.
 * **[[Local taxi companies]]**
 * **[[Local buses]]**
+* **[[Arriving by motorbike or bicycle]]**
 
 Bear in mind taxis often only take cash.
 
