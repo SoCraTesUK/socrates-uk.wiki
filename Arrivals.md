@@ -16,7 +16,7 @@ _Antoine [@avernois](https://twitter.com/avernois)_ | _flight+train+bus_ | _Thur
 Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | flight + something | Thu _arrival 8:45am_, London Gatwick | I'll try to locate Antoine, take a couple of nice pictures and find my way to the venue
 Johan Martinsson [@johan_alps](https://twitter.com/johan_alps) | flight + ? | Thu probably 7:40am, Gatwick | I'll probably code a bit while waiting for Aki and Antoine
 Tom Oram ([@tomphp](https://twitter.com/tomphp)) | train + bus/taxi | Thursday 14:11 @ Dorking Deepdene (Carmarthen->Cardiff->Reading->Dorking Deepdene) | Will get a bus or taxi (keen to share) to Wotton House. Also keen to meet up with others if they are travelling on the same train.
-Joakim Kolsjö [@joakimk](https://twitter.com/joakimk) | flight + train + taxi/bus | Thursday 15:45 to Gatwick | I hope to get on the 16:03 train to Dorking and then go the rest of the way by taxi or bus. Ping me if you want to share a taxi or know how the local buses work :)
+Joakim Kolsjö [@joakimk](https://twitter.com/joakimk) | flight + train + taxi/bus | Thursday 15:45 to Gatwick | I hope to get on the 16:03-16:31 train to Dorking and then go the rest of the way by taxi or bus. Ping me if you want to share a taxi or know how the local buses work :)
 ---
     
 
