@@ -4,7 +4,7 @@
 
 ### Open Space:
 
-* [ ] large super-sticky post-its for the Open Space wall
+* [ ] **large super-sticky** post-its for the Open Space wall
 * [ ] thick, wall-friendly sticky tape
 
 ### Sessions:
