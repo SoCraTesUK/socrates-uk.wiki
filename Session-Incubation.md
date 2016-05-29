@@ -25,7 +25,7 @@ Suggested format:
 * Browse other people's submissions and write feedback as a pair
 * Group discussion at the end of what we learned
 
-**Interested:** [Tom Oram](https://twitter.com/tomphp), [Alessandro Baffa](https://twitter.com/alebaffa), you?
+**Interested:** [Tom Oram](https://twitter.com/tomphp), [Alessandro Baffa](https://twitter.com/alebaffa), [Jordi Sánchez](https://twitter.com/jorsanpe), you?
 
 ---
 
