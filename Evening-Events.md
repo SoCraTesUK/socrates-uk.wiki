@@ -2,6 +2,12 @@ So, what do you want to do to relax and have a good time with other software cra
 
 --- 
 
+### Hiking!
+
+* [Joakim](http://twitter.com/joakimk) and [Henrik](http://twitter.com/henrik) from [Auctionet](http://dev.auctionet.com/) might go hiking. We've arranged a few programmer hikes in Sweden and they're good fun.
+
+---
+
 [Example] I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
 
 ---
