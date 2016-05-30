@@ -6,6 +6,7 @@ Name                        | Title
  ----------------------------|--------------------------------------------------
  [Alessandro Baffa](https://twitter.com/alebaffa)         | Why I created the [Software Craftsmanship Newsletter](https://scnewsletter.firebaseapp.com/)
  [Wouter De Rijck](https://twitter.com/RidingWolf)        | Not your average resumé
+[Luís Ferreira][https://twitter.com/zamith] | Ruby bits
 
 #### Previous Editions
 
