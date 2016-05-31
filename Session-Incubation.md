@@ -13,6 +13,16 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Mob programming a simple game in Elm
+
+*Hosted by [Joakim](https://twitter.com/joakimk)*
+
+I've facilitated a few ad-hoc mob programming sessions during local meetups in Stockholm. Last time we made a snake game in Elm. We could try something similar here.
+
+If other technology or topics could be interesting, write down suggestions. We could do a few different ones.
+
+**Interested:** ?
+
 ### Code review practice
 
 *Hosted by [Suzy Hamilton](https://twitter.com/suzyhamilton)*
