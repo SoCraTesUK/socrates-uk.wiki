@@ -18,7 +18,7 @@ Johan Martinsson [@johan_alps](https://twitter.com/johan_alps) | flight + ? | Th
 Tom Oram ([@tomphp](https://twitter.com/tomphp)) | train + bus/taxi | Thursday 14:11 @ Dorking Deepdene (Carmarthen->Cardiff->Reading->Dorking Deepdene) | Will get a bus or taxi (keen to share) to Wotton House. Also keen to meet up with others if they are travelling on the same train.
 Joakim Kolsjö [@joakimk](https://twitter.com/joakimk) | flight + train + taxi/bus | Thursday 15:45 to Gatwick | I hope to get on the 16:03-16:31 train to Dorking and then go the rest of the way by taxi or bus. Ping me if you want to share a taxi or know how the local buses work :)
 Jordi Sánchez [@ jorsanpe](https://twitter.com/jorsanpe) | flight + train + bus | Thursday 11:40 (London Gatwick) | I'll get to Dorking Deepdene at 13:26. From there, I hope to join others (will probably take the #32 bus)
-Tobias Pflug | Flight + ? | Thu., London Heathrow at 11:25 | I just realised I accidentally booked a flight to heathrow. No idea how to travel from there yet. Anyone else coming from heathrow/central ?
+Tobias Pflug [@tpflug](https://twitter.com/tpflug) | Flight + ? | Thu., London Heathrow at 11:25 | I just realised I accidentally booked a flight to heathrow. No idea how to travel from there yet. Anyone else coming from heathrow/central ?
 ---
     
 
