@@ -21,7 +21,7 @@ I've facilitated a few ad-hoc mob programming sessions during local meetups in S
 
 If other technology or topics could be interesting, write down suggestions. We could do a few different ones.
 
-**Interested:** [Tom Oram](https://twitter.com/tomphp)
+**Interested:** 
 
 ### Code review practice
 
