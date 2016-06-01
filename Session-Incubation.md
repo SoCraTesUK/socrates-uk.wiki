@@ -41,7 +41,7 @@ Suggested format:
 
 *Hosted by [Ivan Sanchez](https://twitter.com/s4nchez)*
 
-This is another run of the session ([XP2016](http://xp2016.org/cfp/Agenda.html), [Agile Cambridge 2015](http://agilecambridge.net/2015/sessions/index.php?session=44)) by [Nat](https://twitter.com/natpryce) and [Duncan](https://twitter.com/duncanmcg).
+This is another run of the session ([XP2016](http://xp2016.org/cfp/Agenda.html), [Agile Cambridge 2015](http://agilecambridge.net/2015/sessions/index.php?session=44)) by [Nat Pryce](https://twitter.com/natpryce) and [Duncan McGregor](https://twitter.com/duncanmcg).
 
 *"In this workshop, we invite you to bring your unloved legacy tests to a group therapy session"*
 
