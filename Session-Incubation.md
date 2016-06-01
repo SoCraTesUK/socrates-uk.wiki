@@ -48,6 +48,7 @@ This is another run of the session ([XP2016](http://xp2016.org/cfp/Agenda.html),
 So, bring some test code and we'll explore ways to improve it.
 
 **Interested:** You?
+
 ---
 
 **[[z2015-Session-Incubation]]**
