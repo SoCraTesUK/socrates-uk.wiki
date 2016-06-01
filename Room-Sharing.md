@@ -23,6 +23,7 @@ Room Member 1             | Room Member 2
 Alex Curran |
 Antoine Vernois [@avernois](https://twitter.com/avernois) |
 Raphael Ackermann [@acraphae](https://twitter.com/acraphae) |
+Tobias Pflug [@tpflug](https://twitter.com/tpflug |
 ---
 
 #### Previous Editions
