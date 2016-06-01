@@ -37,6 +37,17 @@ Suggested format:
 
 **Interested:** [Tom Oram](https://twitter.com/tomphp), [Alessandro Baffa](https://twitter.com/alebaffa), [Jordi Sánchez](https://twitter.com/jorsanpe), [Luís Ferreira](https://twitter.com/zamith), you?
 
+### Working Effectively with Legacy Tests
+
+*Hosted by [Ivan Sanchez](https://twitter.com/s4nchez)*
+
+This is another run of the session ([XP2016](http://xp2016.org/cfp/Agenda.html), [Agile Cambridge 2015](http://agilecambridge.net/2015/sessions/index.php?session=44)) by [Nat](https://twitter.com/natpryce) and [Duncan](https://twitter.com/duncanmcg).
+
+*"In this workshop, we invite you to bring your unloved legacy tests to a group therapy session"*
+
+So, bring some test code and we'll explore ways to improve it.
+
+**Interested:** You?
 ---
 
 **[[z2015-Session-Incubation]]**
