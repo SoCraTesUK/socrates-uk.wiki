@@ -13,16 +13,6 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
-### Mob programming a simple game in Elm
-
-*Hosted by [Joakim](https://twitter.com/joakimk)*
-
-I've facilitated a few ad-hoc mob programming sessions during local meetups in Stockholm. Last time we made a snake game in Elm. We could try something similar here.
-
-If other technology or topics could be interesting, write down suggestions. We could do a few different ones.
-
-**Interested:** 
-
 ### Code review practice
 
 *Hosted by [Suzy Hamilton](https://twitter.com/suzyhamilton)*
@@ -46,6 +36,16 @@ This is another run of the session ([XP2016](http://xp2016.org/cfp/Agenda.html),
 *"In this workshop, we invite you to bring your unloved legacy tests to a group therapy session"*
 
 So, bring some test code and we'll explore ways to improve it.
+
+**Interested:** You?
+
+### Mob programming a simple game in Elm
+
+*Hosted by [Joakim Kolsjö](https://twitter.com/joakimk)*
+
+I've facilitated a few ad-hoc mob programming sessions during local meetups in Stockholm. Last time we made a snake game in Elm. We could try something similar here.
+
+If other technology or topics could be interesting, write down suggestions.
 
 **Interested:** You?
 
