@@ -11,7 +11,7 @@ Name              | Traveling by | Time of arrival     | Comments
 _Alessandro Baffa [@alebaffa](https://twitter.com/alebaffa)_ | _flight+train+bus_ | _12:30 Thursday (London Gatwick)_ | _I'm going to take the train to Dorking station and then I saw there's the bus #22 or #32 to get close to the venue. Then it's like 5 mins walk._
 Henrik Nyh ([@henrik](https://twitter.com/henrik)) | train | Thursday 13:42, train from Vauxhall |
 Emilien Pecoul ([@ouarzy](https://twitter.com/ouarzy)) | flight + train + bus | Thursday 15:30, Luton airport |Train from Luton Airport to Redhill. Then train from Redhill to Dorcking. Then Bus 32. If I'm lost or discouraged, I'll find a Taxi on my way :) I'll probably arrive a bit late like 19-20h at the venue
-_Jason [@jason_peper](https://twitter.com/jason_peper)_ | train+bus | early afternoon, off-peak train from Victoria |
+_Jason [@jason_peper](https://twitter.com/jason_peper)_ | train+bus | 15:31 - 16:24, off-peak train from Victoria |
 _Antoine [@avernois](https://twitter.com/avernois)_ | _flight+train+bus_ | _Thursday around 9: at London Gatwick_ | I will probably spend some time in gatwick, having lunch then take a train to Dorking.
 Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | flight + something | Thu _arrival 8:45am_, London Gatwick | I'll try to locate Antoine, take a couple of nice pictures and find my way to the venue
 Ivan Sanchez [@s4nchez](https://twitter.com/s4nchez) | tube + train from King's Cross | Thu ~6pm at the venue | Will be late for the intro. Hoping to catch the lightning talks
