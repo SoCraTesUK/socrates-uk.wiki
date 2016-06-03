@@ -11,6 +11,8 @@ Aki Salmi [@rinkkasatiainen](https://twitter.com/rinkkasatiainen) | _bus + train
 Tom Oram [@tomphp](https://twitter.com/tomphp) | bus/taxi + train | 16:33 Dorking Deepdene | Happy to share a taxi if there isn't a bus.
 Luís Ferreira [@zamith](https://twitter.com/zamith) | bus/taxi + train | 18:00 London Gatwick | Not sure of the best way to get to Gatwick, but happy to share whichever method of transportation it is
 Johan Martinsson [@johan_alps](https://twitter.com/johan_alps) | bus/train or taxi | EARLY! for Gatwick ~5am | My flight leaves at 8:10 
+Franzi [@singsalad](https://twitter.com/singsalad) | train | 13:37 Dorking->Waterloo | looking to share a taxi
+
 #### Previous Editions
 
 **[[z2015-Departures]]**
