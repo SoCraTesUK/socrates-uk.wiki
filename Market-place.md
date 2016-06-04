@@ -8,4 +8,6 @@ Once the marketplace happened, we can put a picture of the schedule here.
 
 #Saturday
 
-PLEASE POST SATURDAY IMAGE HERE :D
+([link to full size image](https://pbs.twimg.com/media/CkGERCTXIAAaDyR.jpg:large))
+
+![](https://pbs.twimg.com/media/CkGERCTXIAAaDyR.jpg:large)
