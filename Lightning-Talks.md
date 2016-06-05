@@ -10,9 +10,7 @@ Name                        | Title
 [Mash](https://twitter.com/mashooq) | Initiative Circles
 [Tom W](https://twitter.com/twestmacott) | The Distributed Agile Team, an Oxymoron?
 [Suzy Hamilton](https://twitter.com/suzyhamilton) | Forty Days of Fixing
-[Matthew Forrester](https://blog.keyboardwritescode.com) | MVP Diagrams [Slides here](http://slides.com/forbesmyester/deck/#/)
-#### Previous Editions
-
+[Matthew Forrester](https://blog.keyboardwritescode.com) | [MVP Diagrams](http://keyboardwritescode.blogspot.co.uk/2016/04/lnug-talks.html?m=1) 
 **[[z2015-Lightning-Talks]]**
 
 **[[z2014-Lightning-Talks]]**
