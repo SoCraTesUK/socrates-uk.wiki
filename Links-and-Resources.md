@@ -15,6 +15,9 @@
 
 [Code city](http://wettel.github.io/codecity.html)
 
+[Refactoring Developer Habits slides](http://www.slideshare.net/neomatrix369/refactoring-developer-habits-62785350)
+[Refactoring Developer Habits contribution repo](https://github.com/neomatrix369/refactoring-developer-habits/pulse)
+
 [SonarQube](http://www.sonarqube.org/)
 
 [RuboCop](https://github.com/bbatsov/rubocop)
