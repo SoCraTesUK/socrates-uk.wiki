@@ -1,26 +1,26 @@
 Real World Haskell <br/>
 
-	http://pv.bstu.ru/flp/RealWorldHaskell.pdf<br/>
+	http://pv.bstu.ru/flp/RealWorldHaskell.pdf
 
 Haskell OS<br/>
 
-	https://www.haskell.org/platform/index.html<br/>
+	https://www.haskell.org/platform/index.html
 
 Haskell linux<br/>
 
-	https://www.haskell.org/platform/linux.html<br/>
-	sudo apt-get install haskell-platform<br/>
+	https://www.haskell.org/platform/linux.html
+	sudo apt-get install haskell-platform
 
 Getting Started<br/>
 
-	http://stackoverflow.com/questions/1012573/getting-started-with-haskell <br/>
+	http://stackoverflow.com/questions/1012573/getting-started-with-haskell
 
 Haskel IDEs<br/>
 
 	https://wiki.haskell.org/IDEs
-	IntelliJ<br/>
+	IntelliJ
 		https://wiki.haskell.org/IDEs#IntelliJ_plugin_for_Haskell
-	EclipseFP plugin for Eclipse IDE<br/>
+	EclipseFP plugin for Eclipse IDE
 		http://eclipsefp.github.com/
 
 <br/>
@@ -47,10 +47,10 @@ Frege (Haskell for the JVM)<br/>
 <br/>
 	Build instructions<br/>
 
-	https://github.com/Frege/frege/wiki/Contributing-to-Frege<br/>
-	git clone https://github.com/Frege/frege.git<br/>
-	Download latest frege-nnn.jar from https://github.com/Frege/frege/releases/<br/>
-	$ make runtime compiler<br/>
+	https://github.com/Frege/frege/wiki/Contributing-to-Frege
+	git clone https://github.com/Frege/frege.git
+	Download latest frege-nnn.jar from https://github.com/Frege/frege/releases/
+	$ make runtime compiler
 <br/>
 GHC has three main components:<br/>
 
