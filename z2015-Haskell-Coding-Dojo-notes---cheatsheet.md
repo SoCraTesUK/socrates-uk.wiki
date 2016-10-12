@@ -2,11 +2,11 @@ Real World Haskell <br/>
 
 	http://pv.bstu.ru/flp/RealWorldHaskell.pdf
 
-Haskell OS<br/>
+Haskell MacOSX<br/>
 
 	https://www.haskell.org/platform/index.html
 
-Haskell linux<br/>
+Haskell Linux<br/>
 
 	https://www.haskell.org/platform/linux.html
 	sudo apt-get install haskell-platform
@@ -27,6 +27,12 @@ Haskel IDEs<br/>
 Haskell koans<br/>
 
 	https://t.co/Qjmh8XY2qd
+
+<br/>
+How I start my first Haskell project
+
+        https://howistart.org/posts/haskell/1
+
 <br/>
 Try Haskell - online interactive Haskell tutorial<br/>
 
