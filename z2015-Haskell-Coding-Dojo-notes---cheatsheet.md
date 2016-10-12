@@ -34,6 +34,11 @@ How I start my first Haskell project
         https://howistart.org/posts/haskell/1
 
 <br/>
+Haskell Stack - easier way to create, build and run Haskell projects
+
+        https://docs.haskellstack.org/en/stable/README/ (all platforms)
+
+<br/>
 Try Haskell - online interactive Haskell tutorial<br/>
 
 	https://tryhaskell.org
