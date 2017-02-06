@@ -4,6 +4,11 @@ Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki t
 
 * [**Slack**](slack.softwarecraftsmanship.org) (channel #socratesuk)
 
+## 2017
+* **[[Contact]]:** For any problems during your stay, please contact the organisers
+* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
+* **[[whoami]]**: Attending? Feel free to introduce yourself.
+
 ## 2016
 
 ### Contacts
