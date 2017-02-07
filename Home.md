@@ -5,23 +5,18 @@ Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki t
 * [**Slack**](slack.softwarecraftsmanship.org) (channel #socratesuk)
 
 ## 2017
-* **[[Contact]]:** For any problems during your stay, please contact the organisers
-* **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
-* **[[whoami]]**: Attending? Feel free to introduce yourself.
-
-## 2016
 
 ### Contacts
 
 * **[[Contact]]:** For any problems during your stay, please contact the organisers
 
-
 ### Conference
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
-* **[[Schedule]]:** rough schedule for the whole weekend
 * **[[Market place]]:** pictures of the current market place
+
+
 * **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
 * **[[Session Incubation]]:** come up with cool ideas for the conference
 * **[[Lightning Talks]]:** get your point across in five minutes or less
@@ -72,6 +67,10 @@ If you want to share a lift to the conference, take a look [[here|Arrivals]].
 We can't wait to see you there.
 
 # Previous years
+
+## 2016
+
+* **[[z2016 Artifacts 2016]]:** Blog posts, photos, and everything else produced during the conference
 
 ## 2015
 
