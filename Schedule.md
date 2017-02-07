@@ -30,7 +30,7 @@
 - 20:00 Informal sessions and conversation
 
 ### Sunday
-**(Please, checkout before 11:00. The cost of the late checkout: £10/per hour)
+**(Please, checkout before 11:00. The cost of the late checkout: £10/per hour)**
 - 08:00-09:00 Breakfast
 - 09:00-12:00 Option 1: walking in countryside or code retreat if rainy weather - mud likely, bring boots!
 - 09:00-12:00 Option 2: hack and tell session
