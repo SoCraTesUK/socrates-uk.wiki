@@ -5,3 +5,7 @@ Please organise your cabs and lift sharing to avoid missing trains and so on.
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+
+#### Previous Editions
+
+**[[z2016-Arrivals]]**
