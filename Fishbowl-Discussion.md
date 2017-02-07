@@ -6,7 +6,7 @@ Put your idea at the top of the following list, separated by horizontal bars (us
 
 ---
 
-Craftsmanship, Unit Testing and TDD: why does everything still suck and break? Are we as engineers doing a bad job overall? Are other professions doing a better job? Why?
+Place for an idea.
 
 ---
 
