@@ -15,5 +15,3 @@ Twitter: [@SoCraTes_UK](http://twitter.com/socrates_uk)
     
 [map]: https://www.google.co.uk/maps/@51.2107798,-0.3962579,17.2z
 
-#### Previous Editions
-**[[z2016-Contact]]**
