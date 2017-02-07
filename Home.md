@@ -14,16 +14,14 @@ Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki t
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
-* **[[Market place]]:** pictures of the current market place
-
-
-* **[[Room Sharing]]:** make sure you have a roommate if you're in a twin room
-* **[[Session Incubation]]:** come up with cool ideas for the conference
-* **[[Lightning Talks]]:** get your point across in five minutes or less
-* **[[Fishbowl Discussion]]:** propose topics for our evening discussion
-* **[[Evening Events]]:** things to do beside drinking until 4am
-* **[[Links and Resources]]:** Interesting things from the conference...
-* **[[Artifacts 2016]]:** Blog posts, photos and everything else produced during the conference
+* **[[Market place]]**: pictures of the current market place
+* **[[Room Sharing]]**:  make sure you have a roommate if you're in a twin room
+* **[[Session Incubation]]**: come up with cool ideas for the conference
+* **[[Lightning Talks]]**: get your point across in five minutes or less
+* **[[Fishbowl Discussion]]**: propose topics for our evening discussion
+* **[[Evening Events]]**: things to do beside drinking until 4am
+* **[[Links and Resources]]**: Interesting things from the conference...
+* **[[Artifacts 2017]]**: Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
