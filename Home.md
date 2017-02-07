@@ -1,4 +1,4 @@
-Organisation for SoCraTes UK 2016 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
