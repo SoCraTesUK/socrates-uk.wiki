@@ -1,4 +1,7 @@
 ## 2016
+* [Novoda](https://www.novoda.com/)
+* [JetBrains](https://www.jetbrains.com/)
+* [Unruly Tech](http://tech.unruly.co/)
 
 ## 2015
 * [8th Light](http://www.8thlight.com/)
