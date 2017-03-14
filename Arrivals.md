@@ -9,7 +9,7 @@ Are you traveling by train? Maybe sharing car? Taxi is needed from the train sta
 Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-
+Markus D. | Plane to LHR; then ??? | 14:40 | Happy to share train, taxi or rental car; 1 backpack, 1 small suitcase
 ---
     
 
