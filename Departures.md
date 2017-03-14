@@ -5,7 +5,7 @@ Please organise your cabs and lift sharing to avoid missing trains and so on.
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Markus D. | Somehow to LHR; Plane to FRA | 13:00 (Plane 15:30) | Happy to share train, taxi or rental car; 1 backpack, 1 small suitcase
+[Markus D.](https://github.com/msdeibel) | Somehow to LHR; Plane to FRA | 13:00 (Plane 15:30) | Happy to share train, taxi or rental car; 1 backpack, 1 small suitcase
 #### Previous Editions
 
 **[[z2016-Departures]]**
