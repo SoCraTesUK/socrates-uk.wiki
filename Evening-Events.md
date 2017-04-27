@@ -3,9 +3,12 @@ So, what do you want to do to relax and have a good time with other software cra
 --- 
 
 ### Hiking!
----
 
-Place to fill ;)
+### [Keep talking and nobody explodes](http://www.keeptalkinggame.com/)
+Someone already in the UK should print the disarming manual a few times. I really don't want to carry that through airport security - might lead to unwanted attention ;) [Markus Deibel](http://twitter.com/msdeibel)
+
+### Imploding Kittens
+Exploding Kittens with first extension pack including the "Colar of Shame" >) [Markus Deibel](http://twitter.com/msdeibel)
 
 ---
 
