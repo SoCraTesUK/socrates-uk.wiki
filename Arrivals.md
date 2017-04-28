@@ -10,6 +10,7 @@ Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 [Markus D.](https://github.com/msdeibel) | Plane to LHR; then ??? | 14:40 | Happy to share train, taxi or rental car; 1 backpack, 1 small suitcase
+Jordi S. (@jorsanpe) | Place to LGW | 14:40 | Happy to share taxi;
 Daniel Z. (@dzappold)|Plane to LGW|17:50| Happy to share a taxi; 1 backpack
 ---
     
