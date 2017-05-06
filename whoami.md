@@ -7,3 +7,9 @@ Tell us who you are :)
 * Can juggle balls and C# Syntax ;)
 
 ***
+[Rainer Standke](http://twitter.com/matschmann)
+* from Darmstadt, Germany
+* first time at SoCraTes
+* Java and Web-developer since -good- old Netscape 4.05
+* interested in distributed computing, event driven programmin and, graphic design
+* can't juggle  balls :(
