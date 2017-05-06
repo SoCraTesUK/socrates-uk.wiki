@@ -11,5 +11,4 @@ Tell us who you are :)
 * from Darmstadt, Germany
 * first time at SoCraTes
 * Java and Web-developer since ~~good~~ old Netscape 4.05
-* interested in distributed computing, event driven programmin and, graphic design
-* can't juggle  balls :(
+* interested in distributed computing, event driven programmin and, graphic design and discussing strategies to test legacy code
