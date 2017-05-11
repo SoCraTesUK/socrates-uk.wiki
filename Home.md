@@ -2,7 +2,7 @@ Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki t
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
-* [**Slack**](slack.softwarecraftsmanship.org) (channel #socratesuk)
+* [**Slack**](http://slack.softwarecraftsmanship.org/) (channel #socratesuk)
 
 ## 2017
 
