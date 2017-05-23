@@ -5,7 +5,7 @@ Room Member 1             | Room Member 2
 Esko Luontola | Ross Huggett 
 Franziska Sauerwein | Christoph Neuroth
 Carlos Peña | Darko Radosavljevic
-Julian Ghionoiu | ?
+[Julian Ghionoiu](https://github.com/julianghionoiu) | ?
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
