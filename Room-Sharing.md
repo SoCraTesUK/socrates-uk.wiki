@@ -7,6 +7,7 @@ Franziska Sauerwein | Christoph Neuroth
 Carlos Peña | Darko Radosavljevic
 [Julian Ghionoiu](https://github.com/julianghionoiu) | ?
 Aki Salmi | Raphael Ackermann
+David Green | Horacio Antonelli
 ### Need a roommate?
 
 Put your name down, either on your own or next to someone else.
