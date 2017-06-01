@@ -1,5 +1,14 @@
 Tell us who you are :)
 
+*** 
+[David H.](https://twitter.com/dgheath21)
+
+* Developer at GDS
+* attended Socrates UK 2 years ago
+* Tech lead on [GOV.UK Pay](https://www.payments.service.gov.uk/)
+* Previously Ruby/Rails, these days Java/Devops and technical leadership
+* Interested in CI/CD, testing approaches for microservices especially contract testing, nonviolent communication, team building, leadership
+
 ***
 [Markus D.](https://github.com/msdeibel)
 * From Giessen/Germany
