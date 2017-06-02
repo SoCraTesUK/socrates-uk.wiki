@@ -21,7 +21,7 @@ Gabriele	Cipriano  |
 Isaac	Asensio Mejia  |
 Ryan	Alexander  |
 Christian	Hujer  |
-Rajesh	Somasundaram  |
+[Rajesh	Somasundaram](https://github.com/rajeshso) |
 
 ---
 
