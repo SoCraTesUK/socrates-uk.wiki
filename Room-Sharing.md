@@ -5,7 +5,6 @@ Room Member 1             | Room Member 2
 Esko Luontola | Ross Huggett 
 Franziska Sauerwein | Christoph Neuroth
 Carlos Peña | Darko Radosavljevic
-[Julian Ghionoiu](https://github.com/julianghionoiu) | ?
 Aki Salmi | Raphael Ackermann
 David Green | Horacio Antonelli
 Brad Jacques | Matteo Bonin
@@ -15,8 +14,15 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Jason |
+[Julian Ghionoiu](https://github.com/julianghionoiu) | 
+Jason Peper |
 Miles Pool (milesjpool@gmail.com) |
+Gabriele	Cipriano  |
+Isaac	Asensio Mejia  |
+Ryan	Alexander  |
+Christian	Hujer  |
+Rajesh	Somasundaram  |
+
 ---
 
 #### Previous Editions
