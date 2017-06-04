@@ -54,7 +54,7 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2016 starts at **5pm** on **Thursday 2th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Dorking station**. Don't forget to take the time off work too!
+SoCraTes UK 2017 starts at **5pm** on **Thursday 15th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Dorking station**. Don't forget to take the time off work too!
 
 It seems that most people are leaving the conference around 5pm on Sunday 5th of June.
 
