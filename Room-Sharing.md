@@ -18,7 +18,7 @@ Room Member 1             | Room Member 2
 Jason Peper |
 Miles Pool (milesjpool@gmail.com) |
 Gabriele	Cipriano  |
-Isaac	Asensio Mejia  |
+Tommaso	Resti  |
 Ryan	Alexander  |
 Christian	Hujer  |
 [Rajesh	Somasundaram](https://github.com/rajeshso) |
