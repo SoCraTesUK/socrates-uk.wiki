@@ -20,7 +20,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 Hosted by [David Heath](https://twitter.com/dgheath21) and Raul Garcia
 
-How is your CI pipeline configured? What works well? What doesn't work so well? What improvements have you made over time? We'll tell you about ours and if you tell us about yours :-)
+How is your CI pipeline configured? What works well? What doesn't work so well? What improvements have you made over time? We'll tell you about ours if you tell us about yours :-)
 
 In particular, we're interested in making CI/CD pipelines work well for microservices, how it fits with deployment, application monitoring etc. 
 
