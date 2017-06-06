@@ -6,6 +6,7 @@ Name                        | Title
  ----------------------------|--------------------------------------------------
  [Markus Deibel](https://twitter.com/msdeibel)         | C#, SerialPorts and Windows Power Mode changes - It's complicated :/
 [Aki Salmi](https://twitter.com/rinkkasatiainen)         | An opinionated talk on opinions
+
 **[[z2016-Lightning-Talks]]**
 
 **[[z2015-Lightning-Talks]]**
