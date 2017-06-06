@@ -10,6 +10,10 @@ Place for an idea.
 
 ---
 
+(How) Can employees influence hiring decissions in companies with deep hierarchical structures?
+
+---
+
 ### Previous Editions
 
 **[[z2016-Fishbowl-Discussions]]**
