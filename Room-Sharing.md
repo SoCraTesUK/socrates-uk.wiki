@@ -21,6 +21,7 @@ Miles Pool (milesjpool@gmail.com) |
 Ryan	Alexander  |
 Christian	Hujer  |
 [Rajesh	Somasundaram](https://github.com/rajeshso) |
+Nicky Chorley |
 
 ---
 
