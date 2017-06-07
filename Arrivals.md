@@ -10,7 +10,7 @@ Name              | Traveling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Ross H. (@rosshuggett) | Car to the venue | 08:00 | Happy to share my car. I live in Beckenham, Kent.
-Markus D. (@msdeibel) | Plane to LHR; then ??? | 14:40 | Happy to share taxi (best time/money alternative from LHR); 1 backpack, 1 small suitcase
+Markus D. (@msdeibel) | Plane to LHR; then taxi| 14:40 | Happy to share taxi (best time/money alternative from LHR); 1 backpack, 1 small suitcase
 Jordi S. (@jorsanpe) | Plane to LGW | 14:40 | Happy to share a taxi
 Daniel Z. (@dzappold)|Plane to LGW|17:50| Happy to share a taxi; 1 backpack
 Rainer S. (@matschmann)|Plane to LHR, then Dorking Rail Station|15:12| Happy to share a taxi; 1 backpack
