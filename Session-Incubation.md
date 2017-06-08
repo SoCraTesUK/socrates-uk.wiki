@@ -16,6 +16,26 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Extending a legacy application 
+
+Hosted by [Markus Deibel](https://twitter.com/msdeibel)
+
+_Alpha test of my planned XPDays talk_
+
+We all know them: "Legacy" systems. We don't like them, because we'll get our hands dirty when touching them. Worse, sometime they react to small changes like porcelain to an elephant. And then we receive the long dreaded task of extending one of these systems.
+
+But where to start? How can we get closer to a solution that is within a reasonable time and with reasonable effort? How can we implement a solution that is sufficiently robust? And will my colleague understand what I checked in when she returns from her holidays three weeks later? Oracles, TDD refactoring and patterns are a few examples of the toolkit I used for implementing a "small" requirement
+
+Ich werde - an Produktionscode - zeigen, auf welche Weise diese Werkzeuge zusammenspielen können - und müssen - um auch als Neuling in einer relativ unbekannten Codebasis Veränderungen vornehmen zu können. Anhand von Code und einer Schritt-für-Schritt Beschreibung der Umsetzung möchte ich weiterhin zeigen, dass es wichtig ist, Werkzeuge innerhalb eines bestimmten Kontexts gesehen zu haben, um sie anwenden zu können. Als Beispiel dient eine Produktivsoftware, die um einen einfachen Scheduler erweitert wird.
+
+I'll show - using production code - in which ways these tools can/must interact to allow someone who is new to a codebase making changes without too much risk. Based on code examples and a step-by-step description of the implementation I also want to show that is important having seen tools work in a certain context to make good use of them in your own. As an example I'll extend a production software with a (simple) scheduler.
+
+**Target audience**
+
+Software developers quite new to the job with little experience in large code bases, devs who inherited a codebase new to them and those who want to make the first small steps to move their code away from "legacy".
+
+---
+
 ### Continuous integration - highs and lows
 
 Hosted by [David Heath](https://twitter.com/dgheath21) and Raul Garcia
