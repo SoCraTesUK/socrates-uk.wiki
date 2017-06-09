@@ -10,10 +10,13 @@ Place for an idea.
 
 ---
 
-(How) Can employees influence hiring decissions in companies with deep hierarchical structures? [@msdeibel](https://twitter.com/msdeibel)
+(How) Can employees influence hiring decisions in companies with deep hierarchical structures? [@msdeibel](https://twitter.com/msdeibel)
 
 ---
 
+(How) do we make more and different people feel welcome in our community? [Franzi](https://twitter.com/Singsalad)
+
+---
 ### Previous Editions
 
 **[[z2016-Fishbowl-Discussions]]**
