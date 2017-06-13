@@ -16,6 +16,18 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Hacking Single Page Apps, or: Why You Shouldn't Give the Browser Data You Don't Want Others to Know
+
+*Hosted by [Esko Luontola](https://twitter.com/orfjackal)*
+
+With the current trend of implementing much of web site features on the client side, I've found many sites to be easily hackable with just Chrome DevTools. In this session I'll show a couple examples of live sites that send to the browser the data which they are selling or which they don't want others to see. I'll share some DevTools tricks for debugging and modifying the JavaScript and hopefully others also have tricks to share.
+
+**Interested:**
+
+* ?
+
+---
+
 ### Your own personal cloud
 
 *Hosted by [Zsolt Sz. Sztupák](http://sztupy.hu)*
