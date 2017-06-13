@@ -21,3 +21,9 @@ Tell us who you are :)
 * first time at SoCraTes
 * Java and Web-developer since ~~good~~ old Netscape 4.05
 * interested in distributed computing, event driven programmin and, graphic design and discussing strategies to test legacy code
+
+***
+[Zsolt Sz. Sz.](http://sztupy.hu)
+* from Hungary
+* first time at SoCraTes
+* Full-stack with JS/Ruby/Java, but nowadays mainly Platform engineering / DevOps
