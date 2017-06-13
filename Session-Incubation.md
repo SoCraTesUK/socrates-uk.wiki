@@ -16,6 +16,20 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### The Road to Automation
+
+*Hosted by [Zsolt Sz. Sztupák](http://sztupy.hu)*
+
+While most[citation needed] agree that introducing more and more automation, Continous Delivery and other DevOps buzzwords can help companies overcome difficulties in delivering clean and maintainable code and a consistent release experience. However sometimes it's hard to start on this road, especially in larger companies, with lots of legacy baggage to hold onto. While there are usually a fair amount of good tutorials on how to use technologies like docker, puppet, ansible, etc. what is occasionally missing is how you can introduce them inside your company, and how to get the buy-in from everyone in using them.
+
+A few years ago we started a journey on modernising our platform. While the road taken was a long one, filled with bumps, potholes and landmines, in retrospective it did fulfill most of its promises. In this talk I'm going to talk about some of the decisions we've made, including how we managed to push our ideas further to other teams. However we still believe we could have done better in some regards, and we constantly try to improve upon our processes. I'd also like to start a discussion on what other people's experience is in transforming their company, what they believe was a good idea, and they believe is probably an antipattern in moving onto DevOps.
+
+**Interested:**
+
+* ?
+
+---
+
 ### Extending a legacy application 
 
 Hosted by [Markus Deibel](https://twitter.com/msdeibel)
@@ -48,7 +62,7 @@ We also have a challenge with coordinating changes to individual applications wi
 
 Are you interested? Write your name/comments/suggestions:
 
-* <your name here>
+* Zsolt Sz. Sztupak
 
 ---
 
