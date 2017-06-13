@@ -7,6 +7,7 @@ Name                        | Title
  [Markus Deibel](https://twitter.com/msdeibel)         | From drawing to decision
 [Aki Salmi](https://twitter.com/rinkkasatiainen)         | An opinionated talk on opinions
 [Nicky Chorley](http://nicky.xyphias.com) | Not just a developer
+[Esko Luontola](https://twitter.com/orfjackal) | Your app needs a login? No need to implement it yourself
 
 **[[z2016-Lightning-Talks]]**
 
