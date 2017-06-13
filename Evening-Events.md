@@ -10,6 +10,9 @@ Exploding Kittens with first extension pack including the "Colar of Shame" >) [M
 ### Need help with Rails
 I would need a little help - I guess 30 minutes from some Rails guru - with a page I'm working on but it's pretty specific and thus maybe not worth using a slot in the open space. [Markus Deibel](http://twitter.com/msdeibel)
 
+### Hans Zimmer Live on Tour 2017
+If you like epic music and are prepared for the most intense concert experience of the year, let's assemble a carpool and visit [Hans Zimmer's concert in London](http://www.hanszimmerlive.com/livetour/) on Friday evening, June 16th. Samples: [Pirates](https://www.youtube.com/watch?v=9R4LIkvY0rU), [Inception](https://www.youtube.com/watch?v=sv4LfRJXf5w), [The Dark Knight](https://www.youtube.com/watch?v=r4GgVw4lAjM). Looks like there are still tickets available. [Esko Luontola](https://twitter.com/orfjackal)
+
 ---
 
 [Example] I'll have a guitar again, so we can annoy other guests in the bar. [Chris Whitworth](http://twitter.com/cawhitworth)
