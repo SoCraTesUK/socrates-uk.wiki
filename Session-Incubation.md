@@ -16,6 +16,22 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Your own personal cloud
+
+*Hosted by [Zsolt Sz. Sztupák](http://sztupy.hu)*
+
+A short, hands-on tutorial to show how the various pieces of a cloud infrastructure fit together, and how someone can set up a full system with continuous deployment capabilities with open source tools in just a few hours.
+
+This is a half-finished tutorial you can access [from here](https://github.com/sztupy/doclusterdemo) showing you how one could deploy a three-tiered app onto a single Digital Ocean droplet, and then continuing from there how to modify the infrastructure to be highly available, and resilient to outages. Also since we’re deploying our app to the public internet, we take the necessary steps to make sure our infrastructure is as secure as possible from the start. We’ll be using Digital Ocean as the cloud provider, terraform as a tool to provision our cloud, and kubernetes to manage our cloud and orchestrate the containers of our application.
+
+It would be good to gather and try to finish the tutorial later to include a fully working CD pipeline as well, that would mean we went from Zero to CD
+
+**Interested:**
+
+* ?
+
+---
+
 ### The Road to Automation
 
 *Hosted by [Zsolt Sz. Sztupák](http://sztupy.hu)*
