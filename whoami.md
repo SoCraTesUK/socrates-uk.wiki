@@ -27,3 +27,12 @@ Tell us who you are :)
 * from Hungary
 * first time at SoCraTes
 * Full-stack with JS/Ruby/Java, but nowadays mainly Platform engineering / DevOps
+
+
+*** 
+[Daniele Occhipinti](http://www.danieleocchipinti.com/)
+
+* Developer at GDS on [GOV.UK Pay](https://www.payments.service.gov.uk/)
+* never attended SoCraTes before
+* Java, PHP, Javascript
+* Apart software, I am interested in fitness (I am a qualified Pilates teacher), well-being and Oriental culture.
