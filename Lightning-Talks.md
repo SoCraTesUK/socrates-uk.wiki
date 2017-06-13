@@ -6,6 +6,7 @@ Name                        | Title
  ----------------------------|--------------------------------------------------
  [Markus Deibel](https://twitter.com/msdeibel)         | From drawing to decision
 [Aki Salmi](https://twitter.com/rinkkasatiainen)         | An opinionated talk on opinions
+[Nicky Chorley](http://nicky.xyphias.com) | Not just a developer
 
 **[[z2016-Lightning-Talks]]**
 
