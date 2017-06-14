@@ -9,6 +9,7 @@ Are you travelling by train? Maybe sharing a car? Taxi is needed from the train 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+Johan M. (@johan_alps) | Plane to LGW | 07:40 | Happy to share a taxi, I can wait around a bit at LGW.
 Ross H. (@rosshuggett) | Car to the venue | 08:00 | Happy to share my car. I live in Beckenham, Kent.
 Markus D. (@msdeibel) | Plane to LHR; then taxi| 14:40 | Happy to share taxi (best time/money alternative from LHR); 1 backpack, 1 small suitcase
 Jordi S. (@jorsanpe) | Plane to LGW | 14:40 | Happy to share a taxi
