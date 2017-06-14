@@ -16,6 +16,20 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Let's hack together: Integrating Meetup and Slack with Heroku
+*Hosted by [Franzi](https://twitter.com/singsalad)*
+
+I want to set up notifications of new meetups on the Queer Code London Slack and found this Heroku app: https://github.com/jeffcampbell/meetup-slack
+
+I've deployed Heroku before but it might be nice for people to see how that works so they can deploy their own apps.
+
+I'll do a live configuration and deployment while trying to encrypt the secrets on Heroku.
+
+**Interested:** 
+
+
+---
+
 ### Hacking Single Page Apps, or: Why You Shouldn't Give the Browser Data You Don't Want Others to Know
 
 *Hosted by [Esko Luontola](https://twitter.com/orfjackal)*
