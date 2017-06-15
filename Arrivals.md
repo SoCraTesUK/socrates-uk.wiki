@@ -18,6 +18,7 @@ Rainer S. (@matschmann)|Plane to LHR, then Dorking Rail Station|15:12| Happy to 
 Rajesh S. (@rajesh_som)|Train to London; then to Dorking | 17:25 | Happy to share taxi
 Jonathan G. (@jgimeno)| Plane to LGW | 11:50 | Happy to share taxi
 Ian J. (@IJohnson_TNF) | Train | 14:42 | Happy to share a taxi
+Pierre-Jean B (@pjbaraud)  | Train de to Dorking | 16:55 | Happy to share a taxi ( booked already) 
 
 ---
     
