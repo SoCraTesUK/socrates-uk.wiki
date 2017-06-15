@@ -36,3 +36,12 @@ Tell us who you are :)
 * never attended SoCraTes before
 * Java, PHP, Javascript
 * Apart from software, I am interested in fitness (I am a qualified Pilates teacher), well-being in general and Oriental culture.
+
+*** 
+[Amélie C.](https://twitter.com/AmelieCornelis)
+
+* Developer at the [European Bioinformatics Institute](http://www.ebi.ac.uk/)
+* attended Socrates France last year, UK 2 & 3 years ago. BE later this year :)
+* Mostly Java, mostly backend, some typescript/angular. Devops!
+* Interested in incremental steps to improve all the things all the time (code, test approaches, deployment, processes, collaboration, ...)
+* I bring a few games and a set of Speedminton (outdoor version of badminton)
