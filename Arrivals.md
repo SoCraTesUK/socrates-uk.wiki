@@ -17,6 +17,7 @@ Daniel Z. (@dzappold)|Plane to LGW|17:50| Happy to share a taxi; 1 backpack
 Rainer S. (@matschmann)|Plane to LHR, then Dorking Rail Station|15:12| Happy to share a taxi; 1 backpack
 Rajesh S. (@rajesh_som)|Train to London; then to Dorking | 19:10 | Happy to share taxi
 Jonathan G. (@jgimeno)| Plane to LGW | 11:50 | Happy to share taxi
+Ian Just. (@IJohnson_TNF | Train | 14:42 | Happy to share a taxi
 
 ---
     
