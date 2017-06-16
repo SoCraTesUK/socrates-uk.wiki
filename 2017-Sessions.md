@@ -1,1 +1,1 @@
-- [Imposter Syndrome brainstorming session](https://github.com/lscc/socrates-uk/wiki/Imposter-Syndrome-brainstorming-session)
+- [[Imposter Syndrome brainstorming session]]
