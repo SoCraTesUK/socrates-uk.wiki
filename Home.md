@@ -64,10 +64,6 @@ If you want to share a lift to the conference, take a look [[here|Arrivals]].
 
 We can't wait to see you there.
 
-## 2017 Sessions
-
-[2017 Sessions](https://github.com/lscc/socrates-uk/wiki/2017-Sessions)
-
 # Previous years
 
 ## 2016
