@@ -5,6 +5,7 @@ Please organise your cabs and lift sharing to avoid missing trains and so on.
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+Zsolt Sz. (@sztupy) | Drive to Dorking station or South East London | Saturday 9-10pm | Happy to give someone a lift at the end of the day
 Johan M. (@johan_alps) | Taxi to LGW | ~6 am (plane 8:10) | happy to share a taxi.
 [Markus D.](https://github.com/msdeibel) | Taxi to LHR; Plane to FRA | 12:30 | Happy to share taxi; 1 backpack, 1 small suitcase
 Daniel Z.|Taxi to LGW|11:00 (Plane 13:25)| Happy to share taxi; 1 backpack and thousands of new ideas, inspirations ...
