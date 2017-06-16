@@ -7,9 +7,11 @@ We had a short group discussion and then wrote up ideas on sticky notes under tw
 - Problems
 - Solutions
 
-TODO image
+![Imposter Syndrome sticky notes](http://cdpjenkins.com/Socrates/imposter_syndrome_notes.jpg)
 
 ## Problems
+
+
 
 TODO
 
