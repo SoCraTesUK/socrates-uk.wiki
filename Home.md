@@ -14,7 +14,7 @@ Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki t
 
 * **[Code of Conduct](http://confcodeofconduct.com/)**: rules on how to behave at the conference
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
-* **[[Market place]]**: pictures of the current market place
+* **[[Marketplace]]**: pictures of the current market place
 * **[[Room Sharing]]**:  make sure you have a roommate if you're in a twin room
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Lightning Talks]]**: get your point across in five minutes or less
