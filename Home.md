@@ -66,7 +66,7 @@ We can't wait to see you there.
 
 ## 2017 Sessions
 
-TODO
+[2017 Sessions](https://github.com/lscc/socrates-uk/wiki/2017-Sessions)
 
 # Previous years
 
