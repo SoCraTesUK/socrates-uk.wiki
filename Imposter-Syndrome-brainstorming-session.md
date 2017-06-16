@@ -7,6 +7,8 @@ We had a short group discussion and then wrote up ideas on sticky notes under tw
 - Problems
 - Solutions
 
+The most important theme that came up was the idea looking at "failure" in the right way. Failing at something is a great opportunity to learn and many of us work in teams and organisations that "celebrate" failure. Creating a culture where everyone is encouraged to talk about things that went wrong and the lessons that they learned is incredibly valuable because it helps the whole team to learn and, perhaps even more importantly, it makes everyone in the team aware that it's ok not to be perfect all of the time.
+
 ![Imposter Syndrome sticky notes](http://cdpjenkins.com/Socrates/imposter_syndrome_notes.jpg)
 
 ## Problems
