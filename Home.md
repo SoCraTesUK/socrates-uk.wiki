@@ -21,7 +21,7 @@ Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki t
 * **[[Fishbowl Discussion]]**: propose topics for our evening discussion
 * **[[Evening Events]]**: things to do beside drinking until 4am
 * **[[Links and Resources]]**: Interesting things from the conference...
-* **[[Artifacts 2017]]**: Blog posts, photos and everything else produced during the conference
+* **[[2017 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
