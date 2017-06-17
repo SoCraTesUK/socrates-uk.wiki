@@ -1,0 +1,1 @@
+Based on the very good blog post by the awesome Georgina Mcfadyen: https://8thlight.com/blog/georgina-mcfadyen/2016/06/27/inside-out-tdd-vs-outside-in.html
