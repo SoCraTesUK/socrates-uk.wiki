@@ -1,4 +1,4 @@
-## [Slides (PDF)](sadf)
+## [Slides (PDF)](https://markus-deibel.de/documents/extending_a_legacy_app_socratesuk_2017.pdf)
 ## Feedback
 ### Prepare Visual Studio
 * Color Scheme
