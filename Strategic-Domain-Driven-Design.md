@@ -3,7 +3,7 @@ The essence of DDD is
 2) embedding it in the code
 3) protecting it from corruption
 
-# Strategic Design #
+## Strategic Design ##
 	* Domain
 	* Sub Domain
 		Core
@@ -16,7 +16,7 @@ The essence of DDD is
 		Anti-Corruption Layer
 		Customer-Supplier
 
-# Tactical #
+## Tactical ##
 	* Aggregate
 	* Entity
 	* Value Object
@@ -26,10 +26,10 @@ The essence of DDD is
 	* [Layered Architecture]
 	* Factory
 
-# Strategic Design -> Tactical Modelling #
+## Strategic Design -> Tactical Modelling ##
 Do Strategic Design first to determine the areas of the Domain that you may want to do Tactical Modelling on. 
 	
-# DDD Best Practice (Domain Model) #
+## Best Practice ##
 	* Don't aim for perfection as it doesn't exist. Discover models that are valid.
 	* Making the implicit Explicit
 	* Distill the problem domain into sub-domains
@@ -39,8 +39,7 @@ Do Strategic Design first to determine the areas of the Domain that you may want
 	* Challenge your assumptions
 	* Modelling is a continuous activity not a one-off.
 
-# Resources #
-
+## Resources ##
 * Domain-Driven Design: Tackling Complexity in the Heart of Software [Eric Evans]
 * Implementing Domain-Driven Design [Vaughn Vernon]
 * Domain-Driven Design Distilled [Vaughn Vernon]
