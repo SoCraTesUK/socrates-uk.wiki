@@ -5,16 +5,10 @@ The essence of DDD is
 
 ## Strategic Design ##
 * Domain
-* Sub Domain
-	Core
-	Supporting
-	Generic
+* Sub Domain (Core, Supporting and Generic)
 * Bounded Context
 * Ubiquitous Language
-* Context Map
-	Shared Kernel
-	Anti-Corruption Layer
-	Customer-Supplier
+* Context Map (Shared Kernel, Anti-Corruption Layer and Customer-Supplier)
 
 ## Tactical ##
 * Aggregate
