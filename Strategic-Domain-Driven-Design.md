@@ -3,10 +3,7 @@ The essence of DDD is
 2) embedding it in the code
 3) protecting it from corruption
 
-# Strategic Design -> Tactical Modelling #
-Do Strategic Design first to determine the areas of the Domain that you may want to do Tactical Modelling on. 
-
-# Strategi c#
+# Strategic Design #
 	* Domain
 	* Sub Domain
 		Core
@@ -28,6 +25,9 @@ Do Strategic Design first to determine the areas of the Domain that you may want
 	* Repository
 	* [Layered Architecture]
 	* Factory
+
+# Strategic Design -> Tactical Modelling #
+Do Strategic Design first to determine the areas of the Domain that you may want to do Tactical Modelling on. 
 	
 # DDD Best Practice (Domain Model) #
 	* Don't aim for perfection as it doesn't exist. Discover models that are valid.
