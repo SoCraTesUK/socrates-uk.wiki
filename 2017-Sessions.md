@@ -10,5 +10,6 @@
 - [[TDD - inside-out and outside-in]], how different are they
 - [Hacking Electron](https://github.com/stevelydford/hacking_electron)
 - [[Strategic-Domain-Driven-Design]]
+- [[Liberating Structures]]
 
 # Sun 18th June
