@@ -11,3 +11,5 @@
 - [Hacking Electron](https://github.com/stevelydford/hacking_electron)
 
 # Sun 18th June
+
+- [[Strategic-Domain-Driven-Design]]
