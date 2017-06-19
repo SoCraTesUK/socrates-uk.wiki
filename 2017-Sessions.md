@@ -9,7 +9,6 @@
 - [[Extending a legacy app - alpha-Test]]
 - [[TDD - inside-out and outside-in]], how different are they
 - [Hacking Electron](https://github.com/stevelydford/hacking_electron)
+- [[Strategic-Domain-Driven-Design]]
 
 # Sun 18th June
-
-- [[Strategic-Domain-Driven-Design]]
