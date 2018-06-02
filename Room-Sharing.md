@@ -3,6 +3,7 @@
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Jocelyn FACCHINI | Stephane MENY
+Spike LINDSEY    | Denise YU
 
 ### Need a roommate?
 
