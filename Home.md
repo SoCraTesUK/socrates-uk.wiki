@@ -4,6 +4,8 @@ Organisation for SoCraTes UK 2018s is well underway. We will be using this wiki 
 
 * [**Slack**](http://slack.softwarecraftsmanship.org/) (channel #socratesuk)
 
+* [**Programme**](https://scrts.de/socratesuk2018/) (will be updated regularly throughout the weekend)
+
 ## 2018
 
 ### Contacts
