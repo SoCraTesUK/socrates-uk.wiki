@@ -1,5 +1,11 @@
 Tell us who you are :)
 
+[Rachel D](https://twitter.com/rachelcdavies)
+* JS Developer at [Tes.com](https://twitter.com/tes_engineering)
+* attended Socrates UK every year
+* interested in learning how to work more effectively as a remote developer
+* will bring walking map of the area and boots for tramping around muddy paths
+
 *** 
 [David H.](https://twitter.com/dgheath21)
 
