@@ -1,10 +1,10 @@
-Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2018s is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
 * [**Slack**](http://slack.softwarecraftsmanship.org/) (channel #socratesuk)
 
-## 2017
+## 2018
 
 ### Contacts
 
@@ -21,7 +21,7 @@ Organisation for SoCraTes UK 2017 is well underway. We will be using this wiki t
 * **[[Fishbowl Discussion]]**: propose topics for our evening discussion
 * **[[Evening Events]]**: things to do beside drinking until 4am
 * **[[Links and Resources]]**: Interesting things from the conference...
-* **[[2017 Sessions]]**: Blog posts, photos and everything else produced during the conference
+* **[[2018 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
@@ -65,6 +65,10 @@ If you want to share a lift to the conference, take a look [[here|Arrivals]].
 We can't wait to see you there.
 
 # Previous years
+
+## 2017
+
+* **[[z2017 Artifacts 2017]]:** Blog posts, photos, and everything else produced during the conference
 
 ## 2016
 
