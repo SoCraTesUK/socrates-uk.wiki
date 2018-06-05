@@ -51,3 +51,12 @@ Tell us who you are :)
 * Mostly Java, mostly backend, some typescript/angular. Devops!
 * Interested in incremental steps to improve all the things all the time (code, test approaches, deployment, processes, collaboration, ...)
 * I bring a few games and a set of Speedminton (outdoor version of badminton)
+
+*** 
+[Ian R.](https://twitter.com/ijrussell)
+
+* agile software developer
+* attended Socrates UK most years
+* Mostly F#/C#, mostly backend, some javascript
+* Interested in functional and distributed programming. 
+* Love doing katas/dojos.
