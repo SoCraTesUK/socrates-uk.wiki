@@ -1,12 +1,13 @@
 ## Recommended by Wotton House
 
-**A2B** 
-phone: 01306 884411
+**A2B DORKING TAXIS**  
+Mobile: 01306 88 44 11  
+http://www.a2bdorkingtaxis.com/   
 email: a2b.info@yahoo.co.uk
 
-**Magnum Cars**
-phone: 01483 281111
-email: info@magnumcarshorsley.co.uk
+**Magnum Cars**   
+phone: 01483 281111 .   
+email: info@magnumcarshorsley.co.uk   
 
 ## Others
 
@@ -24,10 +25,6 @@ http://www.taxis-dorking.co.uk/
 **Abacab Dorking**  
 Mobile: 01306 88 10 08  
 http://abacabdorkingtaxis.co.uk/
-
-**A-2-B DORKING TAXIS**  
-Mobile: 01306 88 44 11  
-http://www.a2bdorkingtaxis.com/
 
 **A Star Taxis**  
 Mobile: 01306 88 22 99  
