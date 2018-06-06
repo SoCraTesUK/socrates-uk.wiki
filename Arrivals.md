@@ -9,7 +9,7 @@ Are you travelling by train? Maybe sharing a car? Taxi is needed from the train 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Amélie C. (@AmelieCornelis) | Train | around 2.45 | Looking to share a taxi (happy to book)
+Amélie C. (@AmelieCornelis) | Train | 1551 Dorking station| Starting 1355 from Victoria. Looking to share a taxi (happy to book)
 Jane N. Chris J. (@nicholsonj @cdpjenkins) | Train | 1442 at Dorking train station | already travelling together planning to book a taxi happy to have another on board
 Ludo P. (@ludopradel) | Plane to LGW | landing at 3.30pm | Happy to share a taxi
 Franzi (@singsalad) | Plane LGW | around 11.10 at the airport | Looking to share a taxi (happy to book)
