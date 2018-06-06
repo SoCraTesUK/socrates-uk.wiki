@@ -10,6 +10,8 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Amélie C. (@AmelieCornelis) | Train | around 2.45 | Looking to share a taxi (happy to book)
+Ludo P. (@ludopradel) | Plane to LGW | landing at 3.30pm | Happy to share a taxi
+
 
 #### Previous Editions
 
