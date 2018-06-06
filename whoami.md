@@ -60,3 +60,12 @@ Tell us who you are :)
 * Mostly F#/C#, mostly backend, some javascript
 * Interested in functional and distributed programming. 
 * Love doing katas/dojos.
+
+***
+[Tom O.](https://twitter.com/tomphp)
+
+* Working at [Armakuni](https://www.armakuni.com/)
+* Attended SocratesUK enough times to claim to be a regular now
+* Software design and testing fanatic
+* Looking forward to late night coding
+* Will probably try and talk to you about Haskell at some point
