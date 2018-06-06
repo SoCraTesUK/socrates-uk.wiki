@@ -10,7 +10,7 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Amélie C. (@AmelieCornelis) | Train | 1551 Dorking station| Starting 1355 from Victoria. Looking to share a taxi (happy to book)
-Jane N. Chris J. (@nicholsonj @cdpjenkins) | Train | 1442 at Dorking train station | already travelling together planning to book a taxi happy to have another on board
+Jane N. Chris J. (@nicholsonj @cdpjenkins) | Train | 1442 at Dorking train station | looking for a third to share an already booked taxi
 Ludo P. (@ludopradel) | Plane to LGW | landing at 3.30pm | Happy to share a taxi
 Franzi (@singsalad) | Plane LGW | around 11.10 at the airport | Looking to share a taxi (happy to book)
 Rajesh (@rajesh) | Train | around 16:25 at Dorking Deepdene | Looking to share a taxi 
