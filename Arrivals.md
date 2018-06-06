@@ -1,0 +1,18 @@
+Are you travelling by train? Maybe sharing a car? Taxi is needed from the train station to Wotton House. Maybe people arriving at approximately the same time can make groups of four to pick up the taxi.
+
+> Wotton House contact details:      
+> [Wotton House, Guildford Road, Dorking, Surrey, RH5 6HS, England, UK][map]    
+> T: +44 (0) 1306 730 000
+    
+[map]: https://www.google.co.uk/maps/@51.2107798,-0.3962579,17.2z
+
+Name              | Travelling by | Time of arrival     | Comments
+------------------|--------------|---------------------|-----------------------
+_who_ | _how_ | _when_ | _comment_
+Amélie C. (@AmelieCornelis) | Train | around 2.45 | Looking to share a taxi (happy to book)
+
+#### Previous Editions
+
+**[[z2017-Arrivals]]**
+
+**[[z2016-Arrivals]]**
