@@ -20,6 +20,7 @@ Oliver (@ollispieps) | Plane to LHR | Landing at 1:00pm | Car Rental, Space for 
 Suzy (@suzyhamilton) | Train | Late! 23:57 at Dorking train station | Looking to share a taxi
 Paulo (@pclavijo) | Train | around 12:30 at Dorking Deepdene | Happy to share a taxi
 Tom (@tomphp) | Train | 16:11 Dorking West | Happy to share a taxi
+Yvan (@yoda044) | Train from Paris | 4pm at Dorking | Happy to share a taxi
 
 #### Previous Editions
 
