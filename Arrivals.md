@@ -21,6 +21,7 @@ Suzy (@suzyhamilton) | Train | Late! 23:57 at Dorking train station | Looking to
 Paulo (@pclavijo) | Train | around 12:30 at Dorking Deepdene | Happy to share a taxi
 Tom (@tomphp) | Train | 16:11 Dorking West | Happy to share a taxi
 Yvan (@yoda044) | Train from Paris | 4pm at Dorking | Happy to share a taxi
+Matt (@matt_davidson_) | Train | ~12pm Friday at Dorking | Happy to share a taxi
 
 #### Previous Editions
 
