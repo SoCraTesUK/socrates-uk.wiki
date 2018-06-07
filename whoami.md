@@ -69,3 +69,10 @@ Tell us who you are :)
 * Software design and testing fanatic
 * Looking forward to late night coding
 * Will probably try and talk to you about Haskell at some point
+
+***
+[Paulo Clavijo](https://twitter.com/pclavijo)
+* Originally from Spain, living in Ireland.
+* Working at Dell.
+* My first time in SocratesUK. Attended Socracan 17 and 18 and last years Software Craftsmanship London.
+* I organise the [Cork Software Crafters community](https://www.meetup.com/Cork-Software-Craftsmanship-Meetup)
