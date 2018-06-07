@@ -4,6 +4,7 @@ Room Member 1             | Room Member 2
 --------------------------|--------------------------
 Jocelyn FACCHINI | Stephane MENY
 Spike LINDSEY    | Denise YU
+Amélie Cornélis  | Michael Kearns
 
 ### Need a roommate?
 
@@ -11,7 +12,6 @@ Put your name down, either on your own or next to someone else.
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-[Amélie Cornélis](https://twitter.com/AmelieCornelis)
 
 ---
 
