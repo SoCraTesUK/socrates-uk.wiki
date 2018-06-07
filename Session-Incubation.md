@@ -16,6 +16,18 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### An Intro to Self-Driving Cars
+
+*Hosted by Tom Westmacott(https://twitter.com/twestmacott)*
+
+I've been working at Five AI on self-driving cars since September.  If anyone's interested, I can give an overview of the different components involved in autonomous vehicle development, and a few of the more and less obvious challenges of working in this area.
+
+I'll probably talk for the first half of the session, then throw it open to the floor for questions / discussion.  This will mostly probably be at a fairly high level, as I don't have detailed knowledge of everything.
+
+**Interested:** 
+
+---
+
 Place for your idea.
 
 ---
