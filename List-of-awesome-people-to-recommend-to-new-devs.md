@@ -1,6 +1,6 @@
 | Name                    |Description                                                                   |Twitter                                     |
 |-------------------------|------------------------------------------------------------------------------|--------------------------------------------|
-|Samir Talmar             |automation, JavaScript, design, functional programming                        |                                            |
+|[Samir Talmar](https://noodlesandwich.com/)             |automation, JavaScript, design, functional programming                        |[@SamirTalwar](https://twitter.com/SamirTalwar)                                            |
 |Sarah Mei                |                                                                              |[@SarahMei](https://twitter.com/sarahmei)|
 |Model View Culture       |magazine                                                                      |                                            |
 |Liz Abinante             |ruby, Clean Code, testing                                                     |                                            |
