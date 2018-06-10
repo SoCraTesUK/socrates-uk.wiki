@@ -36,7 +36,7 @@
 |Vasco Duarte             |no estimates                                                                  |[@duarte_vasco](https://twitter.com/duarte_vasco)   |
 |Meri Williams            |                                                                              |[@Geek_Manager](https://twitter.com/geek_manager)   |
 |Melinda Seckington       |                                                                              |[@mseckington](https://twitter.com/mseckington)     |
-|Denise Yu                |twitter - organiser - Clean Code, professionalism, agile software             |                                            |
+|[Denise Yu](http://deniseyu.github.io/)                |twitter - organiser - Clean Code, professionalism, agile software             |[@deniseyu21](https://twitter.com/deniseyu21)                                            |
 |Beyond Legacy Code       |practises                                                                     |                                            |
 |Gary Bernhardt           |math, testing, "WAT"                                                          |[@garybernhardt](https://twitter.com/garybernhardt) |
 |Refactoring Patterns     |book - Clean Code                                                             |                                            |
