@@ -4,7 +4,7 @@
 |Sarah Mei                |                                                                              |                                            |
 |Model View Culture       |magazine                                                                      |                                            |
 |Liz Abinante             |ruby, Clean Code, testing                                                     |                                            |
-|Erica Baker              |D&I, Culture                                                                  |[@ErikaJoy](twitter.com/erikajoy)           |
+|Erica Baker              |D&I, Culture                                                                  |[@ErikaJoy](https://twitter.com/erikajoy)   |
 |Steve Hayes              |blog - professionalism, agile software development                            |                                            |
 |Dennis Traub             |depression, burnout                                                           |                                            |
 |Ray Wenderlich           |blog, "overloading comparison"                                                |                                            |
@@ -12,7 +12,7 @@
 |Sara Soueidan            |UI/UX                                                                         |                                            |
 |Kevlin Henley            |Clean Code                                                                    |                                            |
 |Stephanie Hurlburt       |vr gaming, inclusion                                                          |                                            |
-|Jessica Rose             |Twitter + pursuit podcast                                                     |                                            |
+|Jessica Rose             |twitter + pursuit podcast                                                     |                                            |
 |Dan Norman               |The design of everyday things                                                 |                                            |
 |Maaret Pyhäjärvi         |mob programming, testing                                                      |                                            |
 |Julia Evans              |Linux, systems                                                                |                                            |
@@ -20,7 +20,7 @@
 |Alice Goldfuss           |                                                                              |                                            |
 |Liz Keogh                |agile, Cynefin, Clean Code, testing                                           |                                            |
 |danah boyd               |                                                                              |                                            |
-|Alicia Liu               |VP engineering [@ Nava PBC - imposter syndrome, professionalism, clean code   |                                            |
+|Alicia Liu               |VP engineering  @ Nava PBC - imposter syndrome, professionalism, clean code   |                                            |
 |Apprenticeship Patterns  |                                                                              |                                            |
 |Susan Fowler             |                                                                              |                                            |
 |Emily Bache              |katas, ci/cd                                                                  |                                            |
@@ -28,26 +28,26 @@
 |Marie Hicks              |historian - Book "programmed inequality", computing history, diversity        |                                            |
 |GeePaw Hill              |                                                                              |                                            |
 |Lisa Crispin             |Testing                                                                       |                                            |
-|David R. MacIver         |hypothesis library for property based testing of OOP                          |[@DRMacIver](twitter.com/drmaciver)         |
-|Liz Rice                 |Containers, Linux, Security                                                   |[@lizrice](twitter.com/lizrice)             |
-|Camille Fournier         |lle - leadership, management, agile processes                                 |[@skamille](twitter.com/skamille)           |
-|Jessie Frazelle          |Linux, Containers, Kubernetes                                                 |[@jessfraz](twitter.com/jessfraz)           |
+|David R. MacIver         |hypothesis library for property based testing of OOP                          |[@DRMacIver](https://twitter.com/drmaciver) |
+|Liz Rice                 |Containers, Linux, Security                                                   |[@lizrice](https://twitter.com/lizrice)     |
+|Camille Fournier         |lle - leadership, management, agile processes                                 |[@skamille](https://twitter.com/skamille)   |
+|Jessie Frazelle          |Linux, Containers, Kubernetes                                                 |[@jessfraz](https://twitter.com/jessfraz)   |
 |Daniel H. Pink           |Drive, Comic: "Johnny Bunko: The Last Career Guide You'll Ever Need"          |                                            |
-|Vasco Duarte             |no estimates                                                                  |[@duarte_vasco](twitter.com/duarte_vasco)   |
-|Meri Williams            |                                                                              |[@Geek_Manager](twitter.com/geek_manager)   |
-|Melinda Seckington       |                                                                              |[@mseckington](twitter.com/mseckington)     |
-|Denise Yu                |Twitter - organiser - Clean Code, professionalism, agile software             |                                            |
+|Vasco Duarte             |no estimates                                                                  |[@duarte_vasco](https://twitter.com/duarte_vasco)   |
+|Meri Williams            |                                                                              |[@Geek_Manager](https://twitter.com/geek_manager)   |
+|Melinda Seckington       |                                                                              |[@mseckington](https://twitter.com/mseckington)     |
+|Denise Yu                |twitter - organiser - Clean Code, professionalism, agile software             |                                            |
 |Beyond Legacy Code       |practises                                                                     |                                            |
-|Gary Bernhardt           |math, testing, "WAT"                                                          |[@garybernhardt](twitter.com/garybernhardt) |
+|Gary Bernhardt           |math, testing, "WAT"                                                          |[@garybernhardt](https://twitter.com/garybernhardt) |
 |Refactoring Patterns     |book - Clean Code                                                             |                                            |
 |Martin Fowler            |agile, Clean Code, blog, Refactoring                                          |                                            |
 |GOOS                     |Growing Object Orientated Software Guided By Tests: book - Clean Code, testing|                                            |
-|Jason Little             |Author of Lean Change Management                                              |[@jsonlittle](twitter.com/jsonlittle)       |
-|Jez Humble               |Continuous Delivery                                                           |[@jezhumble](twitter.com/jezhumble)         |
-|Anil Dash                |leadership, culture, inclusion                                                |[@anildash](twitter.com/anildash)           |
+|Jason Little             |Author of Lean Change Management                                              |[@jsonlittle](https://twitter.com/jsonlittle)       |
+|Jez Humble               |Continuous Delivery                                                           |[@jezhumble](https://twitter.com/jezhumble)         |
+|Anil Dash                |leadership, culture, inclusion                                                |[@anildash](https://twitter.com/anildash)           |
 |Nathan Ensmenger         |historian - book: "Computer Boys Take Over" - computing history, diversity    |                                            |
-|Rafa Del Nero            |                                                                              |[@RafaDelNero](twitter.com/RafaDelNero)     |
-|Woody Zuill              |Mob Programming                                                               |[@WoodyZuill](twitter.com/WoodyZuill)       |
+|Rafa Del Nero            |                                                                              |[@RafaDelNero](https://twitter.com/RafaDelNero)     |
+|Woody Zuill              |Mob Programming                                                               |[@WoodyZuill](https://twitter.com/WoodyZuill)       |
 |Udi Dahan                |blog                                                                          |                                            |
 |F# for fun and profit    |blog                                                                          |                                            |
 |Adi & Alex Bolboaca      |MosaicWorks, bloggers                                                         |                                            |
@@ -55,8 +55,8 @@
 |Vaughn Vernon            |DDD                                                                           |                                            |
 |Cyrille Martraire        |DDD, living documentation                                                     |                                            |
 |Alberto Brandolini       |DDD, event storming                                                           |                                            |
-|Mina Markham             |                                                                              |[@MinaMarkham](twitter.com/MinaMarkham)     |
+|Mina Markham             |                                                                              |[@MinaMarkham](https://twitter.com/MinaMarkham)     |
 |Cory Haines              |Agile Software                                                                |                                            |
 |JB Rainsberger           |Agile Software                                                                |                                            |
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
-|David Green              |Short Commit Cycles                                                           |[@activelylazy](twitter.com/activelylazy)   |
+|David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
