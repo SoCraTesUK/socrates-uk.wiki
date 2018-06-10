@@ -56,8 +56,7 @@
 |Cyrille Martraire        |DDD, living documentation                                                     |                                            |
 |Alberto Brandolini       |DDD, event storming                                                           |                                            |
 |Mina Markham             |                                                                              |[@MinaMarkham](https://twitter.com/MinaMarkham)     |
-|Corey Haines             |Agile Software (http://leanpub.com/4rulesofsimpledesign/)                     |[@coreyhaines]
-(https://twitter.com/coreyhaines) |
+|Corey Haines             |Agile Software (http://leanpub.com/4rulesofsimpledesign/)                     |[@coreyhaines](https://twitter.com/coreyhaines) |
 |JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains) |
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
 |David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
