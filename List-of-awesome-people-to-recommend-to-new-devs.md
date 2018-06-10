@@ -1,7 +1,7 @@
 | Name                    |Description                                                                   |Twitter                                     |
 |-------------------------|------------------------------------------------------------------------------|--------------------------------------------|
 |Samir Talmar             |automation, JavaScript, design, functional programming                        |                                            |
-|Sarah Mei                |                                                                              |[@SarahMei]                                            (https://twitter.com/sarahmei)|
+|Sarah Mei                |                                                                              |[@SarahMei](https://twitter.com/sarahmei)|
 |Model View Culture       |magazine                                                                      |                                            |
 |Liz Abinante             |ruby, Clean Code, testing                                                     |                                            |
 |Erica Baker              |D&I, Culture                                                                  |[@ErikaJoy](https://twitter.com/erikajoy)   |
@@ -26,7 +26,7 @@
 |Emily Bache              |katas, ci/cd                                                                  |                                            |
 |Sallyann Freudenberg     |blog - inclusivity, testing, agile software development, neurodiversity       |                                            |
 |Marie Hicks              |historian - Book "programmed inequality", computing history, diversity        |                                            |
-|Michael D. Hill          |xp coach                                                                      |[@gepawhill]                                           (https://twitter.com/geepawhill)|
+|Michael D. Hill          |xp coach                                                                      |[@gepawhill](https://twitter.com/geepawhill)|
 |Lisa Crispin             |Testing                                                                       |                                            |
 |David R. MacIver         |hypothesis library for property based testing of OOP                          |[@DRMacIver](https://twitter.com/drmaciver) |
 |Liz Rice                 |Containers, Linux, Security                                                   |[@lizrice](https://twitter.com/lizrice)     |
@@ -57,6 +57,6 @@
 |Alberto Brandolini       |DDD, event storming                                                           |                                            |
 |Mina Markham             |                                                                              |[@MinaMarkham](https://twitter.com/MinaMarkham)     |
 |Cory Haines              |Agile Software                                                                |                                            |
-|JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains]                                                         (https://twitter.com/jbrains)|
+|JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains)|
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
 |David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
