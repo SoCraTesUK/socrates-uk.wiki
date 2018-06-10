@@ -59,5 +59,5 @@
 |Corey Haines             |Agile Software (http://leanpub.com/4rulesofsimpledesign/)                     |[@coreyhaines](https://twitter.com/coreyhaines) |
 |JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains) |
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
-|David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
+|[David Green](https://blog.activelylazy.co.uk/)              |[Short Commit Cycles](https://blog.activelylazy.co.uk/2013/02/27/short-commit-cycles/)                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
 |Dr Sue Black OBE         |Inspiring. Founder of TechMums (https://www.facebook.com/techmums)            |[@Dr_Black](https://twitter.com/dr_black)   |
