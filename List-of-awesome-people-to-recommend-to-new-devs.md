@@ -22,7 +22,7 @@
 |danah boyd               |                                                                              |                                            |
 |Alicia Liu               |VP engineering  @ Nava PBC - imposter syndrome, professionalism, clean code   |                                            |
 |Apprenticeship Patterns  |                                                                              |                                            |
-|Susan Fowler             |                                                                              |                                            |
+|[Susan Fowler](https://www.susanjfowler.com/)             |                                                                              |[@susanthesquark](https://twitter.com/susanthesquark)                                            |
 |Emily Bache              |katas, ci/cd                                                                  |                                            |
 |Sallyann Freudenberg     |blog - inclusivity, testing, agile software development, neurodiversity       |                                            |
 |Marie Hicks              |historian - Book "programmed inequality", computing history, diversity        |                                            |
