@@ -42,7 +42,7 @@
 |Refactoring Patterns     |book - Clean Code                                                             |                                            |
 |Martin Fowler            |agile, Clean Code, blog, Refactoring                                          |                                            |
 |GOOS                     |Growing Object Orientated Software Guided By Tests: book - Clean Code, testing|                                            |
-|Jason Little             |Author of Lean Change Management                                              |[@jsonlittle](https://twitter.com/jsonlittle)       |
+|Jason Little             |Author of Lean Change Management                                              |[@jasonlittle](https://twitter.com/jasonlittle)       |
 |Jez Humble               |Continuous Delivery                                                           |[@jezhumble](https://twitter.com/jezhumble)         |
 |Anil Dash                |leadership, culture, inclusion                                                |[@anildash](https://twitter.com/anildash)           |
 |Nathan Ensmenger         |historian - book: "Computer Boys Take Over" - computing history, diversity    |                                            |
