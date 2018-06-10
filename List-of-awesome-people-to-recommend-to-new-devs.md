@@ -60,3 +60,4 @@
 |JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains) |
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
 |David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
+|Dr Sue Black OBE         |Inspiring. Founder of TechMums (https://www.facebook.com/techmums)            |[@Dr_Black](https://twitter.com/dr_black)   |
