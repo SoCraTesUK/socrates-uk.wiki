@@ -48,8 +48,8 @@
 |Nathan Ensmenger         |historian - book: "Computer Boys Take Over" - computing history, diversity    |                                            |
 |Rafa Del Nero            |                                                                              |[@RafaDelNero](https://twitter.com/RafaDelNero)     |
 |Woody Zuill              |Mob Programming                                                               |[@WoodyZuill](https://twitter.com/WoodyZuill)       |
-|Udi Dahan                |blog                                                                          |                                            |
-|F# for fun and profit    |blog                                                                          |                                            |
+|Udi Dahan                |blog (http://udidahan.com/)                                                   |[@UdiDahan](https://twitter.com/udidahan) |
+|F# for fun and profit    |blog (https://fsharpforfunandprofit.com/)                                     |[@ScottWlaschin](https://twitter.com/scottwlaschin) |
 |Adi & Alex Bolboaca      |MosaicWorks, bloggers                                                         |                                            |
 |Domain Driven Design book|architecture                                                                  |                                            |
 |Vaughn Vernon            |DDD                                                                           |                                            |
@@ -58,6 +58,6 @@
 |Mina Markham             |                                                                              |[@MinaMarkham](https://twitter.com/MinaMarkham)     |
 |Corey Haines             |Agile Software (http://leanpub.com/4rulesofsimpledesign/)                     |[@coreyhaines]
 (https://twitter.com/coreyhaines) |
-|JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains)|
+|JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains) |
 |Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
 |David Green              |Short Commit Cycles                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
