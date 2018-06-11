@@ -2,13 +2,13 @@
 |-------------------------|------------------------------------------------------------------------------|--------------------------------------------|
 |[Samir Talmar](https://noodlesandwich.com/)             |automation, JavaScript, design, functional programming                        |[@SamirTalwar](https://twitter.com/SamirTalwar)                                            |
 |Sarah Mei                |                                                                              |[@SarahMei](https://twitter.com/sarahmei)|
-|Model View Culture       |magazine                                                                      |                                            |
-|Liz Abinante             |ruby, Clean Code, testing                                                     |                                            |
+|Model View Culture       |magazine. Currently inactive. https://modelviewculture.com                                                                      |                                            |
+|Liz Abinante             |ruby, Clean Code, testing                                                     | [@feministy]                                          |
 |Erica Baker              |D&I, Culture                                                                  |[@ErikaJoy](https://twitter.com/erikajoy)   |
-|Steve Hayes              |blog - professionalism, agile software development                            |                                            |
-|Dennis Traub             |depression, burnout                                                           |                                            |
-|Ray Wenderlich           |blog, "overloading comparison"                                                |                                            |
-|Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |                                            |
+|Steve Hayes              |blog - professionalism, agile software development                            | [@Steve_Hayes]                                           |
+|Dennis Traub             |depression, burnout                                                           | [@dtraub]                                           |
+|Ray Wenderlich           |blog, "overloading comparison"                                                | [@rwenderlich]                                           |
+|Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |  [@sandimetz]                                          |
 |Sara Soueidan            |UI/UX                                                                         |                                            |
 |Kevlin Henley            |Clean Code                                                                    |                                            |
 |Stephanie Hurlburt       |vr gaming, inclusion                                                          |                                            |
