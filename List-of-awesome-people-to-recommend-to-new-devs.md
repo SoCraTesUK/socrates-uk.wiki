@@ -3,10 +3,10 @@
 |[Samir Talmar](https://noodlesandwich.com/)             |automation, JavaScript, design, functional programming                        |[@SamirTalwar](https://twitter.com/SamirTalwar)                                            |
 |Sarah Mei                |                                                                              |[@SarahMei](https://twitter.com/sarahmei)|
 |Model View Culture       |magazine. Currently inactive. https://modelviewculture.com                                                                      |                                            |
-|Liz Abinante             |ruby, Clean Code, testing                                                     | [@feministy] (https://twitter.com/feministy)                                         |
+|Liz Abinante             |ruby, Clean Code, testing                                                     |[@feministy](https://twitter.com/feministy)                                         |
 |Erica Baker              |D&I, Culture                                                                  |[@ErikaJoy](https://twitter.com/erikajoy)   |
-|Steve Hayes              |blog - professionalism, agile software development                            | [@Steve_Hayes] (https://twitter.com/steve_hayes)                                          |
-|Dennis Traub             |depression, burnout                                                           | [@dtraub] (https://twitter.com/dtraub)                                          |
+|Steve Hayes              |blog - professionalism, agile software development                            |[@Steve_Hayes](https://twitter.com/steve_hayes)                                          |
+|Dennis Traub             |depression, burnout                                                           |[@dtraub](https://twitter.com/dtraub)                                          |
 |Ray Wenderlich           |blog, "overloading comparison"                                                | [@rwenderlich]  (https://twitter.com/rwenderlich)                                         |
 |Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |  [@sandimetz]  (https://twitter.com/sandimetz)                                        |
 |Sara Soueidan            |UI/UX                                                                         |                                            |
