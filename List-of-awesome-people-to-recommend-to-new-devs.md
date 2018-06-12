@@ -14,11 +14,11 @@
 |Stephanie Hurlburt       |vr gaming, inclusion                                                          |                                            |
 |Jessica Rose             |twitter + pursuit podcast                                                     |                                            |
 |Dan Norman               |The design of everyday things                                                 |                                            |
-|Maaret Pyhäjärvi         |mob programming, testing                                                      |                                            |
+|Maaret Pyhäjärvi         |mob programming, testing                                                      | [@maaretp](https://twitter.com/maaretp)                                           |
 |Julia Evans              |Linux, systems                                                                |                                            |
 |Lara Hogan               |people management                                                             |                                            |
 |Alice Goldfuss           |                                                                              |                                            |
-|Liz Keogh                |agile, Cynefin, Clean Code, testing                                           |                                            |
+|Liz Keogh                |agile, Cynefin, Clean Code, testing                                           | [@lunavore](https://twitter.com/lunavore)                                           |
 |danah boyd               |                                                                              |                                            |
 |Alicia Liu               |VP engineering  @ Nava PBC - imposter syndrome, professionalism, clean code   |                                            |
 |Apprenticeship Patterns  |                                                                              |                                            |
@@ -27,7 +27,7 @@
 |Sallyann Freudenberg     |blog - inclusivity, testing, agile software development, neurodiversity       |                                            |
 |Marie Hicks              |historian - Book "programmed inequality", computing history, diversity        |                                            |
 |Michael D. Hill          |xp coach                                                                      |[@gepawhill](https://twitter.com/geepawhill)|
-|Lisa Crispin             |Testing                                                                       |                                            |
+|Lisa Crispin             |Testing                                                                       |[@lisacrispin](https://twitter.com/lisacrispin)                                            |
 |David R. MacIver         |hypothesis library for property based testing of OOP                          |[@DRMacIver](https://twitter.com/drmaciver) |
 |Liz Rice                 |Containers, Linux, Security                                                   |[@lizrice](https://twitter.com/lizrice)     |
 |Camille Fournier         |lle - leadership, management, agile processes                                 |[@skamille](https://twitter.com/skamille)   |
@@ -40,7 +40,7 @@
 |Beyond Legacy Code       |practises                                                                     |                                            |
 |Gary Bernhardt           |math, testing, "WAT"                                                          |[@garybernhardt](https://twitter.com/garybernhardt) |
 |Refactoring Patterns     |book - Clean Code                                                             |                                            |
-|Martin Fowler            |agile, Clean Code, blog, Refactoring                                          |                                            |
+|Martin Fowler            |agile, Clean Code, blog, Refactoring                                          |[@martinfowler](https://twitter.com/martinfowler)                                            |
 |GOOS                     |Growing Object Orientated Software Guided By Tests: book - Clean Code, testing|                                            |
 |Jason Little             |Author of Lean Change Management                                              |[@jasonlittle](https://twitter.com/jasonlittle)       |
 |Jez Humble               |Continuous Delivery                                                           |[@jezhumble](https://twitter.com/jezhumble)         |
