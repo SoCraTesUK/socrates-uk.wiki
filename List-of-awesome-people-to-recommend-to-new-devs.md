@@ -9,7 +9,7 @@
 |Dennis Traub             |depression, burnout                                                           |[@dtraub](https://twitter.com/dtraub)                                          |
 |Ray Wenderlich           |blog, "overloading comparison"                                                |[@rwenderlich](https://twitter.com/rwenderlich)                                         |
 |Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |[@sandimetz](https://twitter.com/sandimetz)                                        |
-|Sara Soueidan            |UI/UX                                                                         |                                            |
+|[Sara Soueidan](https://www.sarasoueidan.com/blog/)            |UI/UX                                                                         |[@SaraSoueidan](https://twitter.com/SaraSoueidan)                                             |
 |Kevlin Henley            |Clean Code                                                                    |                                            |
 |Stephanie Hurlburt       |vr gaming, inclusion                                                          |                                            |
 |Jessica Rose             |twitter + pursuit podcast                                                     |                                            |
