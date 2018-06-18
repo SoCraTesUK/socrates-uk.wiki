@@ -11,13 +11,13 @@
 |Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |[@sandimetz](https://twitter.com/sandimetz)                                        |
 |[Sara Soueidan](https://www.sarasoueidan.com/blog/)            |UI/UX                                                                         |[@SaraSoueidan](https://twitter.com/SaraSoueidan)                                             |
 |Kevlin Henley            |Clean Code                                                                    |                                            |
-|Stephanie Hurlburt       |vr gaming, inclusion                                                          |                                            |
-|Jessica Rose             |twitter + pursuit podcast                                                     |                                            |
+|Stephanie Hurlburt       |vr gaming, inclusion                                                          |[@sehurlburt](https://twitter.com/sehurlburt)                                         |
+|Jessica Rose             |twitter + pursuit podcast                                                     |[@jesslynnrose](https://twitter.com/jesslynnrose)                                            |
 |Dan Norman               |The design of everyday things                                                 |                                            |
 |Maaret Pyhäjärvi         |mob programming, testing                                                      | [@maaretp](https://twitter.com/maaretp)                                           |
-|Julia Evans              |Linux, systems                                                                |                                            |
-|Lara Hogan               |people management                                                             |                                            |
-|Alice Goldfuss           |                                                                              |                                            |
+|Julia Evans              |Linux, systems                                                                | [@b0rk](https://twitter.com/b0rk)                                           |
+|Lara Hogan               |people management                                                             | [@lara_hogan](https://twitter.com/lara_hogan)                                           |
+|Alice Goldfuss           |                                                                              | [@alicegoldfuss](https://twitter.com/alicegoldfuss)                                           |
 |Liz Keogh                |agile, Cynefin, Clean Code, testing                                           | [@lunavore](https://twitter.com/lunavore)                                           |
 |danah boyd               |                                                                              |                                            |
 |Alicia Liu               |VP engineering  @ Nava PBC - imposter syndrome, professionalism, clean code   |                                            |
@@ -58,6 +58,6 @@
 |Mina Markham             |                                                                              |[@MinaMarkham](https://twitter.com/MinaMarkham)     |
 |Corey Haines             |Agile Software (http://leanpub.com/4rulesofsimpledesign/)                     |[@coreyhaines](https://twitter.com/coreyhaines) |
 |JB Rainsberger           |Agile Software (https://www.jbrains.ca/)                                      |[@jbrains](https://twitter.com/jbrains) |
-|Anna Shipman             |SPA, GDS, FT                                                                  |                                            |
+|Anna Shipman             |SPA, GDS, FT                                                                  |[@annashipman](https://twitter.com/annashipman)                                            |
 |[David Green](https://blog.activelylazy.co.uk/)              |[Short Commit Cycles](https://blog.activelylazy.co.uk/2013/02/27/short-commit-cycles/)                                                           |[@activelylazy](https://twitter.com/activelylazy)   |
 |Dr Sue Black OBE         |Inspiring. Founder of TechMums (https://www.facebook.com/techmums)            |[@Dr_Black](https://twitter.com/dr_black)   |
