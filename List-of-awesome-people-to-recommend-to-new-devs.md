@@ -10,7 +10,7 @@
 |Ray Wenderlich           |blog, "overloading comparison"                                                |[@rwenderlich](https://twitter.com/rwenderlich)                                         |
 |Sandi Metz               |99 bottles of OOP, Magic Tricks of Testing - Design & Testing                 |[@sandimetz](https://twitter.com/sandimetz)                                        |
 |[Sara Soueidan](https://www.sarasoueidan.com/blog/)            |UI/UX                                                                         |[@SaraSoueidan](https://twitter.com/SaraSoueidan)                                             |
-|Kevlin Henley            |Clean Code                                                                    |                                            |
+|Kevlin Henley            |Clean Code                                                                    |[@KevlinHenney](https://twitter.com/KevlinHenney)                                            |
 |Stephanie Hurlburt       |vr gaming, inclusion                                                          |[@sehurlburt](https://twitter.com/sehurlburt)                                         |
 |Jessica Rose             |twitter + pursuit podcast                                                     |[@jesslynnrose](https://twitter.com/jesslynnrose)                                            |
 |Dan Norman               |The design of everyday things                                                 |                                            |
