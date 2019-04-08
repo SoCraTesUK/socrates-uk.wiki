@@ -23,7 +23,7 @@ Organisation for SoCraTes UK 2018s is well underway. We will be using this wiki 
 * **[[Fishbowl Discussion]]**: propose topics for our evening discussion
 * **[[Evening Events]]**: things to do beside drinking until 4am
 * **[[Links and Resources]]**: Interesting things from the conference...
-* **[[2018 Sessions]]**: Blog posts, photos and everything else produced during the conference
+* **[[2019 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Day Pass holders
 
