@@ -2,8 +2,6 @@
 
 Room Member 1             | Room Member 2
 --------------------------|--------------------------
-Jocelyn FACCHINI | Stephane MENY
-Spike LINDSEY    | Denise YU
 Amélie Cornélis  | Michael Kearns
 
 ### Need a roommate?
@@ -16,6 +14,8 @@ Room Member 1             | Room Member 2
 ---
 
 #### Previous Editions
+
+**[[z2018-Room-Sharing]]**
 
 **[[z2017-Room-Sharing]]**
 
