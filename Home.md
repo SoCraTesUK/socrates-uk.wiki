@@ -1,12 +1,12 @@
-Organisation for SoCraTes UK 2018s is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2019 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
 * [**Slack**](http://slack.softwarecraftsmanship.org/) (channel #socratesuk)
 
-* [**Programme**](https://scrts.de/socratesuk2018/) (will be updated regularly throughout the weekend)
+* [**Programme**](https://scrts.de/socratesuk2019/) (will be updated regularly throughout the weekend)
 
-## 2018
+## 2019
 
 ### Contacts
 
@@ -56,9 +56,9 @@ We'll be at the venue for three nights, and we want you all to enjoy yourselves 
 
 ## Step 4: Figure out how you're going to get there
 
-SoCraTes UK 2017 starts at **5pm** on **Thursday 15th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Dorking station**. Don't forget to take the time off work too!
+SoCraTes UK 2019 starts at **5pm** on **Thursday 6th June**, so you should aim to get there with plenty of time to unpack and freshen up. Perhaps it's time to start booking train and plane tickets. You're aiming for **Dorking station**.
 
-It seems that most people are leaving the conference around 5pm on Sunday 5th of June.
+It seems that most people are leaving the conference during the afternoon on Sunday 9th of June.
 
 If you want to share a lift to the conference, take a look [[here|Arrivals]].
 
@@ -67,6 +67,12 @@ If you want to share a lift to the conference, take a look [[here|Arrivals]].
 We can't wait to see you there.
 
 # Previous years
+
+## 2018
+
+* [[People|z2018 whoami]]
+* **[Programme](https://scrts.de/socratesuk2018/)**
+* **[[z2018 Sessions]]**: Blog posts, photos, and everything else produced during the conference
 
 ## 2017
 
