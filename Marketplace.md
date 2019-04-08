@@ -1,9 +1,9 @@
 Once the marketplace happened, we can put a picture of the schedule here.
+There is also the amazing https://scrts.de/socratesuk2019/
 
-#Friday
+# Friday
 
-[Marketplace Day 1](https://twitter.com/RobertFirek/status/875646594137243648)
+# Saturday
 
-#Saturday
-
-[Marketplace Day 2](https://twitter.com/RobertFirek/status/876007705923792896)
+#### Previous Editions
+https://scrts.de/socratesuk2018/
