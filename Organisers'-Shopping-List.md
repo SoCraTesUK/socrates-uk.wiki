@@ -6,6 +6,7 @@
 
 * [ ] **large super-sticky** post-its for the Open Space wall
 * [ ] thick, wall-friendly sticky tape
+* [ ] pens
 
 ### Sessions:
 
