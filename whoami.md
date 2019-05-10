@@ -19,6 +19,16 @@ Tell us who you are :)
 * Interested in incremental steps to improve all the things all the time (code, test approaches, deployment, processes, collaboration, ...)
 * I bring a few games and a set of Speedminton (outdoor version of badminton)
 
+***
+
+[Jakob Durstberger](https://twitter.com/J_Durstberger)
+
+* Android Developer at [Moonpig](https://www.moonpig.com/)
+* Attending SoCraTes UK for the second time, this time as an organiser
+* Interested in Haskell, Purescript, Functional Domain Moddeling
+* Intrigued by high performing teams and companies
+* Besides software development I am into weightlifting, running, cooking and GO 
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
