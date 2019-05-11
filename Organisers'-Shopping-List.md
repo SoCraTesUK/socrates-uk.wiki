@@ -1,26 +1,24 @@
-### Speaking:
-
-* [ ] speaker's token
-
 ### Open Space:
 
-* [ ] [**large super-sticky** post-its(https://www.amazon.co.uk/Post-Super-Sticky-Meeting-Notes/dp/B000MQ95OE)] for the Open Space wall
+* [ ] 360 sheets **large (200x149mm) super sticky post-it notes** for the Open Space wall
 * [ ] thick, wall-friendly sticky tape
-* [ ] pens
+* [ ] ~20 permanent markers for post-it notes
+* [ ] flipchart paper with stand
+* [ ] ~10 flipchart pens (i.e. water soluble)
 
-### Sessions:
+### Sessions (preferably a set of the following for each room):
 
-* [ ] super-sticky post-its
-* [ ] whiteboard markers
+* [ ] 90 sheets super-sticky post-its (76x76mm)
+* [ ] 90 sheets super-sticky post-its (152x101mm)
 * [ ] permanent markers
-* [ ] notepads
-* [ ] pens
-
-### Branding:
-
-* [ ] SoCraTes UK 2016 laptop stickers
+* [ ] whiteboard markers
+* [ ] whiteboard eraser
+* [ ] flipchart paper with stand
+* [ ] flipchart pens (i.e. water soluble)
 
 ### Miscellaneous:
 
+* [ ] notepads for note taking
+* [ ] pens for notepads
 * [ ] stickers for name badges
 * [ ] normal-sized sticky tape
