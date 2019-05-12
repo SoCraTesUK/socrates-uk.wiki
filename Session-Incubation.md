@@ -12,7 +12,15 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
-### --> Next idea goes here
+### My Experience as a Mental Health First Aider
+
+*Hosted by [Matthew Butt](https://twitter.com/bnathyuw)*
+
+My company has adopted a Mental Health First Aid scheme (run my [MHFAEngland](https://mhfaengland.org/)), and in January I trained to be a Mental Health First Aider. I've found the skills and resources very useful in working with colleagues who are experiencing stress, and for opening up discussions about mental health. I would like to share my experiences of the training and my first few months in this role.
+
+**Interested:**
+
+---### --> Next idea goes here
 
 ---
 
