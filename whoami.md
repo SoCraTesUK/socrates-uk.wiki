@@ -29,6 +29,15 @@ Tell us who you are :)
 * Intrigued by high performing teams and companies
 * Besides software development I am into weightlifting, running, cooking and GO 
 
+***
+
+[Matthew Butt](https://twitter.com/bnathyuw)
+
+* Lead Developer at [Runpath](https://www.runpath.com/)
+* A regular at SoCraTes UK (and BE), and one of the facilitators this year
+* I love refactoring, idiomatic design, and helping teams improve their skills and collaboration.
+* Also interested in languages, music and philosophy
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
