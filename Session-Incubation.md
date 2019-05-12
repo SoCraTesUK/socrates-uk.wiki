@@ -18,6 +18,26 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 My company has adopted a Mental Health First Aid scheme (run my [MHFAEngland](https://mhfaengland.org/)), and in January I trained to be a Mental Health First Aider. I've found the skills and resources very useful in working with colleagues who are experiencing stress, and for opening up discussions about mental health. I would like to share my experiences of the training and my first few months in this role.
 
+
+---
+
+### How can we reduce the Carbon Footprint of the systems we create?
+
+*Hosted by [Matthew Butt](https://twitter.com/bnathyuw)*
+
+Thanks to Extinction Rebellion, decarbonisation is finally on the agenda.
+
+What does this mean to us as software developers? What can we do to reduce the carbon footprint of the systems we create?
+
+I don't have any answers, but I have some questions, so join me for a conversation:
+
+- What techniques can we use to reduce the resources our systems need to run?
+- What types of infrastructure have lower resource demands?
+- What is the impact of our choice of technology on our users and their devices? How can we write applications that make lower demands. (Slack, I'm looking at you!)
+- What are the best service providers for low-carbon computing?
+- Can we use technology to replace high-carbon systems?
+- What other resources and externalities should we be thinking about?
+
 **Interested:**
 
 ---### --> Next idea goes here
