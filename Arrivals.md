@@ -10,6 +10,7 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Amélie C. (@AmelieCornelis) | Train |  |
+Oliver N. (@ollispieps) | Zurich (ZHR) LX 332 - London Heathrow (LHR) | 01:00pm (13:00) | would like to share a taxi to the venue (from LHR or Dorking Railway Station)
 
 
 #### Previous Editions
