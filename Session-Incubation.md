@@ -40,6 +40,18 @@ I don't have any answers, but I have some questions, so join me for a conversati
 
 **Interested:**
 
+---
+
+### Roleplaying a toxic pair
+
+*Hosted by [Tim Schraepen](https://twitter.com/timschraepen)*
+
+In this session I'll roleplay a couple of toxic characters and you, as my pairs, get to discover how you deal with these characters. The rest of the group watches the interaction. Afterwards we discuss a little bit on the interaction we just witnessed, and somebody else sits next to me and they'll get to be pairing with the next character.
+
+**Interested:** 
+
+---
+
 ---### --> Next idea goes here
 
 ---
