@@ -11,6 +11,7 @@
   * Bring your **phone**. We're not sure about the quality of the wifi, and while we hope it'll hold up under the load, you might need to use your data connection sometimes.
   * If you're coming from overseas, bring **British power adapters**. We don't have the same power sockets as the rest of Europe.
   * If you plan on running a session that requires downloading **large files** (or even small ones), prepare. Bring them with you, just in case we have Internet problems.
+  * If you have spares (and the space in your luggage!), it would be helpful to have an extension cord
 
 ## Clothing
 
