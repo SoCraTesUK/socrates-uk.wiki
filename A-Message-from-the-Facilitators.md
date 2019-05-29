@@ -4,6 +4,8 @@ Dear participants,
 
 We are Nick Earnshaw and Matthew Butt, and we’re really excited to be your facilitators at SoCraTes UK.
 
+![Nick Earnshaw](images/nick_earnshaw.png) ![Matthew Butt](images/matthew_butt.jpg)
+
 As SoCraTes UK is an unconference, it’s you who will be organising the sessions. You won’t just learn, you’ll also teach. As facilitators, it’s our role to enable you to make this event a great success.
 
 We will be kicking off the event with some group activities at 17:00 on Thursday 6 June, giving you a chance to meet other participants and share ideas for the next two days. We will then bring everyone together on Friday and Saturday morning for the Marketplace, where we will build the schedule for the day.
