@@ -34,7 +34,7 @@ Contact details can be found [here](https://socratesuk.org/contact.html).
 
 There are a number of channels where communication around SoCraTes UK takes place. These are:
 
-* **Twitter Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
+* **Twitter Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive) (be sure to check [last year's tweets](https://twitter.com/search?l=&q=%23SoCraTesUK%20since%3A2018-06-01%20until%3A2018-06-30&src=typd))
 
 * [**Slack**](https://slack.softwarecrafters.org/) (channel #socratesuk)
 
