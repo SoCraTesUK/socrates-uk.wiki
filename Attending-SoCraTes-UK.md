@@ -1,4 +1,4 @@
-Now you have your ticket, here's you guide to attending SoCraTes UK.
+Now you have your ticket, here's your guide to attending SoCraTes UK.
 
 * [Step 1: Familiarise your select with the rules](#step-1-familiarise-your-select-with-the-rules)
 * [Step 2: Buddy Up (Twin Room Tickets Only)](#step-2-buddy-up-twin-room-tickets-only)
@@ -18,7 +18,7 @@ Now you have your ticket, here's you guide to attending SoCraTes UK.
 Refresh your mind about the We have a [Code of Conduct](http://confcodeofconduct.com/) to help make life better for everyone at the conference.
 
 ### Photography
-We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate their wishes. So we ask you to be aware of what you're pointing your camera at and avoid taking shots that contains anyone wearing a yellow lanyard, even if you don't intend on sharing them.
+We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate their wishes. So we ask you to be aware of what you're pointing your camera at and avoid taking shots that contain anyone wearing a yellow lanyard, even if you don't intend on sharing them.
 
 ## Step 2: Buddy Up (Twin Room Tickets Only)
 
