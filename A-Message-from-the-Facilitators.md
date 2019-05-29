@@ -19,7 +19,7 @@ Now is a great time to start thinking about what sessions you would like to prop
 - Learn some Aikido and how it applies to team activities
 - Walk and Talk in the Surrey Hills
 
-You can add sessions ideas to the [Session Incubation area](https://github.com/lscc/socrates-uk/wiki/Session-Incubation) on this wiki.
+You can add sessions ideas to the [[Session Incubation]] page on this wiki.
 
 To join the discussion, head to the #socratesuk channel of the [International Software Crafters Slack](https://slack.softwarecrafters.org/), and find us on Twitter [@SoCraTes_UK](https://twitter.com/SoCraTes_UK), [#socratesuk](https://twitter.com/hashtag/socratesuk).
 
