@@ -38,6 +38,8 @@ I don't have any answers, but I have some questions, so join me for a conversati
 - Can we use technology to replace high-carbon systems?
 - What other resources and externalities should we be thinking about?
 
+This Twitter thread may be a good conversation starter: https://twitter.com/monadic/status/1133678258338373632
+
 **Interested:**
 
 ---
