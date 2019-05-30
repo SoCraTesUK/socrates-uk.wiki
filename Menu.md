@@ -1,5 +1,5 @@
 # Menu for SoCraTes 2019
-We are working with the menu to improve the vegetarian and vegan options, so this is subject to change. Water, Coffee and Tea is provided during the day and there is a snack available during the morning and afternoon.
+We are working with the venue to improve the vegetarian and vegan options, so this is subject to change. Water, Coffee and Tea is provided during the day and there is a snack available during the morning and afternoon.
 ## Thursday Buffet Dinner
 * Chefs Choice Of Soup
 
