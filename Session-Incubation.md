@@ -54,6 +54,18 @@ In this session I'll roleplay a couple of toxic characters and you, as my pairs,
 
 ---
 
+### Code review
+
+*Hosted by [Tom Oram](https://twitter.com/tomphp)*
+
+During some of the previous SoCraTes UK events people have put some of their code up for public review. I found these very brave and productive discussions. This year I have a Tic Tac Toe game written in Haskell which uses some more advanced Haskell patterns. I'd like to share this with the aims of 1) getting some feedback from Haskell experts, and 2) perhaps sharing some Haskell approaches with people with less experience.
+
+Alternatively, if no one is interested in Haskell, maybe someone else has a code base they'd like to present.
+
+**Interested:** 
+
+---
+
 ---### --> Next idea goes here
 
 ---
