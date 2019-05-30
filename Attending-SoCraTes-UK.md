@@ -1,4 +1,4 @@
-Now you have your ticket, here's your guide to attending SoCraTes UK.
+Here's your guide to attending SoCraTes UK.
 
 * [Step 1: Familiarise yourself with the rules](#step-1-familiarise-yourself-with-the-rules)
 * [Step 2: Get excited about the Open Space](#step-2-get-excited-about-the-open-space)
