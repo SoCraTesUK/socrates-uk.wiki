@@ -21,6 +21,8 @@ We'd love to have many pictures of the event! To be able to do that and respect 
 ## Step 2: Get excited about the Open Space
 SoCraTes is run as an Open Space. Our lovely facilitators have prepared a [message](https://github.com/lscc/socrates-uk/wiki/A-Message-from-the-Facilitators) for you on how to prepare.
 
+We'll be at the venue for three nights, and we want you all to enjoy yourselves and relax in the evenings so your minds are fresh for the daytime. Aside from hitting the bar, ask yourself: what would you like to do with a whole load of other software crafters? Are you a musician or a board game fanatic? Do you have a cool project you'd like to work on as a team? Shout about it on the [[Evening Events]] page.
+
 ## Step 3: Notify us of any special requirements
 If you have any serious allergies or other special requirements, please [notify the organisers](https://socratesuk.org/contact.html) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [here](https://github.com/lscc/socrates-uk/wiki/Menu).
 
