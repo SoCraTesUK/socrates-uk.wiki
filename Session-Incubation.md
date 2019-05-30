@@ -41,6 +41,7 @@ I don't have any answers, but I have some questions, so join me for a conversati
 This Twitter thread may be a good conversation starter: https://twitter.com/monadic/status/1133678258338373632
 
 **Interested:**
+- [Tom Oram](https://twitter.com/tomphp) _I'm also very interested in whether there are other things we can do with our expertise to help focus the global population on this cause_
 
 ---
 
