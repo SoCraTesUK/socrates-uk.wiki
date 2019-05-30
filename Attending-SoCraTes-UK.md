@@ -22,7 +22,7 @@ We'd love to have many pictures of the event! To be able to do that and respect 
 SoCraTes is run as an Open Space. Our lovely facilitators have prepared a [message](https://github.com/lscc/socrates-uk/wiki/A-Message-from-the-Facilitators) for you on how to prepare.
 
 ## Step 3: Notify us of any special requirements
-If you have any serious allergies or other special requirements, please [notify the organisers](https://socratesuk.org/contact.html) as soon as possible so that we can ensure you get the best from the conference.
+If you have any serious allergies or other special requirements, please [notify the organisers](https://socratesuk.org/contact.html) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [here](https://github.com/lscc/socrates-uk/wiki/Menu).
 
 ## Step 4: Start Communicating
 
