@@ -11,6 +11,7 @@ Name              | Travelling by | Time of arrival     | Comments
 _who_ | _how_ | _when_ | _comment_
 Amélie C. (@AmelieCornelis) | Train | 15.43 | Looking to share a cab from Dorking Railway Station
 Oliver N. (@ollispieps) | Zurich (ZHR) LX 332 - London Heathrow (LHR) | 01:00pm (13:00) | would like to share a taxi to the venue (from LHR or Dorking Railway Station)
+Michael D. (@mdoersam) | Frankfurt - London Heathrow (LHR) | 12:00am (12:00) | would like to share a taxi to the venue (from LHR)
 
 
 #### Previous Editions
