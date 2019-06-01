@@ -77,6 +77,16 @@ We've wet our feet with monitoring and testing in our production environments, w
 
 ---
 
+### Beyond Selenium
+
+*Hosted by [David C](https://twitter.com/devidcillo) and [Tania L](https://twitter.com/taniaxleon)*
+
+We've also had some time to explore tools that aren't Selenium. David will share a short introduction to [Karate](https://en.m.wikipedia.org/wiki/Karate_(software)) while Tania can share about [cypress](https://github.com/cypress-io) Let's expand our toolbelts :D
+
+**Interested:** [David C](https://twitter.com/devidcillo) [Tania L](https://twitter.com/taniaxleon)*
+
+---
+
 ---### --> Next idea goes here
 
 ---
