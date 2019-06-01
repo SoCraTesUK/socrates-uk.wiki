@@ -38,6 +38,17 @@ Tell us who you are :)
 * I love refactoring, idiomatic design, and helping teams improve their skills and collaboration.
 * Also interested in languages, music and philosophy
 
+***
+
+[David Corrales](https://twitter.com/devidcillo)
+
+* Dev/QA at [ThoughtWorks](http://www.thoughtworks.com)
+* First timer at SoCraTes, and unconferences as a whole :D
+* Plenty of breadth (DevOps, back-end, front-end, TDD, automation, CI/CD, refactoring, clean code, soft skills)
+* In need of depth (Continuous Testing, better approaches to quality for the whole team)
+* Fan of k-pop, practicioner of tae-kwon-do, wannabe linguist, world's ok-est guitar player
+* Just shy, not anti-social (do say hi :D)
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
