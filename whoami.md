@@ -40,7 +40,7 @@ Tell us who you are :)
 
 ***
 
-[David Corrales](https://twitter.com/devidcillo)
+[David C.](https://twitter.com/devidcillo)
 
 * Dev/QA at [ThoughtWorks](http://www.thoughtworks.com)
 * First timer at SoCraTes, and unconferences as a whole :D
