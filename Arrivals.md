@@ -15,7 +15,7 @@ Michael D. (@mdoersam) | Frankfurt - London Heathrow (LHR) | 12:00am (12:00) | w
 David C. (@devidcillo) | Train | Say...3ish...? | Sharing a cab would be nice :D
 Alex C., Olivier von Dach (@cuvaalex) | Geneva (GVA) DS8475 - London Gatwick (LGW) | 4:30pm (16:30) | would like to share a taxi to the venue (from LGW or Dorking Railway Station)
 Nicky Chorley and Dmitry Kandalov (@dmitrykandalov) | Train: King's Cross - Dorking | 01:00pm (13:00) | would like to share a taxi to the venue from Dorking Railway Station
-
+Jason (@jason_peper) | Train | 3 or 4pm | Bus or taxi from Dorking station
 
 #### Previous Editions
 
