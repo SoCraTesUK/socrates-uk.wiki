@@ -59,6 +59,15 @@ Tell us who you are :)
 * Enjoy working incrementally and collaboratively
 * Also enjoy running and chess
 
+[Pawel Duda](https://twitter.com/pawelduda)
+
+* Java Developer working in London
+* Been to SoCraTes UK twice, to SoCraTes Germany once, to SoCraTes Canaries once
+* Interested in testing, refactoring, limited red society (parallel change), and a few other things :)
+* Don't kill me in Werewolf ;-)
+
+***
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
