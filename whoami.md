@@ -59,6 +59,8 @@ Tell us who you are :)
 * Enjoy working incrementally and collaboratively
 * Also enjoy running and chess
 
+***
+
 [Pawel Duda](https://twitter.com/pawelduda)
 
 * Java Developer working in London
