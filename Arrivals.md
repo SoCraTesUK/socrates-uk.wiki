@@ -14,7 +14,7 @@ Oliver N. (@ollispieps) | Zurich (ZHR) LX 332 - London Heathrow (LHR) | 01:00pm 
 Michael D. (@mdoersam) | Frankfurt - London Heathrow (LHR) | 12:00am (12:00) | would like to share a taxi to the venue (from LHR)
 David C. (@devidcillo) | Train | Say...3ish...? | Sharing a cab would be nice :D
 Alex C., Olivier von Dach (@cuvaalex) | Geneva (GVA) DS8475 - London Gatwick (LGW) | 4:30pm (16:30) | would like to share a taxi to the venue (from LGW or Dorking Railway Station)
-Nicky Chorley and Dmitry Kandalov (@dmitrykandalov) | Train: King's Cross - Dorking | 01:00pm (13:00) | would like to share a taxi to the venue from Dorking Railway Station
+Nicky Chorley and Dmitry Kandalov (@dmitrykandalov) | Train: King's Cross - Dorking | around 13:00-15:00 | would like to share a taxi to the venue from Dorking Railway Station
 Jason (@jason_peper) | Train, Victoria - Dorking(main) | ~3 or 4 pm | Bus or taxi from Dorking station
 Tom O. (@tomphp) | Train, Reading to Dorking Deepdene | 14:11 | Actually travelling from West Wales via. Swansea on the off-chance someone else is coming from that direction. Will get a taxi to the venue.1
 Paulo C. (@pclavijo) | Cork - London Gatwick (LGW) | 11:35am | Bus or taxi from Dorking station
