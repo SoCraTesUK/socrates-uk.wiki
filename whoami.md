@@ -57,6 +57,7 @@ Tell us who you are :)
 * Third time at SoCraTes UK
 * Currently work in Scala, but also enjoy Kotlin and have built some small things in Clojure, too
 * Enjoy working incrementally with TDD
+* Also enjoy running and chess
 
 #### Previous Editions
 
