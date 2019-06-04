@@ -56,7 +56,7 @@ Tell us who you are :)
 * Developer at [Springer Nature](https://www.springernature.com/gp)
 * Third time at SoCraTes UK
 * Currently work in Scala, but also enjoy Kotlin and have built some small things in Clojure, too
-* Enjoy working incrementally with TDD
+* Enjoy working incrementally and collaboratively
 * Also enjoy running and chess
 
 #### Previous Editions
