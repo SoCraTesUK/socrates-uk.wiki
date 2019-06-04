@@ -18,7 +18,7 @@ Nicky Chorley and Dmitry Kandalov (@dmitrykandalov) | Train: King's Cross - Dork
 Jason (@jason_peper) | Train, Victoria - Dorking(main) | ~3 or 4 pm | Bus or taxi from Dorking station
 Tom O. (@tomphp) | Train, Reading to Dorking Deepdene | 14:11 | Actually travelling from West Wales via. Swansea on the off-chance someone else is coming from that direction. Will get a taxi to the venue.1
 Paulo C. (@pclavijo) | Cork - London Gatwick (LGW) | 11:35am | Bus or taxi from Dorking station
-
+Billie T. (@purplebooth) | Train, London Waterloo to Dorking | 14:13 | Bus or taxi from Dorking station
 
 #### Previous Editions
 
