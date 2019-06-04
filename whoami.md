@@ -49,6 +49,15 @@ Tell us who you are :)
 * Fan of k-pop, practicioner of tae-kwon-do, wannabe linguist, world's ok-est guitar player
 * Just shy, not anti-social (do say hi :D)
 
+***
+
+[Nicky Chorley](https://github.com/ndchorley/)
+
+* Developer at [Springer Nature](https://www.springernature.com/gp)
+* Third time at SoCraTes UK
+* Currently work in Scala, but also enjoy Kotlin and have built some small things in Clojure, too
+* Enjoy working incrementally with TDD
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
