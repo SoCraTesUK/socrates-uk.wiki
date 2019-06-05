@@ -22,7 +22,7 @@ Billie T. (@purplebooth) | Train, London Waterloo to Dorking | 14:13 | Bus or ta
 Oleh V. (@oleh_vell) | Train | 15.13 | Looking to share a cab from Dorking Railway Station
 Kit M. (@kittsville) | Train, Victoria or Wimbledon | 1-3pm | Looking to share a cab from Dorking Railway Station
 Ross H. (ross.huggett@gmail.com) | Car, Bromley | Friday AM | Driving from Bromley to Dorking and back. Happy to pick up anyone close by.
-
+Alessio P. (@alessi0p) | Train, Victoria or Waterloo | ~16.30 | Looking to share a cab from Dorking station
 #### Previous Editions
 
 **[[z2018-Arrivals]]**
