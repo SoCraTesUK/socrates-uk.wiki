@@ -3,8 +3,8 @@ In the evenings, we'll host a series of lightning talks to kick off SoCraTes UK.
 Lightning talks should be five minutes or less in length.
 
 Name                        | Title
- ----------------------------|--------------------------------------------------
-
+ ---------------------------|--------------------------------------------------
+Jakob D | How personal retrospectives help me being lazy
 
 **[[z2017-Lightning-Talks]]**
 
