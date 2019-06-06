@@ -1,6 +1,8 @@
 # Organisers' announcements
 ## Organisers
-The organisers are: Amélie, Nick, Franzi, Rob, Ian, Jakob, Tom and Matthew. Matthew and Nick are the facilitators. When we're on duty, we'll wear a blue lanyard so you can recognise us easily. Contact us with any questions or concerns.
+* Matthew and Nick are the facilitators. 
+* The organisers are: Amélie, Nick, Franzi, Rob, Ian, Jakob, Tom and Matthew.
+* When we're on duty, we'll wear a blue lanyard so you can recognise us easily. Contact us with any questions or concerns.
 ## Venue
 * The fire exits are clearly marked, we do not expect any test alarms so please exit if there is an alarm. There are toilets downstairs and between reception and the bedrooms. 
 * the furniture in the rooms can be re-arranged as you need, the tables in the small rooms have latches to pull them apart.
