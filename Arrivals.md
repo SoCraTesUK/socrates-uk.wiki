@@ -25,6 +25,7 @@ Ross H. (ross.huggett@gmail.com) | Car, Bromley | Friday AM | Driving from Broml
 Alessio P. (@alessi0p) | Train, Victoria or Waterloo | ~16.30 | Looking to share a cab from Dorking station
 Esko Luontola (@EskoLuontola) | Helsinki - London Gatwick (LGW), [D8366](https://www.flightradar24.com/data/flights/d8366) | 9:10am | Can share a taxi from LGW
 Yorgos Saslis (@gsaslis) | Heraklion - Athens - London Heathrow (LHR), [A3602](https://www.flightradar24.com/data/flights/a3602) | 3:30pm | Can share a taxi from London Heathrow
+Franzi(@singsalad) | Train from Clapham Junction | 1:13pm | Looking to share a cab from Dorking Railway Station
 #### Previous Editions
 
 **[[z2018-Arrivals]]**
