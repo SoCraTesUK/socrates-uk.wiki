@@ -17,7 +17,7 @@ The organisers are: Amélie, Nick, Franzi, Rob, Ian, Jakob, Tom and Matthew. Mat
 * please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. We've hung them on the walls around and they're also on the website. Please do not photograph anyone with a yellow lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
 ## Drinking
 * the bar will serve alcohol during the night as long as people keep buying. Please drink responsibly. Drinks from the bar or during meals are charged individually, you can put them on your room and pay at checkout.
-## Wifi
+## Internet
 Reception is spotty here, but there is some wifi. Ideally please do not use it to download movies or other large files so as to keep the bandwidth free for others.
 ## Sharing is caring
 * we do want to put some new photos on the website, so please do take lots of photos and share them - hashtag #SoCraTesUK
