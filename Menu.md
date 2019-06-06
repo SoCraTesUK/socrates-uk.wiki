@@ -22,7 +22,7 @@ Meal times:
 
 * Thai Beef Curry with Vermicelli Noodles 
 * Sweet pot & chickpea curry (Vegetarian) 
-* Chinese Egg Noddle & Tofu Stir Fry (Vegan)
+* Chinese Vermicelli Noddle & Tofu Stir Fry (Vegan)
 
 * Mixed Leaf Salad
 * Tandoori Chick Pea, Kael and Tahini Dressing Pesto Pasta with Fresh Basil
