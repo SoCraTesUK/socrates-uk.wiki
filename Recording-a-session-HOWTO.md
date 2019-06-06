@@ -4,7 +4,7 @@ Adding or editing a wiki page is straight forward. It requires you are signed in
 
 Once you are signed in you simply click 'New Page' or 'Edit' anywhere on the wiki. Once you have added your content just click 'Save Page'.
 
-Make sure you link your session back to the Sessions page so people can find it easily.
+Make sure you link your session back to the [Sessions](https://github.com/lscc/socrates-uk/wiki/2019-Sessions) page so people can find it easily.
 
 # Images
 
