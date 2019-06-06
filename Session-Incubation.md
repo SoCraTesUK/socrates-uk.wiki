@@ -77,7 +77,7 @@ Alternatively, if no one is interested in Haskell, maybe someone else has a code
 
 We've wet our feet with monitoring and testing in our production environments, we'd like to hear from you. The two of us will first share our trials and tribulations, what worked and what didn't and how we think a team can approach this new frontier.
 
-**Interested:** [David C](https://twitter.com/devidcillo) [Tania L](https://twitter.com/taniaxleon)*
+**Interested:**
 
 ---
 
@@ -87,7 +87,7 @@ We've wet our feet with monitoring and testing in our production environments, w
 
 We've also had some time to explore tools that aren't Selenium. David will share a short introduction to [Karate](https://en.m.wikipedia.org/wiki/Karate_(software)) while Tania can share about [cypress](https://github.com/cypress-io) Let's expand our toolbelts :D
 
-**Interested:** [David C](https://twitter.com/devidcillo) [Tania L](https://twitter.com/taniaxleon)*
+**Interested:** 
 
 ---
 ### Beyond Job Titles
@@ -101,6 +101,7 @@ I'd like to chat to people about their experiences with flat hierarchies
 and explore if it is a viable way of running a company.
 
 **Interested:** 
+- [David C](https://twitter.com/devidcillo)
 
 ---
 
