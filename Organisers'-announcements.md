@@ -6,7 +6,7 @@
 ## Venue
 * The fire exits are clearly marked, we do not expect any test alarms so please exit if there is an alarm. There are toilets downstairs and between reception and the bedrooms. 
 * the furniture in the rooms can be re-arranged as you need, the tables in the small rooms have latches to pull them apart.
-* Please don't use masking tape on the walls, the paint will come off. Frog tape or sticky notes are fine.
+* Please don't use tape on the walls, the paint will come off. Sticky notes are fine.
 * We don't anticipate any issues but the venue is used by other guests as well. Please be mindful of not leaving valuables unattended.
 * Please treat the staff, other guests and the venue with respect, we do want to come back next year!
 ## Sponsors
