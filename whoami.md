@@ -70,6 +70,17 @@ Tell us who you are :)
 
 ***
 
+[Kit M.](https://twitter.com/kittsville)
+
+* Developer at [Intent HQ](http://intenthq.com)
+* First time attending SoCraTes
+* Mostly Scala/Typescript but some Go/Rust for smaller projects
+* Looking to improve testing strategy and reduce knowledge siloing in teams
+* Also interested in walking, sci-fi & fantasy, (video/board) gaming and anime
+* Hides in the kitchen at parties
+
+***
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
