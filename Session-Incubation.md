@@ -18,6 +18,8 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 My company has adopted a Mental Health First Aid scheme (run my [MHFAEngland](https://mhfaengland.org/)), and in January I trained to be a Mental Health First Aider. I've found the skills and resources very useful in working with colleagues who are experiencing stress, and for opening up discussions about mental health. I would like to share my experiences of the training and my first few months in this role.
 
+**Interested:**
+- [Jakob D](https://twitter.com/J_Durstberger)
 
 ---
 
@@ -42,6 +44,7 @@ This Twitter thread may be a good conversation starter: https://twitter.com/mona
 
 **Interested:**
 - [Tom Oram](https://twitter.com/tomphp) _I'm also very interested in whether there are other things we can do with our expertise to help focus the global population on this cause_
+- [Jakob D](https://twitter.com/J_Durstberger)
 
 ---
 
@@ -64,6 +67,7 @@ During some of the previous SoCraTes UK events people have put some of their cod
 Alternatively, if no one is interested in Haskell, maybe someone else has a code base they'd like to present.
 
 **Interested:** 
+- [Jakob D](https://twitter.com/J_Durstberger)
 
 ---
 
@@ -86,12 +90,21 @@ We've also had some time to explore tools that aren't Selenium. David will share
 **Interested:** [David C](https://twitter.com/devidcillo) [Tania L](https://twitter.com/taniaxleon)*
 
 ---
+### Beyond Job Titles
 
----### --> Next idea goes here
+*Hosted by [Jakob](https://twitter.com/J_Durstberger)*
+
+I have been thinking a lot about how companies can motivate employees
+without giving them meaningless job titles and therefore growing the 
+hierarchy pyramid.
+I'd like to chat to people about their experiences with flat hierarchies
+and explore if it is a viable way of running a company.
+
+**Interested:** 
 
 ---
 
-Place for your idea.
+--> Next idea goes here <--
 
 ---
 
