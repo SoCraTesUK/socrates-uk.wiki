@@ -1,5 +1,5 @@
 # Menu for SoCraTes 2019
-Water, Coffee and Tea is provided during the day and there is a snack available during the morning and afternoon.
+Water, Coffee and Tea is provided throughout the day and there is a snack available during the morning and afternoon.
 
 ## Thursday Buffet Dinner
 * Chefs Choice Of Soup  (Vegetarian)
