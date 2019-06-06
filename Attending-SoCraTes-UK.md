@@ -76,11 +76,11 @@ These are the main event days. Both days follow the same format:
 
 | Time        | Activity             |
 |-------------|----------------------|
-| TBC         | Breakfast            |
+| 7:00-10:00  | Breakfast            |
 | 9:00-10:00  | Marketplace          |
-| 10:00-12:00 | Morning Sessions     |
-| 12:00-13:00 | Lunch                |
-| 13:00-17:00 | Afternoon Sessions   |
+| 10:00-13:00 | Morning Sessions     |
+| 12:30-14:30 | Lunch                |
+| 14:00-17:00 | Afternoon Sessions   |
 | 17:00-19:00 | Evening news & break |
 | 19:00-21:00 | Dinner               |
 |             | Evening activities   |
