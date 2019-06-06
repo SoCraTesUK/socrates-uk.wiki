@@ -81,6 +81,14 @@ Tell us who you are :)
 
 ***
 
+[Keith Maxwell](https://github.com/maxwell-k)
+
+* First time attending SoCraTes
+* Mostly Python and JavaScript developer; also recently cloud and DevOps
+* Big Linux and Open Source fan
+* Travelling from Belfast
+* Also love sailing
+
 #### Previous Editions
 
 **[[z2018-whoami]]**
