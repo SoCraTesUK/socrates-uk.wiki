@@ -1,5 +1,9 @@
 # Menu for SoCraTes 2019
 Water, Coffee and Tea is provided throughout the day and there is a snack available during the morning and afternoon.
+Meal times:
+* Breakfast  7-10am
+* Lunchtime 12:30-2:30pm
+* Dinner 7-9pm
 
 ## Thursday Buffet Dinner
 * Chefs Choice Of Soup  (Vegetarian)
