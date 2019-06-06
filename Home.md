@@ -6,6 +6,8 @@ Organisation for SoCraTes UK 2019 is well underway. We will be using this wiki t
 
 * [**Guide to attending**](https://github.com/lscc/socrates-uk/wiki/Attending-SoCraTes-UK)
 
+* [**organisers announcements**](https://github.com/lscc/socrates-uk/wiki/Organisers'-announcements) 
+
 ## 2019
 
 ### Contacts
