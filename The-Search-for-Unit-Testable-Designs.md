@@ -1,1 +1,1 @@
-TBD
+[Slides](https://www.dropbox.com/s/vh78ywvu0orr504/2019-06-03%20Listen%20to%20your%20Tests%20-%20From%20CRUD%20to%20Event%20Sourcing%202.0%20exported.pdf?dl=0)
