@@ -17,6 +17,10 @@ The idea was also floated to phrase them in such a way that you could ask about 
 * (neg) Requriements too abstract
   * (action) Ask Questions and seek clarification
 * (neg) Cherry picking devs to do tasks
+* (pos) Leadership is reachable and acts on feedback
+* (neg) Management is absent
+  * (action) Take the lead  
+* (neg) New work everyday/frequently changing focus/no overall plan
 
 (Other feedback items which might do with more fleshing out and converting to tickbox items)
 * (neg) No time for experimentation
@@ -52,6 +56,13 @@ The idea was also floated to phrase them in such a way that you could ask about 
 * (neg) Teams being ordered to work in ways that they know suck
 * (neg) Companies who thrive on or force uniformity across all teams (Tools, process, frameworks)
 * (neg) Carrying on with projects against the advice of engineers
+* (neg) Policies that only benefit policy makers
+* (neg) Things are moving slowly
+* (neg) Management ignorant of the domain they are managing
+* (neg) Artificial harmony (pretending everything is fine)
+  * (action) Build a culture of respectful conflict
+* (neg) Management enforces a policy when nobody knows the context of the policy
+* (neg) Prioritising loud (large) customer over smaller but more numerous customers
 
 A group split out to cover some Psychological Safety issues
 Top level items the pulled out:
