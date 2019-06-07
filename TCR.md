@@ -9,7 +9,7 @@ Reading:
 
 Create a script for your TCR cycle and test both branches before starting! For gradle + git, it could be something like:
 
-`./gradlew test && git commit -am working || git reset -- hard`
+`./gradlew test && git commit -am working || git reset --hard`
 
 Adapt to your environment as needed.
 
