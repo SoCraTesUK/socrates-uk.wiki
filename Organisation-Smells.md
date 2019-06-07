@@ -63,6 +63,12 @@ The idea was also floated to phrase them in such a way that you could ask about 
   * (action) Build a culture of respectful conflict
 * (neg) Management enforces a policy when nobody knows the context of the policy
 * (neg) Prioritising loud (large) customer over smaller but more numerous customers
+* (neg) Ask for permission to write tests
+  * (action) Don't ask - you are the technical expert
+  * (action) Do it anyway
+  * (action) Run away!
+* (neg) People disappearing with no notice to teams (no email about person leaving)
+* (neg) High turnover / low turnover
 
 A group split out to cover some Psychological Safety issues
 Top level items the pulled out:
@@ -84,12 +90,19 @@ Individual items from the PS sub category:
 * (pos) People talk about how they feel
 * (pos) Can openly admit ignorance
 
+* Politics over productivity
+  * Empire Building
+  * Rewarding non productive staff
 
 * Lower Precision (Ranged Estimates)
   * 4% Accuracy Estimation
   * Management by Metrics
   * Change Plans / Temas without involving the people who are affected
   * Too much quantitative (£$€) and too little qualitative thinking
+
+* Personal development
+  * Coding dojo sessions every day
+  * 'Today I learned' slack channel (knowledge sharing)
 
 * No actionable postit
   * Welcomes suggestions from people outside the team
