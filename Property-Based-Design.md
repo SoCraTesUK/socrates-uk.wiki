@@ -1,1 +1,1 @@
-TBD
+[Property based testing strategies](https://fsharpforfunandprofit.com/posts/property-based-testing-2/)
