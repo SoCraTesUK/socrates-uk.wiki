@@ -36,7 +36,7 @@
 
 [How I Wrote a Book](https://github.com/lscc/socrates-uk/wiki/How-I-Wrote-a-Book)
 
-[Cryonics]()
+[Cryonics](https://github.com/lscc/socrates-uk/wiki/Cryonics)
 
 [Record a Screencast](https://github.com/lscc/socrates-uk/wiki/Record-a-Screencast)
 
@@ -70,17 +70,17 @@
 
 [Property-Based Design](https://github.com/lscc/socrates-uk/wiki/Property-Based-Design)
 
-[Help Me Get Over Corporate Bullshit](https://github.com/lscc/socrates-uk/wiki/Help-Me-Get-Over-Corporate-Bullshit%5D)
+[Help Me Get Over Corporate Bullshit](https://github.com/lscc/socrates-uk/wiki/Help-Me-Get-Over-Corporate-Bullshit)
 
-[Running Hackathons]()
+[Running Hackathons](https://github.com/lscc/socrates-uk/wiki/Running-Hackathons)
 
-[Retrospective on Writing a Book]()
+[Retrospective on Writing a Book](https://github.com/lscc/socrates-uk/wiki/Retrospective-on-Writing-a-Book)
 
-[What Impact Are We Having on Society?]()
+[What Impact Are We Having on Society?](https://github.com/lscc/socrates-uk/wiki/What-Impact-Are-We-Having-on-Society%3F)
 
-[Retrospective]()
+[Retrospective](https://github.com/lscc/socrates-uk/wiki/Retrospective)
 
-[Lighting Talks]()
+[Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
 
 
 # Sat 8th June
