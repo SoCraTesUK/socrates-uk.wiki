@@ -5,37 +5,44 @@
 
 # Fri 7th June
 
+[Recording a session HOWTO](https://github.com/lscc/socrates-uk/wiki/Recording-a-session-HOWTO)
+# Thu 6th June
+
+[Introduction](https://github.com/lscc/socrates-uk/wiki/Introduction-Session)
+
+# Fri 7th June
+
 [Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
 
 [Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/Test-&&-Commit-%7C%7C-Revert)
 
-[TDD Cheating - Confessions of a Crafter]()
+[TDD Cheating - Confessions of a Crafter](https://github.com/lscc/socrates-uk/wiki/TDD-Cheating---Confessions-of-a-Crafter)
 
-[Live coding - Kotlin / Native Snake]()
+[Live coding - Kotlin / Native Snake](https://github.com/lscc/socrates-uk/wiki/Live-coding---Kotlin---Native-Snake)
 
-[Haskell Code Review]()
+[Haskell Code Review](https://github.com/lscc/socrates-uk/wiki/Haskell-Code-Review)
 
-[Psycho-Whats? - Diversity]()
+[Psycho-Whats? - Diversity](https://github.com/lscc/socrates-uk/wiki/Psycho-Whats%3F---Diversity)
 
-[The Search for Unit-Testable Designs]()
+[The Search for Unit-Testable Designs](https://github.com/lscc/socrates-uk/wiki/The-Search-for-Unit-Testable-Designs)
 
-[How to Improve Learning for New Developers]()
+[How to Improve Learning for New Developers](https://github.com/lscc/socrates-uk/wiki/How-to-Improve-Learning-for-New-Developers)
 
-[Value at Customer (Simulation)]()
+[Value at Customer (Simulation)](https://github.com/lscc/socrates-uk/wiki/Value-at-Customer-(Simulation))
 
-[Post-Agilism - What's Next]()
+[Post-Agilism - What's Next](https://github.com/lscc/socrates-uk/wiki/Post-Agilism---What's-Next)
 
-[Roleplaying a Toxic Pair]()
+[Roleplaying a Toxic Pair](https://github.com/lscc/socrates-uk/wiki/Roleplaying-a-Toxic-Pair)
 
-[How I Wrote a Book]()
+[How I Wrote a Book](https://github.com/lscc/socrates-uk/wiki/How-I-Wrote-a-Book)
 
 [Cryonics]()
 
-[Record a Screencast]()
+[Record a Screencast](https://github.com/lscc/socrates-uk/wiki/Record-a-Screencast)
 
-[Debugging Your Emotions (When Code Makes You Cry)]()
+[Debugging Your Emotions (When Code Makes You Cry)](https://github.com/lscc/socrates-uk/wiki/Debugging-Your-Emotions-(When-Code-Makes-You-Cry))
 
-[Silent GROW Coaching]()
+[Silent GROW coaching](https://github.com/lscc/socrates-uk/wiki/Silent-GROW-coaching)
 
 [Redis]()
 
@@ -63,7 +70,7 @@
 
 [Property-Based Design]()
 
-[Help Me Get Over Corporate bullshirt]()
+[Help Me Get Over Corporate Bullshit]()
 
 [Running Hackathons]()
 
@@ -74,7 +81,16 @@
 [Retrospective]()
 
 [Lighting Talks]()
-[Silent GROW coaching](https://github.com/lscc/socrates-uk/wiki/Silent-GROW-coaching)
+
+
+# Sat 8th June
+
+# Sun 9th June
+
+#### Previous Editions
+
+**[[z2018-Sessions]]**
+
 
 
 # Sat 8th June
