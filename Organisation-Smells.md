@@ -13,6 +13,7 @@ The idea was also floated to phrase them in such a way that you could ask about 
   * Change Plans / Temas without involving the people who are affected
   * Too much quantitative (£$€) and too little qualitative thinking
 
+* No actionable postit
   * Welcomes suggestions from people outside the team
   * Business morals dying as a startup grows
   * Accountability with responsibility/authority
