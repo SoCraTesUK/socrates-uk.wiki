@@ -15,7 +15,7 @@ The idea was also floated to phrase them in such a way that you could ask about 
 * (neg) Hidden Salaries
 * (pos) Including engineers in roadmap planning
 * (neg) Requriements too abstract
-* * (action) Ask Questions and seek clarification
+  * (action) Ask Questions and seek clarification
 * (neg) Cherry picking devs to do tasks
 
 (Other feedback items which might do with more fleshing out and converting to tickbox items)
@@ -27,7 +27,7 @@ The idea was also floated to phrase them in such a way that you could ask about 
 * (neg) Risk Theater / Ass covering
 * (neg) Not Quality driven just delivery driven
 * (neg) Lack of collaboration between teams
-* * (action) Align incentives of decision makers
+  * (action) Align incentives of decision makers
 * (neg) Team members in different locations who never meet in person
 * (neg) Nothing (person or process) to resolve conflicts / contradictions between Silos
 * (pos) Team participate in the discovery of the product (Story mapping, event storming gherkin)
