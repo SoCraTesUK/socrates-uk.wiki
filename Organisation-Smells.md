@@ -11,67 +11,67 @@ The idea was also floated to phrase them in such a way that you could ask about 
 
 ### Items submitted by the workshop folks:
 (These were ones considered to be ok to put directly in as a checkbox item)
-* - Product owner coming up with features without discussions
-* - Hidden Salaries
-* + Including engineers in roadmap planning
-* - Requriements too abstract
+* (neg) Product owner coming up with features without discussions
+* (neg) Hidden Salaries
+* (pos) Including engineers in roadmap planning
+* (neg) Requriements too abstract
 * * (action) Ask Questions and seek clarification
-* - Cherry picking devs to do tasks
+* (neg) Cherry picking devs to do tasks
 
 (Other feedback items which might do with more fleshing out and converting to tickbox items)
-* - No time for experimentation
-* + 10% time
-* + Generous Training Budget
-* - "Work Hard , Pay Hard" Mentality with mandatory parties
-* - Sign off Madness
-* - Risk Theater / Ass covering
-* - Not Quality driven just delivery driven
-* - Lack of collaboration between teams
+* (neg) No time for experimentation
+* (pos) 10% time
+* (pos) Generous Training Budget
+* (neg) "Work Hard , Pay Hard" Mentality with mandatory parties
+* (neg) Sign off Madness
+* (neg) Risk Theater / Ass covering
+* (neg) Not Quality driven just delivery driven
+* (neg) Lack of collaboration between teams
 * * (action) Align incentives of decision makers
-* - Team members in different locations who never meet in person
-* - Nothing (person or process) to resolve conflicts / contradictions between Silos
-* + Team participate in the discovery of the product (Story mapping, event storming gherkin)
-* - Prioritising team's work over organisational goals
-* + Company retros
-* - Rather beg forgiveness than ask permission
-* + Transparency
-* - Negative (re) enforcement
-* - Overprotectiveness of one's code & other resources
-* + Regular updates on company "health"
-* + Organisational goals are well communicated & understood
-* - Dictat not discussion
-* - Orders without explanation
-* - Hoarding of information
-* - Information Hiding
-* - No open critique
-* - Deadline as method of enforcement
-* - Dishonesty
-* - Coping with growth by adding a layers of beauracracy
-* - BAs write big features then don't engage with fleshing them out
-* - Trying to do too much
-* - Teams being ordered to work in ways that they know suck
-* - Companies who thrive on or force uniformity across all teams (Tools, process, frameworks)
-* - Carrying on with projects against the advice of engineers
+* (neg) Team members in different locations who never meet in person
+* (neg) Nothing (person or process) to resolve conflicts / contradictions between Silos
+* (pos) Team participate in the discovery of the product (Story mapping, event storming gherkin)
+* (neg) Prioritising team's work over organisational goals
+* (pos) Company retros
+* (neg) Rather beg forgiveness than ask permission
+* (pos) Transparency
+* (neg) Negative (re) enforcement
+* (neg) Overprotectiveness of one's code & other resources
+* (pos) Regular updates on company "health"
+* (pos) Organisational goals are well communicated & understood
+* (neg) Dictat not discussion
+* (neg) Orders without explanation
+* (neg) Hoarding of information
+* (neg) Information Hiding
+* (neg) No open critique
+* (neg) Deadline as method of enforcement
+* (neg) Dishonesty
+* (neg) Coping with growth by adding a layers of beauracracy
+* (neg) BAs write big features then don't engage with fleshing them out
+* (neg) Trying to do too much
+* (neg) Teams being ordered to work in ways that they know suck
+* (neg) Companies who thrive on or force uniformity across all teams (Tools, process, frameworks)
+* (neg) Carrying on with projects against the advice of engineers
 
 A group split out to cover some Psychological Safety issues
 Top level items the pulled out:
-* + People talking about how they feel
-* + Openly admitting ignorance / mistakes especially senior people being vulnerabe
-* + Collegues being friends
-* + Retro safety checks / prime directive
-* - Tolerating bad behaviour from "Good" people / rockstars
-* - Blaming
-* - Being Scared
+* (pos) People talking about how they feel
+* (pos) Openly admitting ignorance / mistakes especially senior people being vulnerabe
+* (pos) Collegues being friends
+* (pos) Retro safety checks / prime directive
+* (neg) Tolerating bad behaviour from "Good" people / rockstars
+* (neg) Blaming
+* (neg) Being Scared
 
 Individual items from the PS sub category:
-* - Cannot be vulnerable
-* - Lack of trust (No safety , Blame culture)
-* - Culture of fear
-* - Crappy behaviour (bullying etc) tolerated from "Brilliant" people
-* + Caring about people
-* + Colleagues are also friends
-* + People talk about how they feel
-* + Can openly admit ignorance
+* (neg) Cannot be vulnerable
+* (neg) Lack of trust (No safety , Blame culture)
+* (neg) Culture of fear
+* (neg) Crappy behaviour (bullying etc) tolerated from "Brilliant" people
+* (pos) Caring about people
+* (pos) Colleagues are also friends
+* (pos) People talk about how they feel
+* (pos) Can openly admit ignorance
 
 
 * Lower Precision (Ranged Estimates)
