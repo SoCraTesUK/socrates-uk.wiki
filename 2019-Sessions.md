@@ -60,7 +60,7 @@
 
 [Self-Selection](https://github.com/lscc/socrates-uk/wiki/Self-Selection)
 
-[De-Carbonising Software Development](https://github.com/lscc/socrates-uk/wiki/De-Carbonising-Software-Development)
+[De-Carbonising Software Development](https://github.com/lscc/socrates-uk/wiki/Decarbonising-Software-Development)
 
 [How to Design and Implement Authorisation in a Container-ized World](https://github.com/lscc/socrates-uk/wiki/How-to-Design-and-Implement-Authorisation-in-a-Container-ized-World)
 
