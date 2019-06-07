@@ -14,3 +14,12 @@ I don't have any answers, but I have some questions, so join me for a conversati
 - What other resources and externalities should we be thinking about?
 
 This Twitter thread may be a good conversation starter: https://twitter.com/monadic/status/1133678258338373632
+
+## Notes
+
+![Notes, page 1](images/decarbonising_software_development_1.jpg)
+![Notes, page 2](images/decarbonising_software_development_2.jpg)
+![Notes, page 3](images/decarbonising_software_development_3.jpg)
+![Notes, page 4](images/decarbonising_software_development_4.jpg)
+![Notes, page 5](images/decarbonising_software_development_5.jpg)
+![Notes, page 6](images/decarbonising_software_development_6.jpg)
