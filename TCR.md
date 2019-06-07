@@ -25,6 +25,9 @@ Test both the commit and revert case before starting, to fix potential issues wi
 ### IntelliJ plugin
 Alternatively, you can use the Limited WIP IntelliJ plugin: https://plugins.jetbrains.com/plugin/7655-limited-wip
 
+## Learnings
+* (please add your thoughts here!)
+
 ## Facilitating TCR as code retreat
 
 Make sure everyone gets into the loop as soon as possible! This means that Game of Life might be too hard an exercise to get started. It might be better to use a TDD kata like the bowling game kata?
