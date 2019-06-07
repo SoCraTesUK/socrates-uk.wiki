@@ -52,25 +52,25 @@
 
 [How to Get Teams Using Good Practices](https://github.com/lscc/socrates-uk/wiki/How-to-Get-Teams-Using-Good-Practices)
 
-[Lego4Security]()
+[Lego4Security](https://github.com/lscc/socrates-uk/wiki/Lego4Security)
 
-[Apprenticeship]()
+[Apprenticeship](https://github.com/lscc/socrates-uk/wiki/Apprenticeship)
 
-[Personal Goal Setting]()
+[Personal Goal Setting](https://github.com/lscc/socrates-uk/wiki/Personal-Goal-Setting)
 
-[Self-Selection]()
+[Self-Selection](https://github.com/lscc/socrates-uk/wiki/Self-Selection)
 
-[De-Carbonising Software Development]()
+[De-Carbonising Software Development](https://github.com/lscc/socrates-uk/wiki/De-Carbonising-Software-Development)
 
-[How to Design and Implement Authorisation in a Container-ized World]()
+[How to Design and Implement Authorisation in a Container-ized World](https://github.com/lscc/socrates-uk/wiki/How-to-Design-and-Implement-Authorisation-in-a-Container-ized-World)
 
-[Mapping as a Tool for Thought]()
+[Mapping as a Tool for Thought](https://github.com/lscc/socrates-uk/wiki/Mapping-as-a-Tool-for-Thought)
 
-[Synthetic Monitoring]()
+[Synthetic Monitoring](https://github.com/lscc/socrates-uk/wiki/Synthetic-Monitoring)
 
-[Property-Based Design]()
+[Property-Based Design](https://github.com/lscc/socrates-uk/wiki/Property-Based-Design)
 
-[Help Me Get Over Corporate Bullshit]()
+[Help Me Get Over Corporate Bullshit](https://github.com/lscc/socrates-uk/wiki/Help-Me-Get-Over-Corporate-Bullshit%5D)
 
 [Running Hackathons]()
 
