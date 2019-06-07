@@ -5,6 +5,8 @@
 
 # Fri 7th June
 
+[Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
+
 # Sat 8th June
 
 # Sun 9th June
