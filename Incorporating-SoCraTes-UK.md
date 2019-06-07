@@ -11,6 +11,8 @@ Managing finances a problem as we don’t have a bank account, everything needs 
 * Another event(s)
 * Not-for-profit model
 
+Geographical remit is UK (clue is in the name)
+
 # What type of community involvement do we want?
 * Community involved in a legally binding way or not?
 * Transparency (e.g. public slack, trello etc)
@@ -30,7 +32,7 @@ Managing finances a problem as we don’t have a bank account, everything needs 
 
 # Conclusions
 
-For the purpose of running SoCraTes UK 2020 we should register a CIC limited by guarantee with a small set of Directors being members.
+For the purpose of running SoCraTes UK 2020 we should register a CIC limited by guarantee with a small set of Directors being members. The CIC should be registered in England and Wales as opposed to Scotland or Northern Ireland.
 
 We anticipate a journey towards a charity but there is more work and things we need to find out first. In the future we can change the entity type, and expand the members to a wider group.
 
