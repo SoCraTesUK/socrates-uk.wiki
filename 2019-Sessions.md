@@ -7,73 +7,73 @@
 
 [Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
 
-Test && Commit || Revert
+[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/Test-&&-Commit-%7C%7C-Revert)
 
-TDD Cheating - Confessions of a Crafter
+[TDD Cheating - Confessions of a Crafter]()
 
-Live coding - Kotlin / Native Snake
+[Live coding - Kotlin / Native Snake]()
 
-Haskell Code Review
+[Haskell Code Review]()
 
-Psycho-Whats? - Diversity
+[Psycho-Whats? - Diversity]()
 
-The Search for Unit-Testable Designs
+[The Search for Unit-Testable Designs]()
 
-How to Improve Learning for New Developers
+[How to Improve Learning for New Developers]()
 
-Value at Customer (Simulation)
+[Value at Customer (Simulation)]()
 
-Post-Agilism - What's Next
+[Post-Agilism - What's Next]()
 
-Roleplaying a Toxic Pair
+[Roleplaying a Toxic Pair]()
 
-How I Wrote a Book
+[How I Wrote a Book]()
 
-Cryonics
+[Cryonics]()
 
-Record a Screencast
+[Record a Screencast]()
 
-Debugging Your Emotions (When Code Makes You Cry)
+[Debugging Your Emotions (When Code Makes You Cry)]()
 
-Silent GROW Coaching
+[Silent GROW Coaching]()
 
-Redis
+[Redis]()
 
-How to Move Fast When You Are Coupled to Documentation
+[How to Move Fast When You Are Coupled to Documentation]()
 
-Incorporating Socrates UK
+[Incorporating Socrates UK]()
 
-How to Get Teams Using Good Practices
+[How to Get Teams Using Good Practices]()
 
-Lego4Security
+[Lego4Security]()
 
-Apprenticeship
+[Apprenticeship]()
 
-Personal Goal Setting
+[Personal Goal Setting]()
 
-Self-Selection
+[Self-Selection]()
 
-De-Carbonising Software Development
+[De-Carbonising Software Development]()
 
-How to Design and Implement Authorisation in a Container-ized World
+[How to Design and Implement Authorisation in a Container-ized World]()
 
-Mapping as a Tool for Thought
+[Mapping as a Tool for Thought]()
 
-Synthetic Monitoring
+[Synthetic Monitoring]()
 
-Property-Based Design
+[Property-Based Design]()
 
-Help Me Get Over Corporate Bullshit
+[Help Me Get Over Corporate Bullshit]()
 
-Running Hackathons
+[Running Hackathons]()
 
-Retrospective on Writing a Book
+[Retrospective on Writing a Book]()
 
-What Impact Are We Having on Society?
+[What Impact Are We Having on Society?]()
 
-Retrospective
+[Retrospective]()
 
-Lighting Talks
+[Lighting Talks]()
 
 
 # Sat 8th June
