@@ -16,3 +16,8 @@ Billie Thompson
 * A story - 10min
 * 1-2-4 all - 45min
 * Retro - 5min
+
+## Outputs
+
+* [Post-its](https://photos.app.goo.gl/pi6W4ApsQYWQnpos7)
+* [Slides](https://docs.google.com/presentation/d/1m6FNGHAQeKJGlK0pKLdYmBTqhMHX849zy3VbpYfVitY/edit?usp=sharing)
