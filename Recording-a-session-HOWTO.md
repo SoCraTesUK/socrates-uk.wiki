@@ -9,3 +9,10 @@ Make sure you link your session back to the [Sessions](https://github.com/lscc/s
 # Images
 
 Uploading images can be more painful as it requires you to clone and merge. To make things quicker I suggest you use [imgur.com](https://imgur.com/upload) which allows you to upload and link images without having to sign up.
+
+# What to record?
+
+* Photos of projected content/flipchart/post-its
+* Bullets of topics covered, things learnt, discovered
+* Links to materials or documentation
+* Photo of the session in progress (ask for permission and respect any yellow lanyards)
