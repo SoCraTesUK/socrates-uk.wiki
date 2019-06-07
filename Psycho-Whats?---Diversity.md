@@ -1,1 +1,1 @@
-TBD
+Check your own biases: https://implicit.harvard.edu/implicit/
