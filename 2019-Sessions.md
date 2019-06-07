@@ -7,6 +7,75 @@
 
 [Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
 
+Test && Commit || Revert
+
+TDD Cheating - Confessions of a Crafter
+
+Live coding - Kotlin / Native Snake
+
+Haskell Code Review
+
+Psycho-Whats? - Diversity
+
+The Search for Unit-Testable Designs
+
+How to Improve Learning for New Developers
+
+Value at Customer (Simulation)
+
+Post-Agilism - What's Next
+
+Roleplaying a Toxic Pair
+
+How I Wrote a Book
+
+Cryonics
+
+Record a Screencast
+
+Debugging Your Emotions (When Code Makes You Cry)
+
+Silent GROW Coaching
+
+Redis
+
+How to Move Fast When You Are Coupled to Documentation
+
+Incorporating Socrates UK
+
+How to Get Teams Using Good Practices
+
+Lego4Security
+
+Apprenticeship
+
+Personal Goal Setting
+
+Self-Selection
+
+De-Carbonising Software Development
+
+How to Design and Implement Authorisation in a Container-ized World
+
+Mapping as a Tool for Thought
+
+Synthetic Monitoring
+
+Property-Based Design
+
+Help Me Get Over Corporate Bullshit
+
+Running Hackathons
+
+Retrospective on Writing a Book
+
+What Impact Are We Having on Society?
+
+Retrospective
+
+Lighting Talks
+
+
 # Sat 8th June
 
 # Sun 9th June
