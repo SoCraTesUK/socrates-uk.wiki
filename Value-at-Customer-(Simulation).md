@@ -1,1 +1,1 @@
-[![Video of the session](https://www.youtube.com/upload_thumbnail?v=AmXEISsCziY&t=hqdefault&ts=1559906461141)](https://youtu.be/AmXEISsCziY)
+[Video of the session](https://youtu.be/AmXEISsCziY)
