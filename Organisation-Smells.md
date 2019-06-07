@@ -8,13 +8,13 @@ The idea was also floated to phrase them in such a way that you could ask about 
 # Raw dump of board from session
 
 * Lower Precision (Ranged Estimates)
-* * 4% Accuracy Estimation
-* * Management by Metrics
-* * Change Plans / Temas without involving the people who are affected
-* * Too much quantitative (£$€) and too little qualitative thinking
+  * 4% Accuracy Estimation
+  * Management by Metrics
+  * Change Plans / Temas without involving the people who are affected
+  * Too much quantitative (£$€) and too little qualitative thinking
 
-* * Welcomes suggestions from people outside the team
-* * Business morals dying as a startup grows
-* * Accountability with responsibility/authority
-* * Too much architect layers before dev
-* * Not enough / too much team focus
+  * Welcomes suggestions from people outside the team
+  * Business morals dying as a startup grows
+  * Accountability with responsibility/authority
+  * Too much architect layers before dev
+  * Not enough / too much team focus
