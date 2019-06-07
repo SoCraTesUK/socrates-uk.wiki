@@ -63,7 +63,7 @@
 
 [Property-Based Design]()
 
-[Help Me Get Over Corporate Bullshit]()
+[Help Me Get Over Corporate bullshirt]()
 
 [Running Hackathons]()
 
@@ -74,6 +74,7 @@
 [Retrospective]()
 
 [Lighting Talks]()
+[Silent GROW coaching](https://github.com/lscc/socrates-uk/wiki/Silent-GROW-coaching)
 
 
 # Sat 8th June
