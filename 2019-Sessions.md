@@ -14,7 +14,7 @@
 
 [Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
 
-[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/Test-&&-Commit-%7C%7C-Revert)
+[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/TCR)
 
 [TDD Cheating - Confessions of a Crafter](https://github.com/lscc/socrates-uk/wiki/TDD-Cheating---Confessions-of-a-Crafter)
 
