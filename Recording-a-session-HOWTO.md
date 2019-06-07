@@ -12,7 +12,7 @@ Uploading images can be more painful as it requires you to clone and merge, whic
 
 To make things quicker I suggest one of the following:
 
-1. Use a hack of the github issuer tracker, which allows you to drag and drop images into the editor https://github.com/lscc/socrates-uk/issues/85
+1. Use a hack of the github issuer tracker, which allows you to drag and drop images into the editor e.g. https://github.com/lscc/socrates-uk/issues/85
 
 2. Use [imgur.com](https://imgur.com/upload) or a similar service which allows you to upload and link images without having to sign up.
 
