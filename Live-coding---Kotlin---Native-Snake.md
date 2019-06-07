@@ -1,1 +1,1 @@
-TBD
+[Video of a game](https://youtu.be/VZQquEUJnFw)
