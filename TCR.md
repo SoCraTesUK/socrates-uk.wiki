@@ -26,7 +26,11 @@ Test both the commit and revert case before starting, to fix potential issues wi
 Alternatively, you can use the Limited WIP IntelliJ plugin: https://plugins.jetbrains.com/plugin/7655-limited-wip
 
 ## Learnings
-* (please add your thoughts here!)
+
+### Yorgos (@gsaslis)
+* Really forced to follow baby-steps approach: over time, it feels like the `tcr` command would become the equivalent of "running the tests", so I'd be forced to only make small changes I'm confident about. 
+* Wondering how one handles commit history 
+* setup took a bit of time - a starting point, for next time I get round to doing this, would probably help get more done in 1h. 
 
 ## Facilitating TCR as code retreat
 
