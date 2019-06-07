@@ -5,7 +5,7 @@ The goal of the session is to come up with a good smells and bad smells checklis
 
 The idea was also floated to phrase them in such a way that you could ask about them during an interview.
 
-# Raw dump of board from session
+## Raw dump of board from session
 
 * Lower Precision (Ranged Estimates)
   * 4% Accuracy Estimation
