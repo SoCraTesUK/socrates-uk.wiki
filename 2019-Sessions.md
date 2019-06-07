@@ -44,13 +44,13 @@
 
 [Silent GROW coaching](https://github.com/lscc/socrates-uk/wiki/Silent-GROW-coaching)
 
-[Redis]()
+[Redis](https://github.com/lscc/socrates-uk/wiki/Redis)
 
-[How to Move Fast When You Are Coupled to Documentation]()
+[How to Move Fast When You Are Coupled to Documentation](https://github.com/lscc/socrates-uk/wiki/How-to-Move-Fast-When-You-Are-Coupled-to-Documentation)
 
-[Incorporating Socrates UK]()
+[Incorporating SoCraTes UK](https://github.com/lscc/socrates-uk/wiki/Incorporating-SoCraTes-UK)
 
-[How to Get Teams Using Good Practices]()
+[How to Get Teams Using Good Practices](https://github.com/lscc/socrates-uk/wiki/How-to-Get-Teams-Using-Good-Practices)
 
 [Lego4Security]()
 
