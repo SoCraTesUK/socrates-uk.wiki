@@ -1,1 +1,1 @@
-TBD
+A collaborative collection of information required to provide estimates of carbon usage for any cloud services, taking into account both initial setup and ongoing running costs.
