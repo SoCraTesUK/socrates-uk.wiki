@@ -31,3 +31,19 @@ Shared networking infrastructure
 Indepent metric research
 Individual overheads, e.g. dev machines
 
+
+# Amazon
+## Metrics Used
+### Power Usage Effectiveness
+This is the total power that is delivered to the server, storage, and networking in a data center (this is called critical power), divided by the total power that is brought to a data center (this is called total power).
+
+### Carbon Intensity
+Grams of carbon emissions per kWh of energy used
+The best estimate of Amazon's CI is from June 2015 where the average power mix carbon intensity is 393 grams/kWh
+
+## Granularity
+You would have to calculate the kWh of each service based on the CPUs used in the services in order to compare the services
+
+## Ease of Access
+Not all of the services give an way to calculate the usage. For those that do, it's still not simple to calculate.
+
