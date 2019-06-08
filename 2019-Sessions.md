@@ -89,7 +89,7 @@
 
 [Remote Working](https://github.com/lscc/socrates-uk/wiki/Remote-Working)
 
-[Lego4Security](https://github.com/lscc/socrates-uk/wiki/Lego4Security]
+[Lego4Security](https://github.com/lscc/socrates-uk/wiki/Lego4Security)
 
 [Tea tasting](https://github.com/lscc/socrates-uk/wiki/Tea-tasting)
 
@@ -97,11 +97,11 @@
 
 [Contract testing with PACT Workshop](https://github.com/lscc/socrates-uk/wiki/PACT-Contract-testing)
 
-Vicious / Virtual Motivational Cycles
+[Vicious / Virtual Motivational Cycles](https://github.com/lscc/socrates-uk/wiki/Vicious---Virtual-Motivational-Cycles)
 
-Kata / Discussion Refactoring Cod Smells
+[Kata / Discussion Refactoring Cod Smells](https://github.com/lscc/socrates-uk/wiki/Kata---Discussion-Refactoring-Cod-Smells)
 
-Formal Methods
+[Formal Methods](https://github.com/lscc/socrates-uk/wiki/Formal-Methods)
 
 What is Emotional Intelligence?
 
