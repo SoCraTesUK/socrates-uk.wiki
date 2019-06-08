@@ -1,4 +1,4 @@
-Ran by: [David C](twitter.com/devidcillo) and [Tania L](twitter.com/taniaxleon)
+Ran by: [David C](https://twitter.com/devidcillo) and [Tania L](https://twitter.com/taniaxleon)
 
 [Slides](https://www.slideshare.net/secret/cU03IaULWkKs3b)
 
