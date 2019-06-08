@@ -1,1 +1,1 @@
-Some notes that Oscar took https://www.dropbox.com/s/tm6loscbckc2drn/Perceived%20under-performers%20run%20by%20Daniel.pdf?dl=0
+Some notes that Oscar took https://www.dropbox.com/s/0s76mv8ksyfetkn/Perceived%20under-performers%20run%20by%20Michael.pdf?dl=0
