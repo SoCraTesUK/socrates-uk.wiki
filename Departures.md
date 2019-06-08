@@ -5,6 +5,7 @@ Please organise your cabs and lift sharing to avoid missing trains and so on.
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+Ben P. (@Raminios) | Train | 13:58 | Looking to share a cab to Dorking train station
 Amélie C. (@AmelieCornelis) | Train | 14.19 | Looking to share a cab to Dorking train station
 Paulo Clavijo (@pclavijo) | Plane | leave hotel around 9:15am (flight at 12:00pm) | Looking to share a cab to GTW airport
 Daniel Zappold (@dzappold | Plane | leave hotel around 11:00 (flight at 13:25) | Looking to share a cab to Gatwick (LGW) airport
