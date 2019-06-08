@@ -117,21 +117,21 @@
 
 [Sketch Noting](https://github.com/lscc/socrates-uk/wiki/Sketch-Noting)
 
-More People Like Me
+[More People Like Me](https://github.com/lscc/socrates-uk/wiki/More-People-Like-Me)
 
-Bacon Snake
+[Bacon Snake](https://github.com/lscc/socrates-uk/wiki/Bacon-Snake)
 
-Lisp in Production
+[Lisp in Production](https://github.com/lscc/socrates-uk/wiki/Lisp-in-Production)
 
-Bells
+[Bells](https://github.com/lscc/socrates-uk/wiki/Bells)
 
-Socrates 2020
+[Socrates 2020](https://github.com/lscc/socrates-uk/wiki/Socrates-2020)
 
-Deconstructing Governance
+[Deconstructing Governance](https://github.com/lscc/socrates-uk/wiki/Deconstructing-Governance)
 
-Why Do You Have to Go and Make Everything So Complicated
+[Why Do You Have to Go and Make Everything So Complicated](https://github.com/lscc/socrates-uk/wiki/Why-Do-You-Have-to-Go-and-Make-Everything-So-Complicated)
 
-Legacy Remediation Tools
+[Legacy Remediation Tools](https://github.com/lscc/socrates-uk/wiki/Legacy-Remediation-Tools)
 
 Testing React Hooks
 
