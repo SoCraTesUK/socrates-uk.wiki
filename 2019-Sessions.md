@@ -85,6 +85,8 @@
 
 # Sat 8th June
 
+[Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
+
 # Sun 9th June
 
 #### Previous Editions
