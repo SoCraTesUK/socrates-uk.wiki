@@ -11,6 +11,8 @@ Paulo Clavijo (@pclavijo) | Plane | leave hotel around 9:15am (flight at 12:00pm
 Daniel Zappold (@dzappold | Plane | leave hotel around 11:00 (flight at 13:25) | Looking to share a cab to Gatwick (LGW) airport
 Yvan P (@yoda044) | Eurostar | leave hotel around 10am | Looking to share a cab to Guildford (GLD)
 Yorgos (@gsaslis) | Plane, late evening | any time in afternoon  | Looking to share a taxi to London Heathrow
+Dmitry (@dmitrykandalov) | Train, car, whatever | early, if possible  | Looking to share a cab to Dorking or elsewhere
+
 
 #### Previous Editions
 **[[z2018-Departures]]**
