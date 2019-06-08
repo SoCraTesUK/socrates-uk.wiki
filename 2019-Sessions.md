@@ -78,7 +78,7 @@
 
 # Sat 8th June
 
-[Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
+[Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/Approval-Tests---Mutation-Testing---Provable-Tests---Legacy-Remediation)
 
 [Help Me Help a Perceived Underperformer](https://github.com/lscc/socrates-uk/wiki/Help-Me-Help-a-Perceived-Underperformer)
 
