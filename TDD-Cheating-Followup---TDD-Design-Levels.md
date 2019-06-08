@@ -8,7 +8,8 @@ Taken from J. B. Rainsberger's three stages of TDD (talked about in his talk _So
 Separated into three groups to individually identify what patterns or smell in the tests might indicate a shortcoming in the implementation.
 
 ## Results
-
+![](https://imgur.com/w3hlRsa)
+![](https://imgur.com/49goDIH)
 
 ## Resources
 - [Some Underrated Elements of Success for the Modern Programmer](https://www.youtube.com/watch?v=mbcV_Qdb7Ts) - J. B. Rainsberger
