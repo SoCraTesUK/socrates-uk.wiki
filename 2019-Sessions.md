@@ -81,9 +81,9 @@
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
 
-Help Me Help a Perceived Underperformer
+[Help Me Help a Perceived Underperformer](https://github.com/lscc/socrates-uk/wiki/Help-Me-Help-a-Perceived-Underperformer)
 
-No Product Owner
+[No Product Owner](https://github.com/lscc/socrates-uk/wiki/No-Product-Owner)
 
 3D Graphics with 3js
 
