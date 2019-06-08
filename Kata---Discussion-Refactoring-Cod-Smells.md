@@ -1,1 +1,1 @@
-TBD
+Arlos Commit Notation: https://github.com/RefactoringCombos/ArlosCommitNotation
