@@ -1,7 +1,7 @@
 Talk is written up as a [blog post](https://medium.com/@jmpumphrey/debugging-your-emotions-what-to-do-when-code-makes-you-cry-90e769dfa826)
 
 Discussion points
-![Points listed below as flipchart notes](https://imgur.com/MIuA7E0)
+![Points listed below as flipchart notes](https://imgur.com/MIuA7E0.jpg)
  - What about arguing as a decision making process? Requires common understanding in your team - can everyone thrive in that environment?
  - Non-violent communication methods (there was a session on this the next day) (TODO link book)
  - Adjusting timings and adding structure can help people communicate more comfortably, e.g. by writing lists of points in advance
