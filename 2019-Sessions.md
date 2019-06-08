@@ -81,7 +81,99 @@
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
 
+Help Me Help a Perceived Underperformer
+
+No Product Owner
+
+3D Graphics with 3js
+
+Remote Working
+
+Lego4Security
+
+Tea tasting
+
+My First Keynote
+
 [Contract testing with PACT Workshop](https://github.com/lscc/socrates-uk/wiki/PACT-Contract-testing)
+
+Vicious / Virtual Motivational Cycles
+
+Kata / Discussion Refactoring Cod Smells
+
+Formal Methods
+
+What is Emotional Intelligence?
+
+Learn a New Programming Language
+
+Mentorship
+
+Test && Commit || Revert
+
+Roleplaying Authorisation
+
+Docker Foo (Help Me)
+
+Sketch Noting
+
+More People Like Me
+
+Bacon Snake
+
+Lisp in Production
+
+Bells
+
+Socrates 2020
+
+Deconstructing Governance
+
+Why Do You Have to Go and Make Everything So Complicated
+
+Legacy Remediation Tools
+
+Testing React Hooks
+
+Patterns of Automated Refactoring
+
+Mob - Visual Programming Language
+
+Metrics for Decarbonization
+
+How Does Your Team Design?
+
+TDD Cheating Followup - TDD Design Levels
+
+Connascence
+
+Building in the Dark
+
+Mob - Test a Rock Paper Scissors Bot
+
+Forms of Non-violent Communication
+
+Where Are All the Good Workplaces At?
+
+Hacking the Dead
+
+First Steps in Mobile Apps with Flutter
+
+Software Ball
+
+Konopas + Wiki
+
+Lighting Talks
+
+Idris
+
+Pair Programming
+
+Spock - Exploring the Testing Framework
+
+Do You Measure Queues
+
+Tennis Kata
 
 # Sun 9th June
 
