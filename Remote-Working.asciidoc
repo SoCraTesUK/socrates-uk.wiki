@@ -1,0 +1,19 @@
+= Remote Working
+
+Open Discussion about working remotely: pitfalls, benefits, reasons why your next job should be remote (friendly, at least)
+
+== Notes
+
+Flipchart notes: https://imgur.com/AKW2cWZ
+
+== Resources
+
+* https://remoteonly.org/
+* https://weworkremotely.com/
+* https://remoteok.io/
+* https://remote.co/
+* https://github.com/remoteintech/remote-jobs
+* https://github.com/justshiv/remote-first
+* https://stackoverflow.com/jobs/remote-developer-jobs
+
+
