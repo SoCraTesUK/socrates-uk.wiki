@@ -1,1 +1,1 @@
-TBD
+How a series of blog posts became a book using a tool (didn't catch the name). Lets the author a master copy and then export it to different devices.
