@@ -76,6 +76,8 @@
 
 [Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
 
+[[Day 1 Retrospective]]
+
 # Sat 8th June
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/Approval-Tests---Mutation-Testing---Provable-Tests---Legacy-Remediation)
