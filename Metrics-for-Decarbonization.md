@@ -5,14 +5,14 @@ Goals:
  - discover gaps in the environmental information published by providers
 
 Questions:
-How is environmental impact measured?
-At what granularity is information provided?
-How easy is this information to access?
+ - How is environmental impact measured?
+ - At what granularity is information provided?
+ - How easy is this information to access?
 
-Research
-Amazon
-Microsoft
-Google
+ - Research
+ - Amazon
+ - Microsoft
+ - Google
 
 
 ---
