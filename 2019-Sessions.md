@@ -163,6 +163,7 @@
 [Konopas + Wiki](https://github.com/lscc/socrates-uk/wiki/Konopas---Wiki)
 
 [Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
+
 [Idris](https://github.com/lscc/socrates-uk/wiki/Idris)
 
 [Pair Programming](https://github.com/lscc/socrates-uk/wiki/Pair-Programming)
