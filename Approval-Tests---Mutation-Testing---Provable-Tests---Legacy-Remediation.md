@@ -1,0 +1,5 @@
+* The Kata : [Gilded Rose](https://github.com/emilybache/GildedRose-Refactoring-Kata)
+* [Approval Tests](https://github.com/approvals)
+* Mutation Testing : [PITest](http://pitest.org/), [Stryker]()
+* [Provable Refactoring](https://github.com/InnovatingTeams/provable-refactorings)
+* [The video](https://www.youtube.com/watch?v=wp6oSVDdbXQ)
