@@ -24,3 +24,7 @@ So Good They Can't Ignore You - Cal Newport
 Deep Work - Cal Newport  
 Getting Things Done - David Allen  
 The World Beyond Your Head - Matthew Craford
+
+## Notes from others
+
+- PDF of notes that Oscar took https://www.dropbox.com/s/y9235yon3ymyv2n/Jakob%E2%80%99s%20talk%20on%20his%20approach%20to%20his%20self%20development.pdf?dl=0
