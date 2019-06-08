@@ -133,31 +133,31 @@
 
 [Legacy Remediation Tools](https://github.com/lscc/socrates-uk/wiki/Legacy-Remediation-Tools)
 
-Testing React Hooks
+[Testing React Hooks](https://github.com/lscc/socrates-uk/wiki/Testing-React-Hooks)
 
-Patterns of Automated Refactoring
+[Patterns of Automated Refactoring](https://github.com/lscc/socrates-uk/wiki/Patterns-of-Automated-Refactoring)
 
-Mob - Visual Programming Language
+[Mob - Visual Programming Language](https://github.com/lscc/socrates-uk/wiki/Mob---Visual-Programming-Language)
 
-Metrics for Decarbonization
+[Metrics for Decarbonization](https://github.com/lscc/socrates-uk/wiki/Metrics-for-Decarbonization)
 
-How Does Your Team Design?
+[How Does Your Team Design?](https://github.com/lscc/socrates-uk/wiki/How-Does-Your-Team-Design%3F)
 
-TDD Cheating Followup - TDD Design Levels
+[TDD Cheating Followup - TDD Design Levels](https://github.com/lscc/socrates-uk/wiki/TDD-Cheating-Followup---TDD-Design-Levels)
 
-Connascence
+[Connascence](https://github.com/lscc/socrates-uk/wiki/Connascence)
 
-Building in the Dark
+[Building in the Dark](https://github.com/lscc/socrates-uk/wiki/Building-in-the-Dark)
 
-Mob - Test a Rock Paper Scissors Bot
+[Mob - Test a Rock Paper Scissors Bot](https://github.com/lscc/socrates-uk/wiki/Mob---Test-a-Rock-Paper-Scissors-Bot)
 
-Forms of Non-violent Communication
+[Forms of Non-violent Communication](https://github.com/lscc/socrates-uk/wiki/Forms-of-Non-violent-Communication)
 
-Where Are All the Good Workplaces At?
+[Where Are All the Good Workplaces At?](https://github.com/lscc/socrates-uk/wiki/Where-Are-All-the-Good-Workplaces-At%3F)
 
-Hacking the Dead
+[Hacking the Dead](https://github.com/lscc/socrates-uk/wiki/Hacking-the-Dead)
 
-First Steps in Mobile Apps with Flutter
+[First Steps in Mobile Apps with Flutter](https://github.com/lscc/socrates-uk/wiki/First-Steps-in-Mobile-Apps-with-Flutter)
 
 Software Ball
 
