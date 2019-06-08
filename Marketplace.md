@@ -6,7 +6,7 @@ online schedule: [uk.scrts.de](https://scrts.de/socratesuk2019/#)
 * 7:00-8:00 Tai Chi and other arts practice session in Wotton. Everyone welcome, no experience necessary.
 
 # Sunday
-* 7:00-8:00 Tai Chi and other arts practice session in Wotton. Everyone welcome, no experience necessary.
+* 7:30am-8:30am Tai Chi/Silk Reeling Exercises/other arts practice session in Wotton. Everyone welcome.
 
 #### Previous Editions
 https://scrts.de/socratesuk2018/
