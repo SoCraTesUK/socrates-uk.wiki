@@ -115,7 +115,7 @@
 
 [Docker Foo (Help Me)](https://github.com/lscc/socrates-uk/wiki/Docker-Foo-(Help-Me))
 
-[Sketch Noting](https://github.com/lscc/socrates-uk/wiki/Sketch_Noting)
+[Sketch Noting](https://github.com/lscc/socrates-uk/wiki/Sketch-Noting)
 
 More People Like Me
 
