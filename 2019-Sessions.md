@@ -103,17 +103,17 @@
 
 [Formal Methods](https://github.com/lscc/socrates-uk/wiki/Formal-Methods)
 
-What is Emotional Intelligence?
+[What is Emotional Intelligence?](https://github.com/lscc/socrates-uk/wiki/What-is-Emotional-Intelligence%3F)
 
-Learn a New Programming Language
+[Learn a New Programming Language](https://github.com/lscc/socrates-uk/wiki/Learn-a-New-Programming-Language)
 
-Mentorship
+[Mentorship](https://github.com/lscc/socrates-uk/wiki/Mentorship)
 
-Test && Commit || Revert
+[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/TCR)
 
-Roleplaying Authorisation
+[Roleplaying Authorisation](https://github.com/lscc/socrates-uk/wiki/Roleplaying-Authorisation)
 
-Docker Foo (Help Me)
+[Docker Foo (Help Me)](https://github.com/lscc/socrates-uk/wiki/Docker-Foo-(Help-Me))
 
 Sketch Noting
 
