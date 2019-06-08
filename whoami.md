@@ -1,5 +1,10 @@
 Tell us who you are :)
 
+[Fox](https://twitter.com/sleepyfox)
+* Regular
+* Runs the [London Code Dojo](https://www.meetup.com/london-code-dojo/)
+* Likes Tai Chi and other martial arts (they're not scary, really)
+* (Works in LISP)
 
 [Tom O.](https://twitter.com/tomphp)
 
