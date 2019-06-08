@@ -1,1 +1,1 @@
-TBD
+PDF of notes that Oscar took https://www.dropbox.com/s/exqemi6miximjxa/Retro%20with%20Raimo%20and%20Daniel%20on%20things%20they%20learned%20from%20writing%20a%20book%20together.pdf?dl=0
