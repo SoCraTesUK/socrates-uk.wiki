@@ -159,21 +159,21 @@
 
 [First Steps in Mobile Apps with Flutter](https://github.com/lscc/socrates-uk/wiki/First-Steps-in-Mobile-Apps-with-Flutter)
 
-Software Ball
+[Software Ball](https://github.com/lscc/socrates-uk/wiki/Software-Ball)
 
-Konopas + Wiki
+[Konopas + Wiki](https://github.com/lscc/socrates-uk/wiki/Konopas---Wiki)
 
 Lighting Talks
 
-Idris
+[Idris](https://github.com/lscc/socrates-uk/wiki/Idris)
 
-Pair Programming
+[Pair Programming](https://github.com/lscc/socrates-uk/wiki/Pair-Programming)
 
-Spock - Exploring the Testing Framework
+[Spock - Exploring the Testing Framework](https://github.com/lscc/socrates-uk/wiki/Spock---Exploring-the-Testing-Framework)
 
-Do You Measure Queues
+[Do You Measure Queues](https://github.com/lscc/socrates-uk/wiki/Do-You-Measure-Queues)
 
-Tennis Kata
+[Tennis Kata](https://github.com/lscc/socrates-uk/wiki/Tennis-Kata)
 
 # Sun 9th June
 
