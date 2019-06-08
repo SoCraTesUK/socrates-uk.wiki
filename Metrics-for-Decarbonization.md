@@ -4,11 +4,10 @@ Goals:
  - enable developers to understand the environmental impact of their infrastructure
  - discover gaps in the environmental information published by providers
 
-Information available at a marketing level, backed by research but not easy to use to drive decisions, can be contradictory.
-
-Hard to evaluate at an individual or customer level.
-
-Lack of clarity around carbon offsetting.
+What we found:
+ - Information available at a marketing level, backed by research but not easy to use to drive decisions, can be contradictory.
+ - Hard to evaluate at an individual or customer level.
+ - Lack of clarity around carbon offsetting.
 
 Questions:
  - How is environmental impact measured?
@@ -19,8 +18,7 @@ Approaches
  - Research
  - Amazon
  - Microsoft
-
-
+A lot of focus on Microsoft's impact at a corporate level, including published reports such as [2018 GRI Index report](https://www.microsoft.com/en-us/corporate-responsibility/gri-index), [CDP Climate change response 2018](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2EWBx)
  - Google
 Carbon offsetting, buying renewable energy (are prices equivalent?), waste commitments - diverted from landfill, to where?
 
