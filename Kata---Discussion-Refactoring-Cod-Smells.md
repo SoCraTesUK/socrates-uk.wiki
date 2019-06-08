@@ -1,1 +1,2 @@
 Arlos Commit Notation: https://github.com/RefactoringCombos/ArlosCommitNotation
+Book - Agile Technical Practices Distilled: Pedro Moreira Santos, Marco Consolaro, and Alessandro Di Gioia; LeanPub; 2018 https://leanpub.com/agiletechnicalpracticesdistilled
