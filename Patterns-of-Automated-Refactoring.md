@@ -4,7 +4,7 @@
 
 Rob began by demonstrating an example of a pattern for using the IntelliJ IDE tools to extract a dependency in order to make a class unit testable.
 
-Then Rob mumbled a bit about other some other patterns and asked to see if anyone was interested in talking about what they're doing in this area. This didn't inspire much discussion, so we did mobbed on a refactoring golf exercise :)
+Then Rob mumbled a bit about other some other patterns and asked to see if anyone was interested in talking about what they're doing in this area. This didn't inspire much discussion, so we did mobbed on a **refactoring golf exercise** :)
 
 ## Refactoring Golf
 
