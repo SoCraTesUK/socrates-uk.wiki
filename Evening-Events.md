@@ -7,6 +7,8 @@ So, what do you want to do to relax and have a good time with other software cra
 ---
 
 [Game of Thrones kata](https://gist.github.com/anitawoodruff/2105836d4a0a0d4af0a04bae1475bd12)
+If you're bored of Game of Life..
+
 
 #### Previous Editions
 
