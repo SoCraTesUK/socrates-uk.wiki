@@ -85,15 +85,15 @@
 
 [No Product Owner](https://github.com/lscc/socrates-uk/wiki/No-Product-Owner)
 
-3D Graphics with 3js
+[3D Graphics with 3js](https://github.com/lscc/socrates-uk/wiki/3D-Graphics-with-3js)
 
-Remote Working
+[Remote Working](https://github.com/lscc/socrates-uk/wiki/Remote-Working)
 
-Lego4Security
+[Lego4Security](https://github.com/lscc/socrates-uk/wiki/Lego4Security]
 
-Tea tasting
+[Tea tasting](https://github.com/lscc/socrates-uk/wiki/Tea-tasting)
 
-My First Keynote
+[My First Keynote](https://github.com/lscc/socrates-uk/wiki/My-First-Keynote)
 
 [Contract testing with PACT Workshop](https://github.com/lscc/socrates-uk/wiki/PACT-Contract-testing)
 
