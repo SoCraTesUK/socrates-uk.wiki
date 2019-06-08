@@ -87,7 +87,7 @@
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
 
-[Contract tessting with PACT Workshop](https://github.com/lscc/socrates-uk/wiki/PACT-Contract-testing)
+[Contract testing with PACT Workshop](https://github.com/lscc/socrates-uk/wiki/PACT-Contract-testing)
 
 # Sun 9th June
 
