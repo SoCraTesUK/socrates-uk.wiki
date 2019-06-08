@@ -76,7 +76,6 @@
 
 [Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
 
-
 # Sat 8th June
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/approval-tests)
@@ -163,8 +162,7 @@
 
 [Konopas + Wiki](https://github.com/lscc/socrates-uk/wiki/Konopas---Wiki)
 
-Lighting Talks
-
+[Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
 [Idris](https://github.com/lscc/socrates-uk/wiki/Idris)
 
 [Pair Programming](https://github.com/lscc/socrates-uk/wiki/Pair-Programming)
