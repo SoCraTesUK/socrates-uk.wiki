@@ -14,3 +14,4 @@ In this session we ran through some examples in Coq, TLA+ and Alloy and interest
 * [The Alloy Analyzer](http://alloytools.org/) You need this to run Alloy. The “Alloy Book” (Software Abstractions by Daniel Jackson linked from there) is a very accessible read
 * [Java goes TLA+](https://ieeexplore.ieee.org/document/6042069) Formally verifying Java code, completely
 * [Specifying and Verifying Concurrent C Programs with TLA+](https://link.springer.com/chapter/10.1007/978-3-319-17581-2_14) Likewise for C
+* [PGo: A Pluscal to Go transpiler](https://github.com/UBC-NSS/pgo) Converting Pluscal procedure code into Go code
