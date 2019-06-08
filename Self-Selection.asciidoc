@@ -1,0 +1,17 @@
+= Self Selection
+
+Self selection is all about YOU choosing the kind of work you want to be doing and the people you want to be working with!
+
+It happens in open source and open source is eating the world. Several companies are now trying it too and their employees get to pick the teams they work on!
+
+Are you sure it wouldn't work in your workplace?  ; )
+
+== Notes
+
+Flipchart notes: https://imgur.com/a/QmU9n4N
+
+== Further Reading
+
+* https://www.agilealliance.org/resources/experience-reports/creating-how-self-selection-lets-people-excel/
+* https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development
+* https://www.amazon.com/Creating-Great-Teams-Self-Selection-People/dp/1680501283
