@@ -78,6 +78,8 @@
 
 [[Day 1 Retrospective]]
 
+[Drunken Mob Programming - Conway's Game of Life](https://github.com/lscc/socrates-uk/wiki/Drunken-Mob-Programming)
+
 # Sat 8th June
 
 [Approval Tests + Mutation Testing + ...](https://github.com/lscc/socrates-uk/wiki/Approval-Tests---Mutation-Testing---Provable-Tests---Legacy-Remediation)
