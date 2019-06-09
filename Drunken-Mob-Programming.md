@@ -1,0 +1,1 @@
+Fuelled by beer, we TDDed Conway's Game Of Life in Kotlin, the results of which can be found [here](https://github.com/cdpjenkins/conway)
