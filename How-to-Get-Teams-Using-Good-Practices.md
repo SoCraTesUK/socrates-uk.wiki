@@ -40,4 +40,4 @@ Billie Thompson
 
 * [Service Blueprint](https://en.wikipedia.org/wiki/Service_blueprint#/media/File:Service_Design_Blueprint.png)
 * [Health Monitor](https://www.atlassian.com/team-playbook/health-monitor)
-* Hypothesis Exercise - This is one we made up in-house, but is sort of inspired by [Hypothesis Driven Development](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
+* [Hypothesis Driven Development](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
