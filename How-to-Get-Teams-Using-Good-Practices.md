@@ -41,3 +41,4 @@ Billie Thompson
 * [Service Blueprint](https://en.wikipedia.org/wiki/Service_blueprint#/media/File:Service_Design_Blueprint.png)
 * [Health Monitor](https://www.atlassian.com/team-playbook/health-monitor)
 * [Hypothesis Driven Development](https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development)
+* [1-2-4 All](http://www.liberatingstructures.com/1-1-2-4-all/)
