@@ -1,5 +1,3 @@
-# Emotional Intelligence in the tech industry
-
 ## What is EI to you?
 
 - Mindfulness of one's own emotions
