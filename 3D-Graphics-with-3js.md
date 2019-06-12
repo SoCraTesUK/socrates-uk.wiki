@@ -5,6 +5,7 @@ https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
 `const material = new THREE.MeshPhongMaterial( { color: 0x00ff00 } );`
 
 `var light = new THREE.AmbientLight( 0x404040 ); // soft white light`
+
 `scene.add( light );`
 
 `var directionalLight = new THREE.DirectionalLight( 0xffffff, 0.5 );`
