@@ -31,7 +31,7 @@ We have adopted these ideas from the book Open Space Technology by Harrison Owen
 
 * To begin with YOU are all the right people
 * Session size not necc. important.
-*  Whoever comes is the most interested and that’s what matter
+* Whoever comes is the most interested and that’s what matter
 * In a “normal” conference Speakers are lined up before the event but no restrictions here
 
 2. Whatever happens is the only thing that could have
