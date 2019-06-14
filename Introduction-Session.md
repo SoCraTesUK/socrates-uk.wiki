@@ -1,3 +1,11 @@
+* [What is SoCraTes UK?](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#what-is-socrates-uk)
+* [Unconference - Open Space Technology](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#unconference---open-space-technology)
+  * [Four Principles](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#four-principles)
+  * [One Law](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#one-law)
+* [How?](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#how)
+* [Where?](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#where)
+* [When?](https://github.com/lscc/socrates-uk/wiki/Introduction-Session/#when)
+
 # What is SoCraTes UK?
 * It’s a safe space to discover and learn about software craft and testing, there are no subjects out of bounds (excepting code of conduct) 
 * It’s an unconference which means its run on self-organising principles with the agenda crowdsourced
