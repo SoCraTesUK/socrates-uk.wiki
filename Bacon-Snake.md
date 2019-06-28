@@ -1,1 +1,1 @@
-TBD
+Callum Rogers did the session back in 2015, and here's the [wiki page](https://github.com/lscc/socrates-uk/wiki/"z2015-Session:-Baconsnake!") for that one.
