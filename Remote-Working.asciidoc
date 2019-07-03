@@ -16,4 +16,8 @@ Flipchart notes: https://imgur.com/a/Gz1j4US
 * https://github.com/justshiv/remote-first
 * https://stackoverflow.com/jobs/remote-developer-jobs
 
+Practical tips
 
+* If you like printing things off, writing on them and sticking them up on your wall so that you remember them (like I do), you can create a virtual version of this too so that when you aren't near your wall, you can still refer to them.
+
+* Try to work offline as much as you can (even when you have access to the internet). It helps during times when you don't have access to the internet e.g. when your internet goes down at home or your in some remote location and still need to work.
