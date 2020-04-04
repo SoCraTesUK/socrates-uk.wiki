@@ -28,6 +28,30 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 --> new idea goes here <--
 
+## The Day
+
+| Schedule        | Activity |
+| -----------     | ----------- |
+| 9am             | Shared breakfast and arrival |
+| 9.30am          | Opening and marketplace |
+| 10.30am-11.30am | Session 1 |
+| 11.45am-12.45pm | Session 2 |
+| -----------     | ----------- |
+| 12.45pm-2.30pm  | Lunch break |
+| -----------     | ----------- |
+| 2.30pm-3.30pm   | Session 3 |
+| 3.45pm-4.45pm   | Session 4 |
+| -----------     | ----------- |
+| 5.00pm-5.30pm   | Closing and retro |
+| -----------     | ----------- |
+| 7pm onward      | Optional evening sessions (games, etc) |
+
+We will use the following tools (get your ticket to get access):
+* [Discord](https://discordapp.com/) for voice only breakout rooms, sharing links and resources. Server: SoCraTes UK 2020 Digital Spring.
+* [Mural](https://mural.co/) for the board, Schedule, Avatars and Digital Rooms
+* [Zoom](https://zoom.us/) for Video Conferencing. You do not need an account but there is a client to install on first access.
+
+
 ## Session Artifacts
 
-Share here any links to outcome of session
+Share here any links to outcome of sessions
