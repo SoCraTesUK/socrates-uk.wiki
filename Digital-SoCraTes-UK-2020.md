@@ -50,6 +50,7 @@ We will use the following tools (get your ticket to get access):
 * [Discord](https://discordapp.com/) for voice only breakout rooms, sharing links and resources. Server: SoCraTes UK 2020 Digital Spring.
 * [Mural](https://mural.co/) for the board, Schedule, Avatars and Digital Rooms
 * [Zoom](https://zoom.us/) for Video Conferencing. You do not need an account but there is a client to install on first access.
+* [Kudobox](http://kudobox.co/) for kudos cards
 
 
 ## Session Artifacts
