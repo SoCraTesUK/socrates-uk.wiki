@@ -1,4 +1,4 @@
-Organisation for SoCraTes UK 2019 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2023 is well underway (next, we're updating this wiki!). We will be using this wiki to help you self-organise and capture information about the event.
 
 * **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
 
