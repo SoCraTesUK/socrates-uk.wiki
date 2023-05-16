@@ -41,6 +41,16 @@ Bear in mind taxis often only take cash.
 
 # Previous years
 
+## 2020 - 2022
+
+Various online editions, details soon.
+
+## 2019
+
+* [[People|z2019 whoami]]
+* [[People|editions/2019/z2019 whoami]]
+* [People](editions/2019/z2019 whoami)
+
 ## 2018
 
 * [[People|z2018 whoami]]
