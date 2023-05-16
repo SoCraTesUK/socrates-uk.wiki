@@ -18,7 +18,7 @@
 
 ### Miscellaneous:
 
-* [x] notepads for note taking
-* [x] pens for notepads
+* [ ] notepads for note taking
+* [ ] pens for notepads
 * [ ] stickers for name badges
-* [x] normal-sized sticky tape
+* [ ] normal-sized sticky tape
