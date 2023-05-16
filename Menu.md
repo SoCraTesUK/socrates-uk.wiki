@@ -5,4 +5,4 @@ Meal times:
 * Lunchtime 12-2pm
 * Dinner 7-9pm
 
-First, let us know [your preferences](https://form.typeform.com/to/A6IlY6A1) before Wed 25th May - we'll confirm the menus with the venue shortly.
+First, let us know [your preferences](https://form.typeform.com/to/A6IlY6A1) before Wed 24th May - we'll confirm the menus with the venue shortly.
