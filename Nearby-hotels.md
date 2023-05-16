@@ -1,4 +1,0 @@
-- [Horsley Park](http://www.deverevenues.co.uk/en/venues/horsley-park) 0871 222 4806 – 15 minutes
-- [Hartsfield Manor](http://www.deverevenues.co.uk/en/venues/hartsfield-manor) 0871 222 4802 – 20 minutes
-- [Burford Bridge Hotel](http://www.mercure.com/gb/hotel-6635-mercure-box-hill-burford-bridge-hotel/index.shtml) 02076600684 – 15 minutes
-- [Guildford Harbour Hotel](http://www.guildford-harbour-hotel.co.uk/) 01483 792 300

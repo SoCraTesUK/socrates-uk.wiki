@@ -16,33 +16,33 @@ Here's your guide to attending SoCraTes UK.
 Refresh your mind about the [Code of Conduct](https://socratesuk.org/code_of_conduct.html) to help make life better for everyone at the conference.
 
 ### Photography
-We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a yellow lanyard, even if you don't intend on sharing them.
+We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some TBC lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a TBC lanyard, even if you don't intend on sharing them.
 
 ## Step 2: Get excited about the Open Space
-SoCraTes is run as an Open Space. Our lovely facilitators have prepared a [message](https://github.com/lscc/socrates-uk/wiki/A-Message-from-the-Facilitators) for you on how to prepare.
+SoCraTes is run as an Open Space. Our lovely facilitators have prepared a [[message|A-Message-from-the-Facilitators]] for you on how to prepare.
 
 We'll be at the venue for three nights, and we want you all to enjoy yourselves and relax in the evenings so your minds are fresh for the daytime. Aside from hitting the bar, ask yourself: what would you like to do with a whole load of other software crafters? Are you a musician or a board game fanatic? Do you have a cool project you'd like to work on as a team? Shout about it on the [[Evening Events]] page.
 
 ## Step 3: Notify us of any special requirements
-If you have any serious allergies or other special requirements, please [notify the organisers](https://socratesuk.org/contact.html) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [here](https://github.com/lscc/socrates-uk/wiki/Menu).
+If you have any serious allergies or other special requirements, please [tell us your preferences](https://form.typeform.com/to/A6IlY6A1) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [[here|Menu]].
 
 ## Step 4: Start Communicating
 
 There are a number of channels where communication around SoCraTes UK takes place. These are:
 
-* **Twitter Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive) (be sure to check [last year's tweets](https://twitter.com/search?l=&q=%23SoCraTesUK%20since%3A2018-06-01%20until%3A2018-06-30&src=typd))
-
-* [**Slack**](https://slack.softwarecrafters.org/) (channel #socratesuk)
+* [**Slack**](https://slack.softwarecrafters.org/) (channel #ev_socratesuk)
 
 * **[[Wiki|Home]]**
 
-We highly recommend that you get involved in both (if you haven’t already) as it is a great way to get into the spirit of the event and meet people on the journey to the event.
+* Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [twitter](https://twitter.com/hashtag/SoCraTesUK) (be sure to check [previous year's posts](https://twitter.com/search?l=&q=%23SoCraTesUK%20since%3A2019-06-01%20until%3A2019-06-30&src=typd)), etc
+
+We highly recommend that you get involved in all (if you haven’t already) as it is a great way to get into the spirit of the event and meet people on the journey to the event.
 
 **As a first step, why not introduce yourself on the [[whoami]] page.**
 
 ## Step 5: Figure out how you're going to get there
 
-SoCraTes UK 2019 starts at **5pm** on **Thursday 6th June**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 4:30pm). Perhaps it's time to start booking train tickets. You're aiming for **Dorking station**. From there, there is a very infrequent [bus](https://citymapper.com/directions?endaddress=Guildford+Road%2C+Wotton%2C+Dorking%2C+UK&endcoord=51.210908%2C-0.395904&endname=Wotton+House&set_region=uk-london&startcoord=51.240928%2C-0.324251&startname=Dorking) to the venue, it's recommended you share a taxi. Those can be found right outside the station. Dorking Deepdene is a sister station just around the corner. Find more details on how to get there on the [website](https://socratesuk.org/location.html) and [wiki] (https://github.com/lscc/socrates-uk/wiki#travel)
+SoCraTes UK 2023 Open Space starts at **6.15pm** on **Thursday 1th June**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 5:45pm). Perhaps it's time to start booking train tickets. You're aiming for **Swindon (Wilts) station**. From there, there is a very infrequent [[bus|Local buses]] to the venue, it's recommended you share a taxi. Those can be found right outside the station. Find more details on how to get there on the [website](https://socratesuk.org/location.html).
 
 **Note: Let us know if you arrive late so we can tell the hotel to keep reception open for you (flight numbers will help if applicable).**
 
@@ -56,18 +56,18 @@ To share transport, conversation and cost, add your journey details to [[arrival
 
 ## Step 6: Pack the things you need
 
-There’s a [[Travel Checklist]] which contains the essentials that you need to bring. Of course, you may wish to bring other things as well (board games, musical instruments, etc.). Please note that the venue has a gym, a swimming pool with sauna, steam room and hot tub as well as delightful grounds to walk or run through.
+There’s a [[Travel Checklist]] which contains the essentials that you need to bring. Of course, you may wish to bring other things as well (board games, musical instruments, etc.). Please note that the venue has a gym, a swimming pool with sauna, steam room and hot tub as well as a tennis court and delightful grounds to walk or run through.
 
 ## Step 7: Checking in
 
-There is no need for you to print your ticket for the event. The hotel will have your name at reception and you will be able to check-in as you would anywhere else. If you are sharing your room, you have either told us your preference for whom to share with or we have placed you in a room with someone that didn't state a preference.
+There is no need for you to print your ticket for the event. The hotel will have your name at reception and you will be able to check-in as you would anywhere else. If you are sharing your room, you will have told us with whom.
 
-Once checked in, you will be directed to your room. Rooms are down the corridor to the right of reception. Once you have dropped your stuff off in the room and are ready to join the event, head down the corridor to the left of reception and find the main **Wotton 1** room (past the bar and restaurant).
+Once checked in, you will be directed to your room. Rooms are down the corridor to the right of reception. Once you have dropped your stuff off in the room and are ready to join the event, head down the corridor to the left of reception and find the main **TBC** room (past the bar and restaurant).
 
 ## Step 8: Familiarise yourself with the schedule
 
 ### Thursday
-The introduction session will start at 17:00. This will kick off the event, introduce the concepts and logistics of the conference, and give you a chance to meet the people you will be spending time with over the duration of the conference.
+The introduction session will start at 18:15. This will kick off the event, introduce the concepts and logistics of the conference, and give you a chance to meet the people you will be spending time with over the duration of the conference.
 
 Dinner is also provided on Thursday from 7-9pm.
 
@@ -76,12 +76,12 @@ These are the main event days. Both days follow the same format:
 
 | Time        | Activity             |
 |-------------|----------------------|
-| 7:00-10:00  | Breakfast            |
-| 9:00-10:00  | Marketplace          |
-| 10:00-13:00 | Morning Sessions     |
-| 12:30-14:30 | Lunch                |
-| 14:00-17:00 | Afternoon Sessions   |
-| 17:00-19:00 | Evening news & break |
+| 7:00-9:00   | Breakfast            |
+| 9:15-15:00  | Marketplace          |
+| 10:30-12:30 | Morning Sessions     |
+| 12:30-14:00 | Lunch                |
+| 14:00-18:00 | Afternoon Sessions   |
+| 18:15-19:15 | Evening news & break |
 | 19:00-21:00 | Dinner               |
 |             | Evening activities   |
 
@@ -90,7 +90,7 @@ The sessions and activities are open to all possibilities, if you want to do som
 ### Sunday
 Sunday is a time for reflection and conversation. There’s no planned activity on this day, however there’s usually a walk for anyone who wants to join. Apart from the walk, you are free to make any use of the space that you want. We do have all the meeting rooms so feel free to organise further session. Breakfast and lunch are provided at the usual times.
 
-Checkout out ends at 11:00 on Sunday. If you intend on going on the walk you should checkout early and leave your bags with reception. If you want to avoid the queues to checkout on Sunday then you can settle your bill the night before.
+Checkout out ends at TBC on Sunday. If you intend on going on the walk you should checkout early and leave your bags with reception. If you want to avoid the queues to checkout on Sunday then you can settle your bill the night before.
 
 ## Step 9: Enjoy the conference
 

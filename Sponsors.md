@@ -1,3 +1,15 @@
+## 2023
+
+* [redgate](https://www.red-gate.com)
+* [industrial logic](https://www.industriallogic.com)
+
+## 2019
+
+* [Codurance](https://codurance.com/)
+* [Armakuni](https://armakuni.com/)
+* [Zopa](https://www.zopa.com/)
+* [Runpath](https://www.runpath.com/)
+
 ## 2016
 * [Novoda](https://www.novoda.com/)
 * [JetBrains](https://www.jetbrains.com/)

@@ -1,14 +1,14 @@
-Organisation for SoCraTes UK 2023 is well underway (next, we're updating this wiki!). We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2023 is well underway. We will be using this wiki to help you self-organise and capture information about the event.
 
-* **Hashtag:** [#socratesUK](https://twitter.com/hashtag/SoCraTesUK) (case-insensitive)
+* Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [twitter](https://twitter.com/hashtag/SoCraTesUK), etc.
 
-* [**Slack**](https://slack.softwarecrafters.org/) (channel #socratesuk)
+* [**Slack**](https://slack.softwarecrafters.org/) (channel #ev_socratesuk)
 
-* [**Guide to attending**](https://github.com/lscc/socrates-uk/wiki/Attending-SoCraTes-UK)
+* **[[Guide to attending|Attending-SoCraTes-UK]]**
 
-* [**Organiser's announcements**](https://github.com/lscc/socrates-uk/wiki/Organisers'-announcements) 
+* **[[Organisers'-announcements]]**
 
-## 2019
+## 2023
 
 ### Contacts
 
@@ -18,15 +18,11 @@ Organisation for SoCraTes UK 2023 is well underway (next, we're updating this wi
 
 * **[Code of Conduct](https://socratesuk.org/code_of_conduct.html)**: rules on how to make this an inclusive event
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
-* **[[Marketplace]]**: pictures of the current market place
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Lightning Talks]]**: get your point across in five minutes or less
 * **[[Evening Events]]**: things to do from 5pm to 9am
-* **[[2019 Sessions]]**: Blog posts, photos and everything else produced during the conference
-
-### Day Pass holders
-
-* **[[Nearby hotels]]**
+* **[[Marketplace]]**: pictures of the current market place
+* **[[2023 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Travel
 
@@ -48,8 +44,8 @@ Various online editions, details soon.
 ## 2019
 
 * [[People|z2019 whoami]]
-* [[People|editions/2019/z2019 whoami]]
-* [People](editions/2019/z2019 whoami)
+* [Programme](https://scrts.de/socratesuk2019/)
+* **[[z2019 Sessions]]**: Blog posts, photos, and everything else produced during the conference
 
 ## 2018
 
