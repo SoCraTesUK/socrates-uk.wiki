@@ -8,6 +8,17 @@ Alexandra House contact details
 
 It'll keep things tidy here if you put your handles (slack, mastodon, etc) on the [[whoami]] page, and reference/link your name here
 
+## Wednesday 31 May
+
+Name              | Travelling by | Time of arrival     | Comments
+------------------|--------------|---------------------|-----------------------
+_who_ | _how_ | _when_ | _comment_
+Someone (@handle) | Train | 12.34 | Looking to share a cab from Swindon Railway Station
+
+## Thursday 1st June
+
+## Wednesday 31 May
+
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
