@@ -17,8 +17,6 @@ Someone (@handle) | Train | 12.34 | Looking to share a cab from Swindon Railway 
 
 ## Thursday 1st June
 
-## Wednesday 31 May
-
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
