@@ -76,7 +76,7 @@
 
 [Lighting Talks](https://github.com/lscc/socrates-uk/wiki/Lighting-Talks)
 
-[[Day 1 Retrospective]]
+[[Day 1 Retrospective|z2019 Day 1 Retrospective]]
 
 [Drunken Mob Programming - Conway's Game of Life](https://github.com/lscc/socrates-uk/wiki/Drunken-Mob-Programming)
 [Algorithmic Music Session](https://github.com/lscc/socrates-uk/wiki/Algorithmic-music-session)
