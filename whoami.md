@@ -19,6 +19,8 @@ Tell us who you are :)
 * I'm a fan of [Liberating Structures](https://www.liberatingstructureslondon.org.uk/what-are-liberating-structures) and generally I'm interested in how to make organisations work well
 * I'm interested in talking about developing developers and engineers -- apprenticeships, career pathways, helping people to have fruitful and fulfilling careers
 
+***
+
 Dom Taylor (not big on socials, including GitHub)
 
 * Full stack developer at Government Digital Service
