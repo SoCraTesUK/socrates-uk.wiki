@@ -19,7 +19,7 @@ Refresh your mind about the [Code of Conduct](https://socratesuk.org/code_of_con
 We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some TBC lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a TBC lanyard, even if you don't intend on sharing them.
 
 ## Step 2: Get excited about the Open Space
-SoCraTes is run as an Open Space. Our lovely facilitators have prepared a [[message|A-Message-from-the-Facilitators]] for you on how to prepare.
+SoCraTes is run as an Open Space. Our lovely team have prepared a [[message|A-Message-from-the-Facilitator-And-Organisers]] for you on how to prepare.
 
 We'll be at the venue for three nights, and we want you all to enjoy yourselves and relax in the evenings so your minds are fresh for the daytime. Aside from hitting the bar, ask yourself: what would you like to do with a whole load of other software crafters? Are you a musician or a board game fanatic? Do you have a cool project you'd like to work on as a team? Shout about it on the [[Evening Events]] page.
 
