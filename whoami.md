@@ -29,7 +29,7 @@ Dom Taylor (not big on socials, including GitHub)
 * Mostly know JavaScript but working 80% in Java at GDS; still kinda hate using Typescript, but keen to be converted if there are any evangelists attending Socrates!
 * Interest in helping create better paths into software development for disadvantaged groups
 
-[Chris Jejnkins](https://github.com/cdpjenkins)
+[Chris Jenkins](https://github.com/cdpjenkins)
 
 * Software Engineer living in Oxfordshire, UK.
 * I've been to SoCraTes UK several times before and it is, without doubt, my favourite conference.
