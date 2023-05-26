@@ -20,5 +20,5 @@
 
 * [ ] notepads for note taking
 * [ ] pens for notepads
-* [ ] stickers for name badges
+* [x] stickers for name badges
 * [ ] normal-sized sticky tape
