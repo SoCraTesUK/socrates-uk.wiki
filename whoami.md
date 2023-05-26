@@ -29,6 +29,15 @@ Dom Taylor (not big on socials, including GitHub)
 * Mostly know JavaScript but working 80% in Java at GDS; still kinda hate using Typescript, but keen to be converted if there are any evangelists attending Socrates!
 * Interest in helping create better paths into software development for disadvantaged groups
 
+[Chris Jejnkins](https://github.com/cdpjenkins)
+
+* Software Engineer living in Oxfordshire, UK.
+* I've been to SoCraTes UK several times before and it is, without doubt, my favourite conference.
+* I'm mainly a backend Kotlin engineer these days and often spend my days knee-deep in Kafka and Terraform as well. I'm interested in learning how to make the tech that we use easier to work with, especially for newcomers.
+* I appear to have developed an interest in retro computing oriented around the Atari ST that I used to have when I was a kid and around the associated emulators, operating systems and tools that are still under development for that platform.
+* I'm trying to get back into embedded development as a hobby and can be found spending my evenings writing C++ code to make various Raspberry Pi Pico based devices that I have acquired recently do fun things.
+* There are a million more things that I am interested in learning, from languages likes TypeScript, Rust and ARM assembly language, to Domain Driven Design, to mobile development...
+
 #### Previous Editions
 
 **[[z2019-whoami]]**
