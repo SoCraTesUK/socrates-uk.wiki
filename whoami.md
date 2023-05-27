@@ -40,7 +40,7 @@ Dom Taylor (not big on socials, including GitHub)
 
 ***
 
-[Raimo Radczewski](https://github.com/rradczewski/)
+[Raimo Radczewski](https://github.com/rradczewski/) (@rradczewski on twitter, [slack](https://softwarecrafters.slack.com/team/U0A7W1554) etc)
 
 * Freelance Software Engineer / Technical Agile Coach from Germany running community hubs like coderetreat.org and softwarecraft.org
 * My 3rd time to SoCraTes UK, looking forward to seeing y'all again!
