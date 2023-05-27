@@ -38,6 +38,18 @@ Dom Taylor (not big on socials, including GitHub)
 * I'm trying to get back into embedded development as a hobby and can be found spending my evenings writing C++ code to make various Raspberry Pi Pico based devices that I have acquired recently do fun things.
 * There are a million more things that I am interested in learning, from languages likes TypeScript, Rust and ARM assembly language, to Domain Driven Design, to mobile development...
 
+***
+
+[Raimo Radczewski](https://github.com/rradczewski/)
+
+* Freelance Software Engineer / Technical Agile Coach from Germany running community hubs like coderetreat.org and softwarecraft.org
+* My 3rd time to SoCraTes UK, looking forward to seeing y'all again!
+* I'm usually all about the culture aspects around XP/Software Craft, but have been doing a lot of hands-on again for the past few years
+* Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I could bring
+* Always interested in the nitty-gritty of software architecture with a fare share of experience around DDD, EventSourcing, Hexagonal etc.
+* My professional obsession lately is renovatebot and how it keeps repos (e.g. like my [kata-bootstraps](https://github.com/rradczewski/kata-bootstraps) up-to-date automatically). 
+* Hobby-wise, I've been fiddling with ESP32's for a bit and got very involved with 3D printing and CAD design
+
 #### Previous Editions
 
 **[[z2019-whoami]]**
