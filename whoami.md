@@ -29,6 +29,8 @@ Dom Taylor (not big on socials, including GitHub)
 * Mostly know JavaScript but working 80% in Java at GDS; still kinda hate using Typescript, but keen to be converted if there are any evangelists attending Socrates!
 * Interest in helping create better paths into software development for disadvantaged groups
 
+***
+
 [Chris Jenkins](https://github.com/cdpjenkins)
 
 * Software Engineer living in Oxfordshire, UK.
@@ -49,6 +51,16 @@ Dom Taylor (not big on socials, including GitHub)
 * Always interested in the nitty-gritty of software architecture with a fare share of experience around DDD, EventSourcing, Hexagonal etc.
 * My professional obsession lately is renovatebot and how it keeps repos (e.g. like my [kata-bootstraps](https://github.com/rradczewski/kata-bootstraps) up-to-date automatically). 
 * Hobby-wise, I've been fiddling with ESP32's for a bit and got very involved with 3D printing and CAD design
+
+***
+
+[Chris Simon](https://github.com/chrissimon-au) (T: [@chrissimonau](https://twitter.com/ChrisSimonAu), M: [@ChrisSimonAu@hachyderm.io](https://hachyderm.io/@ChrisSimonAu)) 
+
+* Coach/Consultant from Australia with a focus(??) on startups, (lower-case) agility, technical leadership, DDD, TDD, Systems Thinking, System Architecture etc
+* Mostly work in advisory/coaching/training but very hands on with my [open source project, Contextive](https://github.com/dev-cycles/contextive)
+* Currently in Europe for 7 weeks bouncing between conferences and meetups, speaking at some, attending others.  First time at SocratesUK, super excited.
+* Formerly a startup CTO, now very interested in breaking down barriers between 'tech' and 'business' in both directions - empowering devs to inform business strategy and educating others in how to think about technical risk and opportunity 
+* Would love to retire the technical debt metaphor... pondering something related to public health/illness etc.
 
 #### Previous Editions
 
