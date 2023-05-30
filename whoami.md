@@ -62,6 +62,18 @@ Dom Taylor (not big on socials, including GitHub)
 * Formerly a startup CTO, now very interested in breaking down barriers between 'tech' and 'business' in both directions - empowering devs to inform business strategy and educating others in how to think about technical risk and opportunity 
 * Would love to retire the technical debt metaphor... pondering something related to public health/illness etc.
 
+***
+
+[Tom Oram](https://github.com/tomphp) (T: [@tomphp](https://twitter.com/tomphp), L: [Tom Oram](https://uk.linkedin.com/in/tom-oram-022a1234) M: [@tomoram@hachyderm.io](https://hachyderm.io/@tomoram)) 
+
+* Lead Consulting Engineer at Armakuni
+* Love all aspects of software, with Domain-Driven Design and Function Programming being some favourites
+* Have been to SoCraTes UK several times and used to be much more active in communities, but COVID lockdowns and having a small child caused me to fall out of touch with a lot of of the wider scene. I'm really looking forward to reconnecting!
+* I am coming to SoCraTes UK this year with some questions that I'm looking forward to hearing other peoples' opinions on - I will add then to the incubation page shortly. I also want to write code with people!
+
+
+
+
 #### Previous Editions
 
 **[[z2019-whoami]]**
