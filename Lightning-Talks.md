@@ -4,6 +4,7 @@ Lightning talks should be five minutes or less in length.
 
 Name                        | Title
  ---------------------------|--------------------------------------------------
+[Tom Westmacott](https://github.com/Sam0ht) | You Ain't Gonna Need It!
 Someone | A cool topic to talk about for a while
 
 [[z2019-Lightning-Talks]]
