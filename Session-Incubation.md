@@ -54,6 +54,7 @@ I propose a radical reframe of the situation - rather than 'debt' (which can be 
 I'd like to facilitate a brainstorming session to explore this metaphor further and see if it resonates and if we can start changing the conversation about this crippling condition.
 
 **Interested:** 
+
 ---
 
 ### Living & Embedded Domain Knowledge Documentation
@@ -64,7 +65,8 @@ Inspired by the concept of the [Ubiquitous Language]() from Domain-Driven Design
 
 I'd like to demo this tool, explain its rationale, canvas ideas for future direction/features and invite collaborators to join me in building an ecosystem of tooling that supports this goal of helping developers better understand the domains they're working in.
 
-**Interested:** 
+**Interested:**
+
 ---
 
 --> Next idea goes here <--
