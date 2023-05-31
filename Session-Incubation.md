@@ -51,7 +51,7 @@ Martin Fowler's [Technical Debt Quadrant](https://martinfowler.com/bliki/Technic
 
 I propose a radical reframe of the situation - rather than 'debt' (which can be borrowed to gain leverage/speed), we should think of it in terms of health & wellness - or alternatively sickness, illness and disease. One can get sick due to bad hygiene (Fowler's reckless debt), but one can even get sick when taking precautions (prudent/inadvertant). One would never deliberately get sick in order to get somewhere faster, but one _might take the risks of getting sick_ to do so (e.g. not wearing a mask) (prudent/deliberate).  This changes the conversation from taking on _debt_ to taking on _risk of illness_ - with potentially disastrous & uncontrollable consequences.
 
-I'd like to facilitate a brainstorming session to explore this metaphor further and see if it resonates and if we can start changing the conversation about this crippling condition.
+I'd like to facilitate a brainstorming session to explore this metaphor further and see if it resonates and if we can start changing the conversation about this debilitating condition.
 
 **Interested:** 
 
