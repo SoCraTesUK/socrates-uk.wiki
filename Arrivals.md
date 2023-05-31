@@ -14,7 +14,7 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Raimo (@rradczewski) | Train | 18:15 | Looking to share a cab from Swindon Railway Station
-Chris (@chrissimonau) | Train | 19:19 | Looking to share a cab from Swindon Railway Station
+Chris (@chrissimonau) | Train | 19:27 | Looking to share a cab from Swindon Railway Station
 
 ## Thursday 1st June
 
