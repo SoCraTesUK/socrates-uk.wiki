@@ -69,6 +69,38 @@ I'd like to demo this tool, explain its rationale, canvas ideas for future direc
 
 ---
 
+### Programming for All? (Discussion / Brainstorming)
+
+*Hosted by [Tom Westmacott](https://github.com/Sam0ht)*
+
+To some of us programming comes relatively easily.  However others find it extremely difficult to get to grips
+with the basics of programming.  In a world where the ability to write code is increasingly relevant and more and more
+people are interested in learning, this raises questions about the accessibility of programming and how it could be
+ increased.
+
+I have coached a number of colleagues new to programming, and am aware of my struggles to teach and some of their
+ struggles to learn, hence my interest in these questions:
+
+What are the best ways to teach programming to a newcomer?
+- What order to introduce concepts
+- Individual vs group tuition
+- Supporting a student's 'eccentric' approach vs encouraging a more conventional style
+
+What are the 'hard parts' of programming, and how could we ameliorate them?
+- Use of '=' to _assign_ a new value to a variable, statements like `a = a + 1`
+- [] and ()
+- Pass by value vs pass by reference
+- Expression evaluation order
+- Calling a method for effect vs to receive a return value
+- Loops and local scope
+
+There is a possible follow-on activity to try to create a language/environment that implements some fixes to the
+identified stumbling blocks. 
+
+**Interested:**
+
+---
+
 --> Next idea goes here <--
 
 ---
