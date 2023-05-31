@@ -9,3 +9,10 @@ We will live-code the transformation.  The demonstration is a starting-point for
 
 We are expecting the participants to already know some Kotlin.  However, if there are any language features you don't recognise, shout and we'll explain them.
 
+
+***
+
+
+If you're planning to attend, please jot down your experience with Java and Kotlin, and what you're hoping to learn from the session.
+
+* (Example): 5 years experience with Java, 2 with Kotlin.  I want to learn how convert an app that frobbles the boonwazzles from Java to Kotlin
