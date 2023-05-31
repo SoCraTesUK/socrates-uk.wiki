@@ -41,7 +41,31 @@ Has the industry out-grown the expert crafters and does it just want competent p
 **Interested:**
 
 ---
+### Is our code in technical debt, or is it actually sick?
 
+*Hosted by [Chris Simon](https://github.com/chrissimon-au)*
+
+Since [Ward Cunningham famously introduced the Technical Debt Metaphor](http://wiki.c2.com/?TechnicalDebt) (a metaphor chosen not for its aptness but for its relevance to the project he happened to be working on at the time) it has been used and abused by technical and non-technical folk alike - to justify shortcuts, explain delays, to gripe, groan and grieve, sometimes all at once. Although he has [attempted to clarify](http://wiki.c2.com/?WardExplainsDebtMetaphor) it is still a source of great confusion & frustration for many devs and businesses.
+
+Martin Fowler's [Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) is a helpful framing for encouraging folk to avoid 'reckless' debt, and to quickly pay down 'prudent' debt (deliberate or inadvertant), but despite his efforts the industry seems rife with 'loans' that will never be paid down, often so much debt that it seems impossible to deal with - and so it never is.
+
+I propose a radical reframe of the situation - rather than 'debt' (which can be borrowed to gain leverage/speed), we should think of it in terms of health & wellness - or alternatively sickness, illness and disease. One can get sick due to bad hygiene (Fowler's reckless debt), but one can even get sick when taking precautions (prudent/inadvertant). One would never deliberately get sick in order to get somewhere faster, but one _might take the risks of getting sick_ to do so (e.g. not wearing a mask) (prudent/deliberate).  This changes the conversation from taking on _debt_ to taking on _risk of illness_ - with potentially disastrous & uncontrollable consequences.
+
+I'd like to facilitate a brainstorming session to explore this metaphor further and see if it resonates and if we can start changing the conversation about this crippling condition.
+
+**Interested:** 
+---
+
+### Living & Embedded Domain Knowledge Documentation
+
+*Hosted by [Chris Simon](https://github.com/chrissimon-au)*
+
+Inspired by the concept of the [Ubiquitous Language]() from Domain-Driven Design, I've been working for a while on an open source project called [Contextive](https://contextive.tech) to embed domain definitions in all the places we work. It's started with the IDE (VSCode), offering auto-complete and hover wherever the terms are found (in code, comments, documentation, etc.) and am expanding to the places we have conversations - e.g. a slackbot that replies periodically with reminders of what domain words mean in a given context.
+
+I'd like to demo this tool, explain its rationale, canvas ideas for future direction/features and invite collaborators to join me in building an ecosystem of tooling that supports this goal of helping developers better understand the domains they're working in.
+
+**Interested:** 
+---
 
 --> Next idea goes here <--
 
