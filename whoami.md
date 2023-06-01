@@ -92,7 +92,15 @@ Dom Taylor (not big on socials, including GitHub)
 - I'm interested in learning a functional language, the cognitive aspects of programming, BDD, DDD, architecture, CI/CD, continuous improvement of everything, formal methods of programming, sustainability and ethics in IT.
 - In my free time I craft soft wear - I knit, crochet, spin, sew, embroider, or learn about those things.
 
+***
 
+[Kit Maywood](https://github.com/kittsville) (T: [@kittsville](https://twitter.com/kittsville))
+
+- I'm a backend developer living in West London
+- I've been to SoCraTes UK once before in 2019
+- I've primarily written Scala my whole career with occasional TS/Terraform/Node
+- I got into programming writing PHP and use Python for personal websites and IoT projects
+- I also like cycling, bouldering, clubbing, hiking, homebrew and weird films
 
 #### Previous Editions
 
