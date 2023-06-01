@@ -104,7 +104,7 @@ Dom Taylor (not big on socials, including GitHub)
 
 ***
 
-[Clare Sudbery](https://medium.com/a-woman-in-technology/sudbery-software-engineering-ltd-f78d563fcbd6)
+[Clare Sudbery](https://medium.com/a-woman-in-technology/sudbery-software-engineering-ltd-f78d563fcbd6) (G: [claresudbery](https://github.com/claresudbery/), L: [claresudbery](https://www.linkedin.com/in/clare-sudbery-she-her-35939540/), M: [claresudbery](https://mastodon.social/@claresudbery))
 
 - I'm an independent technical coach living in Manchester, UK with 2 cats, 2 dogs, 2 kids and a journalist...
 - ...except that one of the kids is not only officially Grown Up, but his girlfriend is incubating MY FIRST GRANDCHILD
