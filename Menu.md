@@ -2,9 +2,9 @@
 Water, Coffee and Tea is provided throughout the day and there is a snack available during the morning and afternoon.
 Meal times:
 * Breakfast  7-9am
-Thu Lunch 13.00-14.00
-Fri/Sat/Sun Lunch 12.30-13.30
-Thu/Fri/Sat Dinner 19.00-21.00
+* Thu Lunch 13.00-14.00
+* Fri/Sat/Sun Lunch 12.30-13.30
+* Thu/Fri/Sat Dinner 19.00-21.00
 
 Please ensure to arrive in good time; food is a buffet and will be taken away for hygiene reasons once the sitting is over.
 
