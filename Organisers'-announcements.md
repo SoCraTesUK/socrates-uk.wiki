@@ -2,10 +2,11 @@
 ## Organisers
 * Matthew is the facilitator.
 * The organisers are: Amélie, Ian, Juke, Nick, Oscar and Seb.
-* When we're on duty, we'll wear a lanyard so you can recognise us easily. Contact us with any questions or concerns.
+* When we're on duty, we'll wear a blue/purple lanyard so you can recognise us easily. Contact us with any questions or concerns.
 ## Venue
 * The fire exits are clearly marked, we do not expect any test alarms so please exit if there is an alarm. There are toilets downstairs and between reception and the bedrooms. 
 * The furniture in the rooms can be re-arranged as you need, please ask the venue staff for help before you dismantle any furniture e.g. the tables in the small rooms have latches to pull them apart.
+* The key card for the rooms are quite sensitive: avoid having them near phones & credit cards.
 * Please don't use tape on the walls, the paint will come off. Sticky notes are fine.
 * We don't anticipate any issues but the venue is used by other guests as well. Please be mindful of not leaving valuables unattended.
 * Please treat the staff, other guests and the venue with respect, we do want to come back next year!
@@ -30,5 +31,5 @@ New venue! We're not yet sure what mobile reception is around here, and there is
 ## Wiki
 * Use the wiki! Especially for capturing what happens in sessions
 ## Starting time Friday morning
-* We start at 9am in the main room with the marketplace
+* We start at 9.15am in the Wotton room with the marketplace
 ## Finally, have fun!
