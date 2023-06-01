@@ -22,4 +22,5 @@ Juke | Train | 18:30 | Looking to share a cab from Swindon Railway Station
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+Gabriel (@gbirke) | Train | 17.08 | Looking to share a cab from Swindon Railway Station
 Someone (@handle) | Train | 12.34 | Looking to share a cab from Swindon Railway Station
