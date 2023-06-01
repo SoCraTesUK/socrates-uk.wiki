@@ -13,5 +13,9 @@ We are expecting the participants to already know some Kotlin.  However, if ther
 ***
 
 The repository for the session's example is on [GitHub](https://github.com/npryce/learn-you-a-kotlin) - we were working through Part 4
-
 We pushed our changes to the [socrates-23](https://github.com/npryce/learn-you-a-kotlin/tree/socrates-23) branch.
+
+You can find out more about the book "Java to Kotlin: a Refactoring Guidebook" here: https://java-to-kotlin.dev/
+
+Duncan's YouTube channel is here: https://www.youtube.com/channel/UCWZnyGwHUjIcP2mdz2B5qzQ
+
