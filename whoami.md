@@ -102,6 +102,19 @@ Dom Taylor (not big on socials, including GitHub)
 - I got into programming writing PHP and use Python for personal websites and IoT projects
 - I also like cycling, bouldering, clubbing, hiking, homebrew and weird films
 
+***
+
+[Clare Sudbery](https://medium.com/a-woman-in-technology/sudbery-software-engineering-ltd-f78d563fcbd6)
+
+- I'm an independent technical coach living in Manchester, UK with 2 cats, 2 dogs, 2 kids and a journalist...
+- ...except that one of the kids is not only officially Grown Up, but his girlfriend is incubating MY FIRST GRANDCHILD
+- ...oh, and he (my eldest) is a [professional circus performer](https://www.instagram.com/felixfoggcircus/?hl=en) #ProudMum
+- On the tech front, I'm liable to get excited about mob/ensemble programming, TDD, CI/CD, trunk-based development and refactoring
+- ...but I'm also just easily excited, about everything from Scrabble to surds.
+- I like to sing the blues.
+- I'm easy to spot because I appear to be astonishingly well coordinated, but actually it's just that my favourite colour is turquoise.
+- #ActuallyAutistic
+
 #### Previous Editions
 
 **[[z2019-whoami]]**
