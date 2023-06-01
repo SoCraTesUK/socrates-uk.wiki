@@ -107,9 +107,9 @@ Dom Taylor (not big on socials, including GitHub)
 [Clare Sudbery](https://medium.com/a-woman-in-technology/sudbery-software-engineering-ltd-f78d563fcbd6) (G: [claresudbery](https://github.com/claresudbery/), L: [claresudbery](https://www.linkedin.com/in/clare-sudbery-she-her-35939540/), M: [claresudbery](https://mastodon.social/@claresudbery))
 
 - I'm an independent technical coach living in Manchester, UK with 2 cats, 2 dogs, 2 kids and a journalist...
-- ...except that one of the kids is not only officially Grown Up, but his girlfriend is incubating MY FIRST GRANDCHILD
+- ...except that one of the kids is not only officially Grown Up, but his girlfriend is incubating MY FIRST GRANDCHILD...
 - ...oh, and he (my eldest) is a [professional circus performer](https://www.instagram.com/felixfoggcircus/?hl=en) #ProudMum
-- On the tech front, I'm liable to get excited about mob/ensemble programming, TDD, CI/CD, trunk-based development and refactoring
+- On the tech front, I'm liable to get excited about mob/ensemble programming, TDD, CI/CD, trunk-based development and refactoring...
 - ...but I'm also just easily excited, about everything from Scrabble to surds.
 - I like to sing the blues.
 - I'm easy to spot because I appear to be astonishingly well coordinated, but actually it's just that my favourite colour is turquoise.
