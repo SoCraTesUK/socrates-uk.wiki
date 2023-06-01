@@ -18,7 +18,7 @@
 * Check meal times and food options on the [[Wiki|Menu]]. Each meal has vegetarian and vegan options and will be served as a buffet. You can join and leave as you wish.
 * Food will only be left out for a maximum of 2 hours, make sure to arrive well before this time for meals.
 ## Code of Conduct & Photography policy
-* Please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. We've hung them on the walls around and they're also on the website. Please do not photograph anyone with a TBC lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
+* Please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. We've hung them on the walls around and they're also on the website. Please do not photograph anyone with a yellow lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
 ## Drinking
 * The bar will serve alcohol during the night as long as people keep buying. Please drink responsibly. Drinks from the bar or during meals are charged individually, you can put them on your room and pay at checkout.
 * If you'd like an alcohol free session or space, please speak to the organisers and we will be happy to make it happen.

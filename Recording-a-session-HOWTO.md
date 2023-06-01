@@ -21,4 +21,4 @@ To make things quicker I suggest one of the following:
 * Photos of projected content/flipchart/post-its
 * Bullets of topics covered, things learnt, discovered
 * Links to materials or documentation
-* Photo of the session in progress (ask for permission and respect any TBC lanyards)
+* Photo of the session in progress (ask for permission and respect any yellow lanyards)

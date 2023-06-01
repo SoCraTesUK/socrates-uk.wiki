@@ -16,7 +16,7 @@ Here's your guide to attending SoCraTes UK.
 Refresh your mind about the [Code of Conduct](https://socratesuk.org/code_of_conduct.html) to help make life better for everyone at the conference.
 
 ### Photography
-We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some TBC lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a TBC lanyard, even if you don't intend on sharing them.
+We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a yellow lanyard, even if you don't intend on sharing them.
 
 ## Step 2: Get excited about the Open Space
 SoCraTes is run as an Open Space. Our lovely team have prepared a [[message|A-Message-from-the-Facilitator-And-Organisers]] for you on how to prepare.
@@ -62,7 +62,7 @@ There’s a [[Travel Checklist]] which contains the essentials that you need to 
 
 There is no need for you to print your ticket for the event. The hotel will have your name at reception and you will be able to check-in as you would anywhere else. If you are sharing your room, you will have told us with whom.
 
-Once checked in, you will be directed to your room. Rooms are down the corridor to the right of reception. Once you have dropped your stuff off in the room and are ready to join the event, head down the corridor to the left of reception and find the main **TBC** room (past the bar and restaurant).
+Once checked in, you will be directed to your room. Rooms are through the other side of the bar/restaurant (when you start from reception, to the right). Once you have dropped your stuff off in the room and are ready to join the event, head down the corridor to the left of reception and find the main Wroughton room: walk back towards reception (past the bar and restaurant) but turn right towards the coffee corner and follow the corridor to the left, through the wooden doors.
 
 ## Step 8: Familiarise yourself with the schedule
 
@@ -90,7 +90,7 @@ The sessions and activities are open to all possibilities, if you want to do som
 ### Sunday
 Sunday is a time for reflection and conversation. There’s no planned activity on this day, however there’s usually a walk for anyone who wants to join. Apart from the walk, you are free to make any use of the space that you want. We do have all the meeting rooms so feel free to organise further session. Breakfast and lunch are provided at the usual times.
 
-Checkout out ends at TBC on Sunday. If you intend on going on the walk you should checkout early and leave your bags with reception. If you want to avoid the queues to checkout on Sunday then you can settle your bill the night before.
+Checkout out ends at 11am on Sunday. If you intend on going on the walk you should checkout early and leave your bags with reception. If you want to avoid the queues to checkout on Sunday then you can settle your bill the night before.
 
 ## Step 9: Enjoy the conference
 
