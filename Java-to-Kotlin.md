@@ -12,7 +12,6 @@ We are expecting the participants to already know some Kotlin.  However, if ther
 
 ***
 
+The repository for the session's example is on [GitHub](https://github.com/npryce/learn-you-a-kotlin) - we were working through Part 4
 
-If you're planning to attend, please jot down your experience with Java and Kotlin, and what you're hoping to learn from the session.
-
-* (Example): 5 years experience with Java, complete newbie with Kotlin.  I want to learn how Kotlin features can help with an app that frobbles the boonwazzles.
+We pushed our changes to the [socrates-23](https://github.com/npryce/learn-you-a-kotlin/tree/socrates-23) branch.
