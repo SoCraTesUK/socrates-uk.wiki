@@ -10,12 +10,16 @@ We will live-code the transformation.  The demonstration is a starting-point for
 We are expecting the participants to already know some Kotlin.  However, if there are any language features you don't recognise, shout and we'll explain them.
 
 
-## Today's Session
+## Today's session
 
 The repository for the session's example is on [GitHub](https://github.com/npryce/learn-you-a-kotlin) - we were working through Part 4
 We pushed our changes to the [socrates-23](https://github.com/npryce/learn-you-a-kotlin/tree/socrates-23) branch.
 
+### The architecture of the example application
+
 ![The example application](https://github.com/SoCraTesUK/socrates-uk/assets/56219/daabd4aa-0fd4-462d-81f5-e5a4f40fde45)
+
+### The state transitions of a signup sheet
 
 ![The state transitions of a signup sheet](https://github.com/SoCraTesUK/socrates-uk/assets/56219/1ead988d-3127-4fa5-8384-bf8123b71d95)
 
