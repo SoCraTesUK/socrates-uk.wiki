@@ -9,6 +9,10 @@ We will live-code the transformation.  The demonstration is a starting-point for
 
 We are expecting the participants to already know some Kotlin.  However, if there are any language features you don't recognise, shout and we'll explain them.
 
+You can find out more about the book "Java to Kotlin: a Refactoring Guidebook" here: https://java-to-kotlin.dev/
+
+Duncan's YouTube channel is here: https://www.youtube.com/channel/UCWZnyGwHUjIcP2mdz2B5qzQ
+
 
 ## Today's session
 
@@ -22,11 +26,4 @@ We pushed our changes to the [socrates-23](https://github.com/npryce/learn-you-a
 ### The state transitions of a signup sheet
 
 ![The state transitions of a signup sheet](https://github.com/SoCraTesUK/socrates-uk/assets/56219/1ead988d-3127-4fa5-8384-bf8123b71d95)
-
-
-## Further Resources
-
-You can find out more about the book "Java to Kotlin: a Refactoring Guidebook" here: https://java-to-kotlin.dev/
-
-Duncan's YouTube channel is here: https://www.youtube.com/channel/UCWZnyGwHUjIcP2mdz2B5qzQ
 
