@@ -12,11 +12,12 @@ Organisation for SoCraTes UK 2023 is well underway. We will be using this wiki t
 
 ### Contacts
 
-* **[[Contact]]:** For any problems during your stay, please contact the organisers
+* **[[Contact]]:** For any problems during your stay, please contact the organisers on slack or via the phone number 07570216788 
 
 ### Conference
 
 * **[Code of Conduct](https://socratesuk.org/code_of_conduct.html)**: rules on how to make this an inclusive event
+* **[[Schedule]]]**: The schedule for the event
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Lightning Talks]]**: get your point across in five minutes or less
