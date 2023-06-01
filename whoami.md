@@ -81,6 +81,19 @@ Dom Taylor (not big on socials, including GitHub)
 - I would be happy to learn more about  team dynamics, decision-making in a group, idiomatic Vue, swarm programming, tiling window managers and note taking
 - I love TTRPGs with a focus on storytelling. 
 
+***
+[rea sutter](https://www.reasu.at) (G: [reasu](https://github.com/reasu) L: [reasun](https://www.linkedin.com/in/reasun/))
+
+- I'm currently living in Austria but want to move to the UK in the near future. I'm open for work (and visa sponsorship).
+- I'm an active member of Softwerkskammer Wien, I organise and attend code retreats and dojos.
+- Some say my comfort zone is outside my comfort zone - I love to learn new things and challenge myself.
+- For the past two years I've worked as a freelance Technical Agile Coach and Uni Lecturer (Intro Programming, ADS, (mostly frontend) Web development). I really love teaching and coaching and have been doing that for about 25 years, but I miss actual development and want do more of that in my next role.
+- I've worked mostly in Java, but I'm no stranger to JavaScript, TypeScript, PHP, C, C++. I definitely prefer strongly typed languages. :-)
+- I've been a Linux user for 20 years and always prefer FLOSS over proprietary.
+- I'm interested in learning a functional language, the cognitive aspects of programming, BDD, DDD, architecture, CI/CD, continuous improvement in everything, and formal methods of programming.
+- In my free time I craft soft wear - I knit, crochet, spin, sew, embroider, or learn about those things.
+
+
 
 #### Previous Editions
 
