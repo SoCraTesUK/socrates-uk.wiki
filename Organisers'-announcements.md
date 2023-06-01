@@ -5,7 +5,7 @@
 * When we're on duty, we'll wear a lanyard so you can recognise us easily. Contact us with any questions or concerns.
 ## Venue
 * The fire exits are clearly marked, we do not expect any test alarms so please exit if there is an alarm. There are toilets downstairs and between reception and the bedrooms. 
-* The furniture in the rooms can be re-arranged as you need, the tables in the small rooms have latches to pull them apart.
+* The furniture in the rooms can be re-arranged as you need, please ask the venue staff for help before you dismantle any furniture e.g. the tables in the small rooms have latches to pull them apart.
 * Please don't use tape on the walls, the paint will come off. Sticky notes are fine.
 * We don't anticipate any issues but the venue is used by other guests as well. Please be mindful of not leaving valuables unattended.
 * Please treat the staff, other guests and the venue with respect, we do want to come back next year!
