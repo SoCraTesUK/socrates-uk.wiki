@@ -89,7 +89,6 @@ Dom Taylor (not big on socials, including GitHub)
 - Some say my comfort zone is outside my comfort zone - I love to learn new things and challenge myself.
 - For the past two years I've worked as a freelance Technical Agile Coach and Uni Lecturer (Intro Programming, ADS, (mostly frontend) Web development). I really love teaching and coaching and have been doing that for about 25 years, but I miss actual development and want do more of that in my next role.
 - I've worked mostly in Java, but I'm no stranger to JavaScript, TypeScript, PHP, C, C++. I definitely prefer strongly typed languages. :-)
-- I've been a Linux user for 20 years and always prefer FLOSS over proprietary.
 - I'm interested in learning a functional language, the cognitive aspects of programming, BDD, DDD, architecture, CI/CD, continuous improvement of everything, formal methods of programming, sustainability and ethics in IT.
 - In my free time I craft soft wear - I knit, crochet, spin, sew, embroider, or learn about those things.
 
