@@ -71,7 +71,15 @@ Dom Taylor (not big on socials, including GitHub)
 * Have been to SoCraTes UK several times and used to be much more active in communities, but COVID lockdowns and having a small child caused me to fall out of touch with a lot of of the wider scene. I'm really looking forward to reconnecting!
 * I am coming to SoCraTes UK this year with some questions that I'm looking forward to hearing other peoples' opinions on - I will add then to the incubation page shortly. I also want to write code with people!
 
+***
+[Gabriel Birke](https://github.com/gbirke) (M: [@chiborg@chaos.social](https://chaos.social/@chiborg) )
 
+- Full stack developer and staff engineer at Wikimedia Germany
+- I've been to several SoCraTes events in Soltau, Linz and Berlin. This is my first SoCraTes in the UK.
+- Studied Technical Writing, then became a software developer, working with PHP, JavaScript, TypeScript, Ansible
+- I have been practicing Non-Violent-Communication (NVC) for over 10 years now and it has transformed my life. Ask me anything ...
+- I would be happy to learn more about  team dynamics, decision-making in a group, idiomatic Vue, swarm programming, tiling window managers and note taking
+- I love TTRPGs with a focus on storytelling. 
 
 
 #### Previous Editions
