@@ -6,6 +6,8 @@
 
 # Fri 2nd June
 
+[[Practice-Writing-Alt-Text-For-Media]]
+
 # Sat 3rd June
 
 # Sun 4th June
