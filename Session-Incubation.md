@@ -101,6 +101,18 @@ identified stumbling blocks.
 
 ---
 
+### Brainstorming: Week-long SoCraTes Open Space with mixture of indoor/outdoor sessions in the UK
+
+*Hosted by [Amélie](https://github.com/am-cornelis)*
+
+I'd like more open space in my life and in the world. In this session we will look at an existing week-long open space conference in Finland: [CodeFreeze](https://codefreeze.fi) and how the balance work between indoor and outdoor sessions.
+
+We can then explore how one in the UK would look like (for example, Scotland? :) ) and what could be the shape of an edition 0.
+
+**Interested:** 
+
+---
+
 --> Next idea goes here <--
 
 ---
