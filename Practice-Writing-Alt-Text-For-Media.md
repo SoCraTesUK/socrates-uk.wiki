@@ -1,5 +1,7 @@
 2-stage session which I meant to run live. Now seeing how to run it async possibly (or leaving the template here in case I/someone else want to run it somewhere else).
 
+*Hosted by [Amélie](https://github.com/am-cornelis)*
+
 Also, acknowledgement that we all have varying degree of skills and time/energy, so it's not always possible to write detailed alt text. The examples below came into my feed and I'm grateful the people posted them.
 
 #### Look 
