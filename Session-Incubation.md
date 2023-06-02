@@ -16,7 +16,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 *Hosted by [Tom Oram](https://github.com/tomphp)*
 
-How will methodologies like TDD evolve with the likes of CoPilot and ChatGPT. A lot of the value from TDD come from the process of doing, but there is no denying that _"write me the tests for this"_ can be a lot faster.
+How will methodologies like TDD evolve with the likes of CoPilot and ChatGPT. A lot of the value from TDD comes from the process of doing, but there is no denying that _"write the tests for this"_ can be a lot faster.
 
 **Interested:**
 
@@ -26,7 +26,7 @@ How will methodologies like TDD evolve with the likes of CoPilot and ChatGPT. A 
 
 *Hosted by [Tom Oram](https://github.com/tomphp)*
 
-Many of us put lots of effort in developing skills to find the right thing to build to deliver the most value out users. So why have we not all created successful start ups? More seriously, how to turn our skills to build successful businesses for ourselves?
+Many of us put lots of effort in developing skills to find the right thing to build and to deliver the most value our users. So why have we not all created successful start ups? More seriously, how can we develop the capability to use our skills to build successful businesses for ourselves?
 
 **Interested:**
 
