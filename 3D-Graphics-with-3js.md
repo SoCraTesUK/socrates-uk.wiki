@@ -15,7 +15,7 @@ https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
 
 	</head>
 	<body>
-		<script type="module" src="/main.js"></script>
+		<script  src="main.js"></script>
 	</body>
 </html>
 ```
