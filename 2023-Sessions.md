@@ -8,7 +8,11 @@
 
 [[Practice-Writing-Alt-Text-For-Media]]
 
+[[Living & Embedded Domain Language Documentation with Contextive]]
+
 # Sat 3rd June
+
+[[What the ... is BDD!]]
 
 # Sun 4th June
 
