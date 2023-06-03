@@ -56,7 +56,7 @@ How often do you review/adjust salary bands?
 
 % of not men & not white in engineering
 
-Diversity stats? "We have x% women" or "we can't find women".
+Diversity stats? "We have x% women" or "we can't find women" - red flags
 
 Whisper networks - are there known risk emp[loyees?
 
