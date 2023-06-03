@@ -14,6 +14,8 @@
 
 [[What the ... is BDD!]]
 
+[[Week-long-socrates-in-the-uk]]
+
 # Sun 4th June
 
 # Previous Editions
