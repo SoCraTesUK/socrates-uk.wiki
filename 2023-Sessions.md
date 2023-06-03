@@ -8,7 +8,7 @@
 
 [[Practice-Writing-Alt-Text-For-Media]]
 
-[[Living & Embedded Domain Language Documentation with Contextive]]
+[Living & Embedded Domain Language Documentation with Contextive](https://github.com/SoCraTesUK/socrates-uk/wiki/Living-&-Embedded-Domain-Language-Documentation-with-Contextive)
 
 # Sat 3rd June
 
