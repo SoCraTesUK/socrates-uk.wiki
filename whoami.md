@@ -115,6 +115,17 @@ Dom Taylor (not big on socials, including GitHub)
 - I'm easy to spot because I appear to be astonishingly well coordinated, but actually it's just that my favourite colour is turquoise.
 - #ActuallyAutistic
 
+***
+
+[Rajesh](https://github.com/rajeshso) (T: [@rajesh_som](https://twitter.com/rajesh_som))
+
+- I'm a backend developer living in South East London
+- I'm a regular to SoCraTes UK
+- I've primarily written Java my whole career
+- I have evolved with the payment industry from the usage of magstripe to chip & pin to digital currencies
+- I am fitness ethusiast - yoga, park runs
+
+***
 #### Previous Editions
 
 **[[z2019-whoami]]**
