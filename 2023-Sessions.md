@@ -16,6 +16,8 @@
 
 [[Week-long Socrates in the uk]]
 
+[[Due Diligence on your next employer]]
+
 # Sun 4th June
 
 # Previous Editions
