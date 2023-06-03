@@ -7,4 +7,4 @@ It'll keep things tidy here if you put your handles (slack, mastodon, etc) on th
 Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Someone (@handle) | Train | 12.34 | Looking to share a cab to Swindon Railway Station
+Juke | Train | 10:00 | Looking to share a cab to Swindon Railway Station
