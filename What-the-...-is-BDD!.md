@@ -17,4 +17,5 @@
         1. Cucumber family of tools understand Gherkin (Specflow, Behat, Good)
 
 
-![image](https://github.com/SoCraTesUK/socrates-uk/assets/11002331/dd47ab74-d85b-4f16-8c3f-2e92847ed29a)
+![image](https://github.com/SoCraTesUK/socrates-uk/assets/11002331/16373140-54e1-4b25-80c3-651835d61b30)
+
