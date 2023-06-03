@@ -22,6 +22,8 @@
         3. Recommend a pair independently works on prepping the spec based on the examples
         4. After writing specs, share for review with others from the example mapping session (e.g. Product owner to review)
         5. The review is the opportunity to find out how the people who learnt something in the session actually understood what they learnt and if it aligns with the intention
+        6. To ensure it’s being reviewed - include ‘incorrect stories’ to find out if they get caught? (Only half joking…)
+        7. Timescale... longer than you'd think...
     2. ![image](https://github.com/SoCraTesUK/socrates-uk/assets/11002331/fa4b08bb-d150-4ab4-826a-9bbc40385ffb)
 3. Automation
     1. Drive a test
