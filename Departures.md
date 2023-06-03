@@ -8,6 +8,7 @@ Name              | Traveling by | Time of departure     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Chris Simon | Train | 7:45 (8:24 train) | I have booked a cab, happy to share it with folk
+Rajesh | Train | anytime after 09:00 | Looking to share a cab to Swindon Railway Station
 Juke | Train | 10:00 | Looking to share a cab to Swindon Railway Station
 Toni | Train | 10:00 |
 Merlin | Train | 10:00 |
