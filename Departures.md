@@ -16,4 +16,4 @@ Amélie | Train | 10:00 | Looking to share a cab to Swindon Railway Station
 Esko | Train | before 11:00 | Looking to share a cab to Swindon Railway Station
 Raimo | Cab | 14:30 | Looking to share a cab to Swindon Railway Station
 Gabriel | Train | 14:50 | Looking to share a cab to Swindon Railway Station
-
+Barney | Train | 12:40 | I’m taking a taxi on expenses. Join me for free :)
