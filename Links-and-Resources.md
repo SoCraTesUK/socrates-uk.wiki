@@ -1,25 +1,18 @@
-# Links and Resources
 
-## Extracting information from your code repository
-[FSharp eXchange slides](http://fsharpexchangevga.azurewebsites.net/)
+Add here any useful links that got mentioned outside of sessions, or any blog post about attending SoCraTes UK.
 
-[Adam Tornhil tool](https://github.com/adamtornhill/code-maat)
+(for links/resources relevant to a particular session, add to the [session's specific page](2023-Sessions) - you might need to create it and/or index it)
 
-[FSharp scripts](https://github.com/vgaltes/LambdaConf2016)
+## Uselful Links
 
-[Michael Feathers article about SRP violations](https://michaelfeathers.silvrback.com/using-repository-analysis-to-find-single-responsibility-violations)
+## Blob posts
 
-[Michael Feathers Ruby scripts](https://github.com/michaelfeathers/repodepot-ruby)
+## Previous years
 
-[Your code as a crime scene](https://www.amazon.co.uk/Your-Code-Crime-Scene-Bottlenecks/dp/1680500384)
+[[z2016-Links-and-Resources]]
 
-[Code city](http://wettel.github.io/codecity.html)
+[[z2015-Links-and-Resources]]
 
-[Refactoring Developer Habits slides](http://www.slideshare.net/neomatrix369/refactoring-developer-habits-62785350)<br/>
-[Refactoring Developer Habits contribution repo](https://github.com/neomatrix369/refactoring-developer-habits/pulse)
+[[z2014-Links-and-Resources-2014]]
 
-[SonarQube](http://www.sonarqube.org/)
-
-[RuboCop](https://github.com/bbatsov/rubocop)
-
-[CodeClimate](https://codeclimate.com/)
+[[z2013-Links-and-Mentions]]
