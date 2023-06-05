@@ -21,11 +21,12 @@ For each of the above, discuss how well the alt text represent the content of th
 #### Practice
 
 First, each folk picks a picture they like (without showing it to others) and write the alt-text.
+
 In turn (for those who want/can): without revealing the picture, the author reads their alt-text.
-  listeners imagine what the picture looks like
-  optional: listeners draw what they think the picture looks like?
-Then the author reveals the picture. 
-Then we discuss how different one is from the other! And possibly how to change the alt-text.
+* listeners imagine what the picture looks like
+* optional: listeners draw what they think the picture looks like?
+* then the author reveals the picture. 
+* then we discuss how different one is from the other! And possibly how to change the alt-text.
 
 --> insert your alt text here and a link to the picture. Then other folks can leave comments.
 
