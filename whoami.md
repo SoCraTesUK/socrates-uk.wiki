@@ -132,7 +132,7 @@ Dom Taylor (not big on socials, including GitHub)
 - Tech lead now, living in London
 - Have been to several SoCraTes (mostly UK, but one BE)
 - Work on backends in Kotlin and Scala
-- Really enjoy doing TDD
+- Really enjoy doing TDD and teaching and mentoring developers
 - Some personal projects in Clojure and OCaml. Also trying to get into operating system stuff when I can
 
 #### Previous Editions
