@@ -126,6 +126,15 @@ Dom Taylor (not big on socials, including GitHub)
 - I am fitness ethusiast - yoga, park runs
 
 ***
+
+[Nicky Chorley](https://github.com/ndchorley) (L: [here](https://www.linkedin.com/in/nicky-chorley-0b318525))
+
+- Tech lead now, living in London
+- Have been to several SoCraTes (mostly UK, but one BE)
+- Work on backends in Kotlin and Scala
+- Really enjoy doing TDD
+- Some personal projects in Clojure and OCaml. Also trying to get into operating system stuff when I can
+
 #### Previous Editions
 
 **[[z2019-whoami]]**
