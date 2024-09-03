@@ -1,5 +1,8 @@
 [Recording a session HOWTO](https://github.com/lscc/socrates-uk/wiki/Recording-a-session-HOWTO)
 
+There were more sessions than this but they have not yet been recorded.
+See the [corresponding marketplace](z2023-Marketplace) to see all the session titles
+
 # Thu 1st June
 
 [[Java-to-Kotlin]]

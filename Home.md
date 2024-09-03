@@ -1,6 +1,6 @@
-We are wrapping up SoCraTes UK 2023 and thinking of the seeds for 2024 🌱. We will be using this wiki to help you self-organise and capture information about the event.
+Organisation for SoCraTes UK 2024 is well underway ✨. We will be using this wiki to help us all self-organise and capture information about the event.
 
-* Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [twitter](https://twitter.com/hashtag/SoCraTesUK), etc.
+* Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [linked-in](https://www.linkedin.com/feed/hashtag/?keywords=socratesuk), etc.
 
 * [**Slack**](https://slack.softwarecrafters.org/) (channel #ev_socratesuk)
 
@@ -8,7 +8,7 @@ We are wrapping up SoCraTes UK 2023 and thinking of the seeds for 2024 🌱. We 
 
 * **[[Organisers'-announcements]]**
 
-## 2023
+## 2024
 
 ### Contacts
 
@@ -22,9 +22,9 @@ We are wrapping up SoCraTes UK 2023 and thinking of the seeds for 2024 🌱. We 
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Session Incubation]]**: come up with cool ideas for the conference
 * **[[Lightning Talks]]**: get your point across in five minutes or less
-* **[[Evening Events]]**: things to do from 5pm to 9am
+* **[[Evening Events]]**: things to do from 7pm to 9am
 * **[[Marketplace]]**: pictures of the current market place
-* **[[2023 Sessions]]**: Blog posts, photos and everything else produced during the conference
+* **[[2024 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Travel
 
@@ -38,6 +38,12 @@ We are wrapping up SoCraTes UK 2023 and thinking of the seeds for 2024 🌱. We 
 Bear in mind taxis often only take cash.
 
 # Previous years
+
+## 2023
+
+* [[People|z2023 whoami]]
+* [[Programme|z2023 marketplace]]
+* **[[z2023 Sessions]]**: Blog posts, photos, and everything else produced during the conference
 
 ## 2020 - 2022
 
