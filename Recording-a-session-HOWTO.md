@@ -4,7 +4,7 @@ Adding or editing a wiki page is straight forward. It requires you are signed in
 
 Once you are signed in you simply click 'New Page' or 'Edit' anywhere on the wiki. Once you have added your content using the browser based editor just click 'Save Page'. 
 
-Make sure you link your session back to the [[Sessions|2023-Sessions]] page so people can find it easily.
+Make sure you link your session back to the [[Sessions|2024-Sessions]] page so people can find it easily.
 
 # Images
 
@@ -21,4 +21,4 @@ To make things quicker I suggest one of the following:
 * Photos of projected content/flipchart/post-its
 * Bullets of topics covered, things learnt, discovered
 * Links to materials or documentation
-* Photo of the session in progress (ask for permission and respect any yellow lanyards)
+* Photo of the session in progress (ask for permission and respect any green lanyards)

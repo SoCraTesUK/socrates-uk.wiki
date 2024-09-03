@@ -14,7 +14,7 @@
         2. Which means anyone one OR group can propose and run a session
         3. Sessions may take many different formats for example but not limited to discussions, workshops, seminars
     * Organising group
-        * Worked hard to plan all the logistical elements e.g. negotiate the facilities with wotton house, promotion, website etc.
+        * Worked hard to plan all the logistical elements e.g. negotiate the facilities with Milton Mill house, promotion, website etc.
     * Facilitation
         1. To make a safe and welcoming space so people are comfortable to participate at whatever level
         2. To make sure all participants understand the concepts
@@ -74,21 +74,20 @@ If, during our time together you find yourself in any situation where you are ne
 # Where?
 * Conference rooms
     * Name the rooms, their sizes and equipment
-        * Wotton 95
-        * Alpine 14
-        * Aster 20
-        * Bay 25
-        * Azalea 25
+        * Wisteria 50
+        * Rose 25
+        * Fushia 25
+        * Crimson Birch 50
+        * Red Birch 50
     * Projector, flip chart, post-its in each room
 * Outside if the weather is fine
-    * Courtyard Suite 30
-    * Outside 1877 Bar
+    * Italian Gardens
     * Grounds
 * Please be considerate of other users of the hotel particular outside of our assigned meeting rooms
 
 # When?
 * Schedule is published
     * Both Friday and Saturday start and end in the same room we are in now, it’s important you try and be here on time
-        * 0900 Marketplace
-        * 1700 Retrospective
+        * 0915 Marketplace
+        * 1815 Retrospective
 * There may be, in fact we expect activities to operate outside of the schedule. These are self-organised and there will be a board for evening activities (location)
