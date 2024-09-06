@@ -13,6 +13,12 @@ Tell us who you are :)
 
 ***
 
+[Henrik N.](https://henrik.nyh.se)
+
+* Developer and (more recently) team lead at [Auctionet.com](https://auctionet.com).
+* 🇸🇪 From Sweden but live in the UK – worked remotely since 2016.
+* Been to a few SoCraTes UK before but not for years! [Blogged](https://thepugautomatic.com/2015/06/socrates-uk-2015/) about the 2015 one.
+
 
 #### Previous Editions
 
