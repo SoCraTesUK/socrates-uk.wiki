@@ -18,7 +18,7 @@ Tell us who you are :)
 * Developer and (more recently) team lead at [Auctionet.com](https://auctionet.com).
 * 🇸🇪 From Sweden but live in the UK – working remotely since 2016.
 * Been to a few SoCraTes UK before but not for years! [Blogged](https://thepugautomatic.com/2015/06/socrates-uk-2015/) about the 2015 one.
-
+* Our team's most controversial practice might be trunk-based development and reviewing commit-by-commit after the fact.
 
 #### Previous Editions
 
