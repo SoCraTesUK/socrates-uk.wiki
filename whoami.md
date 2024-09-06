@@ -13,7 +13,7 @@ Tell us who you are :)
 
 ***
 
-[Henrik N.](https://henrik.nyh.se) (🦣 [https://ruby.social/@henrik](ruby.social/@henrik))
+[Henrik N.](https://henrik.nyh.se) (🦣 [https://ruby.social/@henrik](@henrik@ruby.social))
 
 * Developer and (more recently) team lead at [Auctionet.com](https://auctionet.com).
 * 🇸🇪 From Sweden but live in the UK – working remotely since 2016.
