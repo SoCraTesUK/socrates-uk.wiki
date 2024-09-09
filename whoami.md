@@ -28,6 +28,18 @@ Tell us who you are :)
 * I've been coming to SoCraTes UK since 2017. It remains my favourite UK conference.
 * I'm interested in promoting,m strengthening and sustaining good values, principles and practices within development organisations. This turns out to be harder than it sounds.
 
+***
+
+[Oscar Duignan](https://www.oscarduignan.co.uk/)
+
+* Dev working on a platform team that helps people build frontend tax services with scala at HMRC
+* Three kids now, welcomed our newest Remy 10 months ago!
+* Working in an enabling team, I'm always looking for ways to analyse or visualise patterns across lots of repos
+* I'm also really interested how to scale up making good decisions, share problems with people, and compare across options
+* Often changing my hair colour
+* Been to quite a few Socrates UK now, and one Socrates DE
+* This year I am bringing some badges to share as a gift with everyone 🙏 
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
