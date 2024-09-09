@@ -16,7 +16,7 @@ If you want to book a taxi (and this will be more useful when going home than wh
 - [Go Green Taxis](https://www.gogreentaxisltd.co.uk/); taxis can be booked online, through their smartphone app, or you can call +44 1235 608012.
 
 ### Buses
-Although there are local bus services that take you _some_ of the way to the venue, they don't take you all the way there and would leave you walking the last part of the journey down a country road. In addition, my experience when I lived in Didcot is that local buses are often late or don't turn up at all, so I sadly don't recommend relying on them.
+Although there are local bus services that take you _some_ of the way to the venue, they don't take you all the way there and would leave you walking the last part of the journey down a country road. In addition, my experience when I lived in Didcot was that local buses are often late or don't turn up at all, so I sadly don't recommend relying on them.
 
 ## Coordinating arrivals
 
