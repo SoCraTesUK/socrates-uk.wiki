@@ -27,8 +27,8 @@ It'll keep things tidy here if you put your handles (slack, mastodon, etc) on th
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Railway Station
-Chris Jenkins     |     Train | TODO  | Looking to share a cab with someone arriving on the same train (which I know what train I'm getting!
+Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
+Chris Jenkins     |     Train | TODO  | Looking to share a cab from Didcot Parkway railway station with someone arriving on the same train (which I know what train I'm getting!
 
 ### Thursday 18th Sept
 
