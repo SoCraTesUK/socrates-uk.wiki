@@ -40,6 +40,18 @@ Tell us who you are :)
 * Been to quite a few Socrates UK now, and one Socrates DE
 * This year I am bringing some badges to share as a gift with everyone 🙏 
 
+***
+
+[Fox](https://github.com/sleepyfox) (🦣 [@sleepyfox@hachyderm.io](https://hachyderm.io/@sleepyfox))
+
+* Tech greybeard, fascinated by LISP and Complex Social Systems
+* Socrates veteran
+* Aikido and Taijiquan instructor
+* Interested in too many things 
+* AMA
+
+***
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
