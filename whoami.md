@@ -20,6 +20,14 @@ Tell us who you are :)
 * Been to a few SoCraTes UK before but not for years! [Blogged](https://thepugautomatic.com/2015/06/socrates-uk-2015/) about the 2015 one.
 * Our team's most controversial practice might be trunk-based development and reviewing commit-by-commit after the fact.
 
+***
+[Chris Jenkins](https://cdpjenkins.com) (I try to avoid social media these days but can still occasionally be found on 🦣 [https://mastodon.cloud/@cdpjenkins](https://mastodon.cloud/@cdpjenkins))
+
+* Backend Kotlin developer working at [Masabi](https://www.masabi.com/).
+* Way back in the distant past, I was an embedded developer and I still secretly miss that world. I might bring some more Raspberry Pi Pico hardware to play with at SoCraTes if I can fit it in my suitcase.
+* I've been coming to SoCraTes UK since 2017. It remains my favourite UK conference.
+* I'm interested in promoting,m strengthening and sustaining good values, principles and practices within development organisations. This turns out to be harder than it sounds.
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
