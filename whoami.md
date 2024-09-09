@@ -21,7 +21,7 @@ Tell us who you are :)
 * Our team's most controversial practice might be trunk-based development and reviewing commit-by-commit after the fact.
 
 ***
-[Chris Jenkins](https://cdpjenkins.com) (I try to avoid social media these days but can still occasionally be found on 🦣 [https://mastodon.cloud/@cdpjenkins](@cdpjenkins@mastodon.cloud))
+[Chris Jenkins](https://cdpjenkins.com) (I try to avoid social media these days but can still occasionally be found on 🦣 [@cdpjenkins@mastodon.cloud](https://mastodon.cloud/@cdpjenkins))
 
 * Backend Kotlin developer working at [Masabi](https://www.masabi.com/).
 * Way back in the distant past, I was an embedded developer and I still secretly miss that world. I might bring some more Raspberry Pi Pico hardware to play with at SoCraTes if I can fit it in my suitcase.
