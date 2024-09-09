@@ -13,7 +13,7 @@ The nearest train station is [Didcot Parkway](https://maps.app.goo.gl/H1dGJjgFrK
 There are usually _many_ taxis available at the taxi rank at Didcot Parkway; turn right when you come out of the train station.
 
 If you want to book a taxi (and this will be more useful when going home than when going _to_ the venue), you can use one of the following companies:
-- [Go Green Taxis](https://www.gogreentaxisltd.co.uk/); taxis can be booked online, through their smartphone app, or you can call +44 1235 608012.
+- [Go Green Taxis](https://www.gogreentaxisltd.co.uk/); taxis can be booked online, through their smartphone app, or you can call +44 (0)1235 608012.
 
 ### Buses
 Although there are local bus services that take you _some_ of the way to the venue, they don't take you all the way there and would leave you walking the last part of the journey down a country road. In addition, my experience when I lived in Didcot was that local buses are often late or don't turn up at all, so I sadly don't recommend relying on them.
