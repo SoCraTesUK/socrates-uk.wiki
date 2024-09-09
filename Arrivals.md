@@ -6,7 +6,16 @@ Milton Mill House contact details
     
 [map]: https://maps.app.goo.gl/hePHD3h9KeomuGFE8
 
-It'll keep things tidy here if you put your handles (slack, mastodon, etc) on the [[whoami]] page, and reference/link your name here
+Getting to the venue:
+
+The nearest train station is [Didcot Parkway](https://maps.app.goo.gl/H1dGJjgFrKbPUsjt7), which is just 40 minutes from London Paddington.
+
+There are usually _many_ taxis available at the taxi rank at Didcot Parkway; turn right when you come out of the train station.
+
+If you want to book a taxi (and this will be more useful when going home than when going _to_ the venue), you can use one of the following companies:
+- [Go Green Taxis](https://www.gogreentaxisltd.co.uk/); taxis can be booked online, through their smartphone app, or you can call +44 1235 608012.
+
+It'll keep things tidy here if you put your handles (slack, mastodon, etc) on the [[whoami]] page, and reference/link your name here.
 
 ## Wednesday 18 Sept
 
