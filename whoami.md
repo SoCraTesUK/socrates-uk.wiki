@@ -59,7 +59,7 @@ Tell us who you are :)
 * Accidentally found out I don't suck at BA, story slicing & planning in general
 * Vegetarian vegan-wannabe, fruit enthusiast with an unhealthy love of pastry
 * Wife + 4 kids (2 human, 2 canine)
-* Outside of programming I love board games, roleplaying, world building, SF&F&H, cycling, travel
+* Outside of programming I love board games, roleplaying, world building, SF&F&H, snorkelling, cycling, travel
 
 #### Previous Editions
 
