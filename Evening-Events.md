@@ -9,6 +9,11 @@ So, what do you want to do to relax and have a good time with other software cra
 
 ---
 
+- Taiji Quan (T'ai Chi Ch'uan)
+  - I'll be practicing Taiji form (Old Yang 37), Standing Post (Zhan Zhuang) and Silk Reeling (Chan Siu Jing) in the mornings from 7am-8am (before breakfast) in the outside green areas (exactly where TBC) just like last Socrates.
+  - Everyone welcome to join me, from experts of (likely) other styles to complete beginners.
+  - Enhance your calm!
+
 #### Previous Editions
 
 **[[z2019-Evening-Events]]**
