@@ -52,6 +52,15 @@ Tell us who you are :)
 
 ***
 
+[Marko](https://github.com/mbjelac) (🦣 [@markobjelac@techhub.social](https://techhub.social/@markobjelac))
+
+* XP ~~fundamentalist~~ enthusiast, deep into TDD, BDD, pairing, mobbing, CD, etc.
+* I'm into the software-is-a-craft concept but heavy on the engineering side (hint: it can be both at the same time)
+* Accidentally found out I don't suck at BA, story slicing & planning in general
+* Vegetarian vegan-wannabe, fruit enthusiast with an unhealthy love of pastry
+* Wife + 4 kids (2 human, 2 canine)
+* Outside of programming I love board games, roleplaying, world building, SF&F&H, cycling, travel
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
