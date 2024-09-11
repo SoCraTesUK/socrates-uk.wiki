@@ -12,6 +12,10 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+--> Next idea goes here <--
+
+---
+
 ### Current state of BDD
 
 *Hosted by [Marko](https://techhub.social/@markobjelac)*
@@ -36,10 +40,6 @@ Several attendees each shortly describe how they do BDD on real-world (prefferra
 - Discuss how to remedy the situation ... or is it even a bad thing (host thinks it is, can you change his mind)?
 
 **Interested:** 
-
----
-
---> Next idea goes here <--
 
 ---
 
