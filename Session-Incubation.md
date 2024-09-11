@@ -12,6 +12,33 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Current state of BDD
+
+*Hosted by [Marko](https://techhub.social/@markobjelac)*
+
+Several attendees each shortly describe how they do BDD on real-world (prefferrably industry/for-profit) projects. We compare and draw conclusions about (but not limited to):
+
+- What are the most important things to "get right"?
+- What are the benefits?
+- What are the drawbacks?
+
+**Interested:** 
+
+---
+
+### Is XP fading into obscurity?
+
+*Hosted by [Marko](https://techhub.social/@markobjelac)*
+
+- Brief description of XP (then & now).
+- Discuss today's XP usage statistics (probably not accurate, but hey, let's talk about it).
+- Host assumes bleak outcome - discuss reasons.
+- Discuss how to remedy the situation ... or is it even a bad thing (host thinks it is, can you change his mind)?
+
+**Interested:** 
+
+---
+
 --> Next idea goes here <--
 
 ---
