@@ -61,6 +61,16 @@ Tell us who you are :)
 * Wife + 4 kids (2 human, 2 canine)
 * Outside of programming I love board games, roleplaying, world building, SF&F&H, snorkelling, cycling, travel
 
+***
+
+[Ivan Moore](https://github.com/ivanmoore)
+
+* XP old-timer
+* Works for [Ford Digital](https://uk.linkedin.com/company/ford-digital)
+* Teaches at [University of Oxford](https://www.cs.ox.ac.uk/softeng/subjects/APE.html)
+
+***
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
