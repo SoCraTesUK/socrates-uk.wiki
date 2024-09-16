@@ -74,7 +74,7 @@ Tell us who you are :)
 
 * I edit ACCU's [Overload magazine](https://accu.org/menu-overviews/journals-overview/)
 * Married to Steve Love (hence my github name)
-* Used to teach maths, but worked as a programmer, mainly C+, Python and C# recently and time to time Fortran and more besides
+* Used to teach maths, but worked as a programmer, mainly C++, Python and C# recently and time to time Fortran and more besides
 * Wrote a couple of books
 * Independent consultant
 * Still not sure if I'd get in a teleporter
