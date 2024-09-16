@@ -70,6 +70,14 @@ Tell us who you are :)
 * Teaches at [University of Oxford](https://www.cs.ox.ac.uk/softeng/subjects/APE.html)
 
 ***
+[Frances Buontempo](https://github.com/doctorlove) (🦣 [@fbuontempo@mastodon.social](https://mastodon.social/@fbuontempo))
+
+* I edit ACCU's Overload magazine
+* Married to Steve Love (hence my github name)
+* Used to teach maths, but worked as a progammer, mainly C+, Python and C# recently and time to time Fortran and more besides
+* Wrote a couple of books
+* Independent consultant
+* Still not sure if I'd get in a teleporter
 
 #### Previous Editions
 
