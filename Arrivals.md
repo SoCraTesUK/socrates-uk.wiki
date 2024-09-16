@@ -28,7 +28,6 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
-Chris Jenkins     |     Train | TODO  | Looking to share a cab from Didcot Parkway railway station with someone arriving on the same train (which I know what train I'm getting)!
 Corinna Lange     |     Train | TODO  | Taking a train from London some time in the afternoon (should arrive at St. Pancras at 11:30), would love to meet people on the train already or otherwise share a Taxi from Didcot Parkway Station
 
 ### Thursday 18th Sept
