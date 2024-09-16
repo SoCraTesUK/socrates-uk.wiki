@@ -72,9 +72,9 @@ Tell us who you are :)
 ***
 [Frances Buontempo](https://github.com/doctorlove) (🦣 [@fbuontempo@mastodon.social](https://mastodon.social/@fbuontempo))
 
-* I edit ACCU's Overload magazine
+* I edit ACCU's [Overload magazine](https://accu.org/menu-overviews/journals-overview/)
 * Married to Steve Love (hence my github name)
-* Used to teach maths, but worked as a progammer, mainly C+, Python and C# recently and time to time Fortran and more besides
+* Used to teach maths, but worked as a programmer, mainly C+, Python and C# recently and time to time Fortran and more besides
 * Wrote a couple of books
 * Independent consultant
 * Still not sure if I'd get in a teleporter
