@@ -12,7 +12,7 @@ Organisation for SoCraTes UK 2024 is well underway ✨. We will be using this wi
 
 ### Contacts
 
-* **[[Contact]]:** For any problems during your stay, please contact the organisers on slack or via the phone number 07570216788 
+* **[[Contact]]:** For any problems during your stay, please contact the organisers on slack or via the phone number 07922 177719 (text or voice) 
 
 ### Conference
 
