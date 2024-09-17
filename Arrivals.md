@@ -27,7 +27,7 @@ It'll keep things tidy here if you put your handles (slack, mastodon, etc) on th
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Esko Luontola | Plane, Train | 15:10 at Heathrow | Looking to share a train and then a cab
+Esko Luontola | Plane, Train | 15:10 at Heathrow, after 17 at Didcot Parkway | Looking to share a train and then a cab
 Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
 
 ### Thursday 19th Sept
