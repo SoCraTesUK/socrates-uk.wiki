@@ -22,7 +22,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 *Hosted by [Tom W]*
 
-I've identified a 5.5 miles (I guess roughly 2 hour) circular route to walk.
+I've identified a 5.5 miles (I guess roughly 2 hour) circular route to walk.  Any route feedback welcome, especially by anyone with local knowledge!
 
 It's recommended to bring sensible footwear, clothes covering legs in case of overgrown vegetation, suitable warm/cool clothes for the weather on Sunday, and drinking water.
 
