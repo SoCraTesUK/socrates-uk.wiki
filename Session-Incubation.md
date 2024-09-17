@@ -28,6 +28,8 @@ It's recommended to bring sensible footwear, clothes covering legs in case of ov
 
 Departure: 10:00am in front of reception.
 
+![OS Map of 5.5 mile walk route to the west of Milton House](https://lh3.googleusercontent.com/pw/AP1GczMTKgDr1ORfF1z6bkS60a-3f2bddG1NWYHu3pq3D25jjirrI-OenTOg5vujQ9n9Zvpff4U4tmB1zD2AfQ6XYXQEwnDbL-O3e7ZL-Gi79otY19nisSdXRdexq8MRo9ftoHhWlZp445LZgbiX8lwCjewTbg=w2445-h1803-s-no?authuser=0)
+
 ---
 
 ### Current state of BDD
