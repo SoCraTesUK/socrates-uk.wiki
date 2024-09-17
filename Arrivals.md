@@ -29,7 +29,7 @@ Name              | Travelling by | Time of arrival     | Comments
 _who_ | _how_ | _when_ | _comment_
 Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
 
-### Thursday 18th Sept
+### Thursday 19th Sept
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
