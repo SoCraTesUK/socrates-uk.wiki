@@ -16,6 +16,16 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### HTMX
+
+*Hosted by [Esko Luontola](https://www.luontola.fi/about)*
+
+I switched from React to HTMX, and my package-lock.json shrank by 14k lines. Discussion about experiences.
+
+**Interested:**
+
+---
+
 ### Walk
 
 *Sunday Morning*
