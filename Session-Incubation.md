@@ -16,6 +16,20 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Walk
+
+*Sunday Morning*
+
+*Hosted by [Tom W]*
+
+I've identified a 5.5 miles (I guess roughly 2 hour) circular route to walk.
+
+It's recommended to bring sensible footwear, clothes covering legs in case of overgrown vegetation, suitable warm/cool clothes for the weather on Sunday, and drinking water.
+
+Departure: 10:00am in front of reception.
+
+---
+
 ### Current state of BDD
 
 *Hosted by [Marko](https://techhub.social/@markobjelac)*
