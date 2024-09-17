@@ -13,6 +13,10 @@
 ## Sponsors
 * Thanks to our sponsors, we can run the conference this year. Thank you to [scrumconnect](https://scrumconnect.com/), and also [redgate](https://www.red-gate.com) and [cyber dojo](https://cyber-dojo.org/)!
 * Please interact with the sponsors to show your support of this arrangement. The sponsors' corner is right outside the main room and you can find some swag there.
+## Covid Precautions
+* Ventilate where possible, and think of outdoor sessions
+* Mask indoors
+* Test every day (before you leave your room)
 ## Food
 * People with severe allergy that they've told us about: Please request a special plate from the kitchen, they have your names and will be prepared.
 * Check meal times and food options on the [[Wiki|Menu]]. Each meal has vegetarian and vegan options and will be served as a buffet. You can join and leave as you wish.
