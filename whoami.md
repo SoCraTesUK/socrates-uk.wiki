@@ -79,6 +79,21 @@ Tell us who you are :)
 * Independent consultant
 * Still not sure if I'd get in a teleporter
 
+***
+
+[Raimo Radczewski](https://github.com/rradczewski/) ([@rradczewski@hachyderm.io](https://hachyderm.io/@rradczewski) [slack](https://softwarecrafters.slack.com/team/U0A7W1554) etc)
+
+- Technical Agile Coach / Legacy Code Wrestler / Co-Founder [crftd.tech](https://crftd.tech) from Germany running community hubs like coderetreat.org and softwarecraft.org
+- My 4th time to SoCraTes UK, looking forward to seeing y'all again!
+- Bringing ESP32s with Co2 sensors, a Personal Kanban Board, an AeroPress and 2 bags of Bristol-/Cheddar-roasted coffee
+- Latest tech interest: Go, Rust, C4 and Structurizr, bit of GenAI
+- From last years whoami:
+  - I'm usually all about the culture aspects around XP/Software Craft, but have been doing a lot of hands-on again for the past few -
+Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I could bring
+  - Always interested in the nitty-gritty of software architecture with a fare share of experience around DDD, EventSourcing, Hexagonal etc.
+  - The coolest open source project I've ever seen is renovatebot and how it keeps repos (e.g. like my [kata-bootstraps](https://github.com/rradczewski/kata-bootstraps) up-to-date automatically). Let me know if you want to know more. It's so much better than Dependabot.
+  - Hobby-wise, I've been fiddling with ESP32's for a bit and got very involved with 3D printing and CAD design
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
