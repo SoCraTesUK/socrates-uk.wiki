@@ -72,6 +72,46 @@ Several attendees each shortly describe how they do BDD on real-world (prefferra
 
 ---
 
+### AMA: What it's like to finally get an autism diagnosis after years of havering and wavering
+
+*Hosted by [Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)*
+
+First I thought I was just the child of academics. Then eccentric. Then an alien. Then a robot. Then the friend of autists. Then autistic-adjacent. Then I realised I was autistic but couldn't be bothered to get a diagnosis, so kept saying I was "probably autistic". Now I finally (last week!) (at the age of 55!) got a diagnosis. Ask me anything (AMA) about it, or share your experiences.
+
+**Interested:** 
+
+---
+
+### Let's sing!
+
+*Hosted by [Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)*
+
+I've been in many choirs, I love to sing, and I'm trying to persuade conferences to let me host singing workshops (haven't succeeded yet). Help me make that dream come true.
+
+**Interested:** 
+
+---
+
+### JitterTed's TDD Game
+
+*Hosted by [Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)*
+
+I've brought [JitterTed's TDD Game](https://www.youtube.com/watch?v=kwnJh_TX7SI) with me this year. How about we get together one evening and play?
+
+**Interested:** 
+
+---
+
+### Let's jam!
+
+*Hosted by [Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)*
+
+We had some fun jam sessions last year. I've brought an electric stage piano with me this year (happy to let others play - tbh I'm more of a singer than a pianist), and I believe others have instruments too. This would be an evening activity.
+
+**Interested:** 
+
+---
+
 **[[z2023-Session-Incubation]]**
 
 **[[z2019-Session-Incubation]]**
