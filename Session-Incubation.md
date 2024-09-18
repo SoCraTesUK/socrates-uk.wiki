@@ -68,6 +68,7 @@ Several attendees each shortly describe how they do BDD on real-world (prefferra
 - Discuss how to remedy the situation ... or is it even a bad thing (host thinks it is, can you change his mind)?
 
 **Interested:** 
+@dmcg - who can only make Friday
 
 ---
 
