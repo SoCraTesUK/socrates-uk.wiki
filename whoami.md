@@ -94,6 +94,28 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
   - The coolest open source project I've ever seen is renovatebot and how it keeps repos (e.g. like my [kata-bootstraps](https://github.com/rradczewski/kata-bootstraps) up-to-date automatically). Let me know if you want to know more. It's so much better than Dependabot.
   - Hobby-wise, I've been fiddling with ESP32's for a bit and got very involved with 3D printing and CAD design
 
+***
+
+[Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)
+
+- I'm a freelance technical coach
+  - I'm a member of the [Samman technical coaching society](https://www.sammancoaching.org/)
+- I'll be running a workshop during the training day on mob/ensemble facilitation
+- I've brought [JitterTed's TDD Game](https://www.youtube.com/watch?v=kwnJh_TX7SI) with me - will hopefully facilitate a game one evening
+- I like to [sing / play](https://www.instagram.com/claresudbery/) jazz and blues and rock and pop
+  - I've brought a hefty stage piano with me! I'll hopefully be joining some kind of jam session at some point
+  - I'm hoping to lead a little choir workshop while I'm here
+  - I was briefly featured on ep 5 of season 2 of [The Piano](https://www.channel4.com/programmes/the-piano) this year!
+- I have a [new podcast](https://thestreetpianist.buzzsprout.com/) where I interview street pianists
+  - ep 3 was published this week
+- I was recently (last week!!) diagnosed #actuallyautistic
+  - I also have an ADHD diagnosis pending - I'm probably what people are now calling "AuDHD"
+- I'm a frequent international conference speaker / workshop facilitator
+  - Upcoming events I'm speaking / running workshops at: [Dev2Next](https://www.dev2next.com/speaker/499747e5a8694e99adee967e2f63e0ef), [ScrumDay](https://www.scrumday.org/clare-sudbery), [Lead Dev Berlin](https://leaddev.com/leaddev-berlin), [Øredev](https://oredev.org/program)
+- I'm a word geek
+  - I'm a [published](https://www.goodreads.com/book/show/1967498.The_Dying_of_Delight) [novelist](https://s3-eu-west-1.amazonaws.com/clare-test-001/DanceYourWay/index.html), but I also love Scrabble, Wordle, cryptic crosswords etc
+  - I once spent weeks trying to design the perfect Scrabble game, and [designed a game](https://s3-eu-west-1.amazonaws.com/clare-test-001/BoobPencil/Scrabble.html) where the combined score of both players was 3674
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
