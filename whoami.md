@@ -96,10 +96,11 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
 
 ***
 
-[Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd) ([https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
+[Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd) (🦣 [https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
 
 - I'm a freelance technical coach
   - I'm a member of the [Samman technical coaching society](https://www.sammancoaching.org/)
+- SoCraTes UK was my favourite event last year. This is only my second time, but I hope I'll be back for many many more
 - I'll be running a workshop during the training day on mob/ensemble facilitation
 - I've brought [JitterTed's TDD Game](https://www.youtube.com/watch?v=kwnJh_TX7SI) with me - will hopefully facilitate a game one evening
 - I like to [sing / play](https://www.instagram.com/claresudbery/) jazz and blues and rock and pop
@@ -110,6 +111,8 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
   - ep 3 was published this week
 - I was recently (last week!!) diagnosed #actuallyautistic
   - I also have an ADHD diagnosis pending - I'm probably what people are now calling "AuDHD"
+- I was once briefly a high school maths teacher, but I didn't last long
+  - I've had millions (approx) of different jobs, but software engineering has cropped up more frequently than anything else
 - I'm a frequent international conference speaker / workshop facilitator
   - Upcoming events I'm speaking / running workshops at: [Dev2Next](https://www.dev2next.com/speaker/499747e5a8694e99adee967e2f63e0ef), [ScrumDay](https://www.scrumday.org/clare-sudbery), [Lead Dev Berlin](https://leaddev.com/leaddev-berlin), [Øredev](https://oredev.org/program)
 - I'm a word geek
