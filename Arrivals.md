@@ -28,6 +28,7 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Esko Luontola | Plane, Train | 15:10 at Heathrow, after 17 at Didcot Parkway | Looking to share a train and then a cab
+Niklas Lochschmidt | Plane, Train | 16:40 at Heathrow (LH914 from FRA), likely 19:10 at Didcot Parkway | Looking to share a cab from the station
 Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
 
 ### Thursday 19th Sept
