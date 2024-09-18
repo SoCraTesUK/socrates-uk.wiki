@@ -96,7 +96,7 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
 
 ***
 
-[Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd)
+[Clare Sudbery](https://insimpleterms.blog/sudbery-software-engineering-ltd) ([https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
 
 - I'm a freelance technical coach
   - I'm a member of the [Samman technical coaching society](https://www.sammancoaching.org/)
