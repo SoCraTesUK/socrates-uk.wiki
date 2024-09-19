@@ -2,7 +2,7 @@
 ## Organisers
 * Matthew is the facilitator.
 * The organisers are: Amélie, Chris, Ian, Oscar and Seb.
-* When we're on duty, we'll wear a blue/purple lanyard (TBC) so you can recognise us easily. Contact us with any questions or concerns.
+* When we're on duty, we'll wear a blue lanyard with SoCraTes' logo so you can recognise us easily. Contact us with any questions or concerns.
 ## Venue
 * The fire exits are clearly marked, we do not expect any test alarms so please exit if there is an alarm. There are toilets downstairs and between reception and the bedrooms. 
 * The furniture in the rooms can be re-arranged as you need, please ask the venue staff for help before you dismantle any furniture e.g. the tables in the small rooms have latches to pull them apart.
@@ -22,7 +22,7 @@
 * Check meal times and food options on the [[Wiki|Menu]]. Each meal has vegetarian and vegan options and will be served as a buffet. You can join and leave as you wish.
 * Food will only be left out for a maximum of 2 hours, make sure to arrive well before this time for meals.
 ## Code of Conduct & Photography policy
-* Please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. We've hung them on the walls around and they're also on the website. Please do not photograph anyone with a green lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
+* Please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. We've hung them on the walls around and they're also on the website. Please do not photograph anyone with a yellow lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
 ## Drinking
 * The bar will serve alcohol during the night as long as people keep buying. Please drink responsibly. Drinks from the bar or during meals are charged individually, you can put them on your room and pay at checkout.
 * If you'd like an alcohol free session or space, please speak to the organisers and we will be happy to make it happen.
