@@ -33,7 +33,7 @@ In this session, we will run an example Example Mapping workshop.
 
 I switched from React to HTMX, and my package-lock.json shrank by 14k lines. Discussion about experiences.
 
-**Interested:**
+**Interested:** TomW 
 
 ---
 
