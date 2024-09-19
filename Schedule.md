@@ -10,7 +10,7 @@
 - 14:00 [People arriving](Arrivals)
 - 15:00 Check-in opens
 - 18:15-19:20 Intro Session
-- 19:20-21:00 Dinner
+- 19:20-20:30 Dinner
 - 20:00 Informal sessions and conversation
  
 ### Friday
@@ -23,7 +23,7 @@
 - 12:30-14:00 Lunch
 - 14:00-18:00 Sessions
 - 18:15-19:15 Reflections on the day
-- 19:15-21:00 Dinner
+- 19:15-20:30 Dinner
 - 20:00 Informal sessions and conversation
  
 ### Saturday
@@ -33,7 +33,7 @@
 - 12:30-14:00 Lunch
 - 14:00-18:00 Sessions
 - 18:15-19:15 Reflections on the day / Close the Open Space
-- 19:15-21:00 Dinner
+- 19:15-20:30 Dinner
 - 20:00 Informal sessions and conversation
 
 ### Sunday
