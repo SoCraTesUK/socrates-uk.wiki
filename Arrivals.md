@@ -38,6 +38,6 @@ Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway S
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Corinna Lange     |     Train | TODO  | Taking a train from London some time in the afternoon. I would love to meet people on the train already or otherwise share a Taxi from Didcot Parkway Station. Let me know on Slack if you'd like to travel together.
+Corinna Lange     |     Train | TODO  | Taking a train from London some time in the afternoon, see Marko's entry below. Feel free to reach out on slack if you'd like to coordinate to catch a train together
 Marko Bjelac | Train | between 17 & 18 | Taking a train & taxi with Corinna (Lange - see above) & Ivana.
 Someone (@handle) |	Train |	13.37 | Looking to share a cab from Didcot Railway Station
