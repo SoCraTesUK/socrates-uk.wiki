@@ -19,6 +19,7 @@ Organisation for SoCraTes UK 2024 is well underway ✨. We will be using this wi
 * **[Code of Conduct](https://socratesuk.org/code_of_conduct.html)**: rules on how to make this an inclusive event
 * **[[COVID-Precautions]]**: Precautions and monitoring of room ventilation
 * **[[Schedule]]**: The schedule for the event
+* **[[Venue Map]]**: Map of the hotel and its meeting rooms
 * **[[Menu]]**: Menu and food information
 * **[[whoami]]**: Attending? Feel free to introduce yourself.
 * **[[Session Incubation]]**: come up with cool ideas for the conference
