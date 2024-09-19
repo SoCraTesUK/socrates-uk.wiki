@@ -16,7 +16,7 @@ Here's your guide to attending SoCraTes UK.
 Refresh your mind about the [Code of Conduct](https://socratesuk.org/code_of_conduct.html) to help make life better for everyone at the conference.
 
 ### Photography
-We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a green lanyard, even if you don't intend on sharing them.
+We'd love to have many pictures of the event! To be able to do that and respect the wishes of folks who'd rather not be photographed, we have brought some yellow lanyards that they can wear to indicate this. We ask you to be aware of where you're pointing your camera and avoid taking shots that contain anyone wearing a yellow lanyard, even if you don't intend on sharing them.
 
 ## Step 2: Get excited about the Open Space
 SoCraTes is run as an Open Space. Our lovely team have prepared a [[message|A-Message-from-the-Facilitator-And-Organisers]] for you on how to prepare.
