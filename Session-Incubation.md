@@ -14,6 +14,23 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 --> Next idea goes here <--
 
+---
+
+
+### Lets try Polis - pro-social media designed to support democracy
+
+*Hosted by TomW
+
+I was impressed by hearing a recent interview with Audrey Tang.  One of her themes is that technology and democracy appear to have become enemies, while authoritarian regimes embrace the opportunities for control that tech offers.  She and others have written a book on how this could be changed, and one element of this is Polis, software designed to help groups share opinions, listen to one another, and reach understanding and potential alignment.  There have been examples of this sort of technology underpinning the successful Sunflower movement in Taiwan.
+
+I'm inspired by the possibility of technology designed to empower freedom and democracy rather than undermine it, which appears akin to Open Space Technology but scaled up to allow larger groups to align and co-ordinate.  The Polis software seems like a good place to start, I suggest we try to set it up and run an exercise in exploring different opinions within the group on a potentially controversial topic.
+
+https://compdemocracy.org/Polis/
+https://compdemocracy.org/Usage/
+
+**Interested:** 
+
+
 —--
 
 ### Example Mapping Workshop
