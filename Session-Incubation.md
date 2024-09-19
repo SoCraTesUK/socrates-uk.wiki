@@ -19,7 +19,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ### Lets try Polis - pro-social media designed to support democracy
 
-*Hosted by TomW
+*Hosted by TomW*
 
 I was impressed by hearing a recent interview with Audrey Tang.  One of her themes is that technology and democracy appear to have become enemies, while authoritarian regimes embrace the opportunities for control that tech offers.  She and others have written a book on how this could be changed, and one element of this is Polis, software designed to help groups share opinions, listen to one another, and reach understanding and potential alignment.  There have been examples of this sort of technology underpinning the successful Sunflower movement in Taiwan.
 
@@ -58,7 +58,7 @@ I switched from React to HTMX, and my package-lock.json shrank by 14k lines. Dis
 
 *Sunday Morning*
 
-*Hosted by [Tom W]*
+*Hosted by TomW*
 
 I've identified a 5.5 miles (I guess roughly 2 hour) circular route to walk.  Any route feedback welcome, especially by anyone with local knowledge!
 
