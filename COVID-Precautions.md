@@ -21,6 +21,11 @@ as one syndicate
 
 Per 8hr day, parts per million of CO2: 1118 ppm
 
+| Date/Time | Reading | Conditions
+| ------------- | ------------- | -------------
+| 19/09 - 10:15ish  | > 1400 (red)  | Room full, windows closed (back to green after windows opened)
+| 19/09 - 15:00-16:00  | 520-530 (green) | Room half full, windows opened
+
 ### Crimson Birch
 
 Per 8hr day, parts per million of CO2: 1663 ppm        
