@@ -14,6 +14,17 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 --> Next idea goes here <--
 
+—--
+
+### Example Mapping Workshop
+
+*Hosted by Barney Dellar*
+
+In this session, we will run an example Example Mapping workshop. 
+
+**Interested:**
+
+
 ---
 
 ### HTMX
