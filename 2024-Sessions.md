@@ -11,6 +11,18 @@
 
 # Fri 20th Sept
 
+## Continuous deployment - No PRs (TBD), No Estimates, No Sprints, Pair Programming / Mob
+
+Ivan (notes by Anita)
+
+- just-in-time slicing (better than fortnightly meeting)
+- no estimates Vs each slice is unit 1
+- no projects?
+  - usually fixed start-date/end-date/scope is fiction. Concept of products and features is useful.
+- TBD - trunk based development
+- https://slap.pm/ 
+  - sweary lightweight agile planning
+
 # Sat 21st Sept
 
 # Sun 22nd Sept
