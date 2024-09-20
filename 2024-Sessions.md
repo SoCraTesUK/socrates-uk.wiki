@@ -23,6 +23,11 @@ Ivan (notes by Anita)
 - https://slap.pm/ 
   - sweary lightweight agile planning
 
+## Writing (Asynch Session)
+Let's talk about the challenges and joys of knowledge work (using words).
+
+[Join here!](https://github.com/SoCraTesUK/socrates-uk/wiki/Writing-Asynch-Session)
+
 # Sat 21st Sept
 
 # Sun 22nd Sept
