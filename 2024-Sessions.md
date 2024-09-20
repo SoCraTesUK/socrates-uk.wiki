@@ -26,6 +26,35 @@ Let's talk about the challenges and joys of knowledge work (using words).
 
 [Join here!](https://github.com/SoCraTesUK/socrates-uk/wiki/Writing-Asynch-Session)
 
+## How do you use BDD?
+
+Here is the annotated photo of the panel:
+
+[![How do you do BDD](https://raw.githubusercontent.com/mbjelac/socratesuk2024/4e1027124bc9c2aa1587330287c9616851c61c04/how_bdd_annotated_thumb.png)](https://raw.githubusercontent.com/mbjelac/socratesuk2024/refs/heads/main/how_bdd_annotated.jpeg)
+
+The session was awesome!
+
+Many thanks to everyone for showing up & participating!
+
+Text interpretation of the annotated panel:
+
+The point of BDD is having conversations with the client (customer/stakeholders, etc.) and capturing the ideas in those conversations.
+
+A nice agile-like cycle to do BDD with is:
+
+1. Discovery: conversation with clients to get their ideas out\*
+2. Formulation: transforming those ideas into concrete & specific format (e.g. examples)
+3. Automation: make the examples runnable by a test runner
+4. Implementation: duh
+
+If you do this for a small enough piece of the software, you can get early feedback from customers.
+
+However, you can get feedback from the client even sooner if you show them the formulation (2) and see if they understand it and if it's correct.
+
+-- [Marko](https://techhub.social/@markobjelac)
+
+<sub>* Usually clients don't have time to sit with developers through formulation, let alone automation & implementation.</sub>
+
 # Sat 21st Sept
 
 # Sun 22nd Sept
