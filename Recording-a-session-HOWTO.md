@@ -8,17 +8,12 @@ Make sure you link your session back to the [[Sessions|2024-Sessions]] page so p
 
 # Images
 
-Uploading images can be more painful as it requires you to clone and merge, which you are welcome to do if you would like.
-
-To make things quicker I suggest one of the following:
-
-1. Use a hack of the github issuer tracker, which allows you to drag and drop images into the editor e.g. https://github.com/SoCraTesUK/socrates-uk/issues/85
-
-2. Use [imgur.com](https://imgur.com/upload) or a similar service which allows you to upload and link images without having to sign up.
+Uploading images is [now straightforward](https://github.blog/changelog/2022-02-14-upload-images-to-wiki-pages/): drag & drop the image in the textbox! 
+Be mindful of the size of the image :)
 
 # What to record?
 
 * Photos of projected content/flipchart/post-its
 * Bullets of topics covered, things learnt, discovered
 * Links to materials or documentation
-* Photo of the session in progress (ask for permission and respect any yellow lanyards)
+* Photo of the session in progress (ask for permission in general and respect any yellow lanyards)
