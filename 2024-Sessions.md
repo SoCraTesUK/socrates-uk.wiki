@@ -11,7 +11,7 @@
 
 # Fri 20th Sept
 
-## Continuous deployment - No PRs (TBD), No Estimates, No Sprints, Pair Programming / Mob
+## Continuous deployment - No PRs (TBD), No Estimates, No Sprints, Pair Programming / Mob
 
 Ivan (notes by Anita)
 
