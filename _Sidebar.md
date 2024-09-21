@@ -1,2 +1,2 @@
-[[Home]]
-[[2024 Sessions]]
+* [[Home]]
+* [[2024 Sessions]]
