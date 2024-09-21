@@ -140,7 +140,18 @@ There is a lot of kindness, wanting to cooperate, regard for others feelings;
 
 ## I switched from React to HTMX, and my package-lock.json shrank by 14 000 lines
 
-[Slides (PDF)](https://github.com/user-attachments/files/17084108/territory.bro.from.react.to.htmx.pdf)
+Why htmx:
+
+![htmx meme 1](https://github.com/user-attachments/assets/917bfa85-594a-454b-a85f-60f28ce5cab6)
+
+![htmx meme 2](https://github.com/user-attachments/assets/ce47be20-c045-43bf-8328-471b6e7f73ef)
+
+[How Did REST Come To Mean The Opposite of REST?](https://htmx.org/essays/how-did-rest-come-to-mean-the-opposite-of-rest/) and [other essays](https://htmx.org/essays/)
+
+![htmx meme 3](https://github.com/user-attachments/assets/cc9e43e2-7add-4948-9ff9-b8f7878d242e)
+
+
+[My slides (PDF)](https://github.com/user-attachments/files/17084108/territory.bro.from.react.to.htmx.pdf)
 
 HTMX web site: https://htmx.org/
 
