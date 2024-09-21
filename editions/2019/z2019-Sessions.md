@@ -6,7 +6,7 @@
 
 # Fri 7th June
 
-[Organisation Smells](https://github.com/lscc/socrates-uk/wiki/Organisation-Smells)
+[Organisation Smells](https://github.com/lscc/socrates-uk/wiki/2019-Organisation-Smells)
 
 [Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/TCR)
 
