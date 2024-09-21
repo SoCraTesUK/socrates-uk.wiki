@@ -151,6 +151,23 @@ Good presentation of real-world htmx: https://htmx.org/essays/a-real-world-react
 
 # Sat 21st Sept
 
+## Unit testing UI components and HTML templates
+
+https://x.com/EskoLuontola/status/1793950013816713691
+
+![html visualisation example](https://github.com/user-attachments/assets/7922ef81-a0b7-4e8a-86da-bde7d83ae128)
+
+Basic html visualisation with regex:  
+https://martinfowler.com/articles/tdd-html-templates.html#BonusLevelStringlyAsserted  
+https://github.com/xpmatteo/tdd-html-templates/blob/e9de5c6872d6273b19fa62d8df19762bfbd0e37b/java/src/test/java/org/example/HtmUtil.java  
+https://github.com/xpmatteo/tdd-html-templates/blob/e9de5c6872d6273b19fa62d8df19762bfbd0e37b/java/src/test/java/org/example/HtmUtilTest.java
+
+More advanced html visualisation with html parser:  
+https://github.com/luontola/territory-bro/blob/2024-09-13/src/territory_bro/ui/html.clj#L81  
+https://github.com/luontola/territory-bro/blob/2024-09-13/test/territory_bro/ui/html_test.clj#L12
+
+
+
 # Sun 22nd Sept
 
 # Previous Editions
