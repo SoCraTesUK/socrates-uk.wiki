@@ -30,7 +30,7 @@ Let's talk about the challenges and joys of knowledge work (using words).
 
 Here is the annotated photo of the panel:
 
-[![How do you do BDD](https://raw.githubusercontent.com/mbjelac/socratesuk2024/4e1027124bc9c2aa1587330287c9616851c61c04/how_bdd_annotated_thumb.png)](https://raw.githubusercontent.com/mbjelac/socratesuk2024/refs/heads/main/how_bdd_annotated.jpeg)
+[![How do you do BDD](https://raw.githubusercontent.com/mbjelac/socratesuk2024/44d9a50e2c91c64cb926cadab053aa0b4f334d32/how_bdd_annotated_thumb.png)](https://raw.githubusercontent.com/mbjelac/socratesuk2024/refs/heads/main/how_bdd_annotated.jpeg)
 
 The session was awesome!
 
