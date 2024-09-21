@@ -138,6 +138,15 @@ It helps to deflect the situation - ok they're not idiots, they do these things 
 Two branches - empathic connection and honest self-communication; your feelings and needs on the table;
 There is a lot of kindness, wanting to cooperate, regard for others feelings;
 
+## I switched from React to HTMX, and my package-lock.json shrank by 14 000 lines
+
+[Slides (PDF)](https://github.com/user-attachments/files/17084108/territory.bro.from.react.to.htmx.pdf)
+
+HTMX web site: https://htmx.org/
+
+80% of what you'll ever need in a web app: https://htmx.org/examples/click-to-edit/
+
+Good presentation of real-world htmx: https://htmx.org/essays/a-real-world-react-to-htmx-port/
 
 
 # Sat 21st Sept
