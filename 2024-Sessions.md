@@ -55,6 +55,91 @@ However, you can get feedback from the client even sooner if you show them the f
 
 <sub>* Usually clients don't have time to sit with developers through formulation, let alone automation & implementation.</sub>
 
+## Non violent communication for conflicts
+
+Violent communication is acting towards your needs without considering needs of others affected by the action
+
+There are needs, and there are strategies meeting these needs
+Strategies can meet many needs; A need can be meet by many strategies
+
+Conflicts are not of needs, but of strategies
+
+If we are from similar culture and language we often have similar needs / we often prioritise them similarly
+
+Sometimes it's enough to be seen / heard.
+
+NVC can be a way to communicate; But more in exercises than real world - sounds stilted, for some it sounds manipulative; observation, non-judgement, solution, statement...
+
+I recommend to use it as a tool to look at conflict - where did we propose strategies, where did they clash, what could be the need behind it?
+
+NVC as a way to look at past conflict - bar too high to use it in the present; a tool to reconnecting to another person after a conflict; otherwise a bar too high;
+
+When you feel unpleasant feelings - sad, angry, lonely - a sign that some needs are not fulfilled; 
+If you feel pleasant feelings, happy, elated, inspired, warm, right in this moment an important need of yours is fulfilled;
+
+Seeing yourself as too emotional - means you are disregarding your needs; Feel all your feelings
+
+If you get into storytelling, mix thoughts and feelings, you feelings persist;
+
+If you pay attention, short meditation - your feeling is gone;
+
+Breakdown of communication; The need to see each other was not recognised on both parts;
+
+Opening up about your feelings and needs: I'm shocked and very sad, because I value kindness a lot, and it looks very unkind to me;
+
+So first have time out that you need time to reconnect with yourself;
+
+Introspection and reflection;
+
+Where does this sit in my body, what part of my body is reacting; observing your body can give you rough outline - what you feel;
+
+On internet lists of feelings and needs, helpful - lists of needs; 
+
+Lists of feelings - nuances, expressiveness;
+
+Developing better sense of what you feel is part of non violent communication;
+
+=========
+
+Reaction to idiocy different - I don't have anything to say to that, so I won't say anything; I'd like a way to connect with people that have different views but that's not a thing I do very well;
+
+Kindle curiosity - what circumstances, what chain of events lead to this person saying this thing; What makes you say this; What need could that person fullfill with that obviously false statement; What could the value be to them;
+
+Two parts - when smalltalk involved I feel uneasy - what need not met? Is it authenticity? Or need to perform? Fear if I don't do it well? Triviality?
+Others need - small talk a way to connect - a need - how I can meet it differently?
+
+A course - how to small talk. Helped understand what it is and how to do it, but still not good at it.
+
+Fisk - tv show, a lawyer, doesn't understand small talk; gets advice, performs;
+
+=========
+
+Recommendations:
+
+Classic book by Marshall Rosenberg - Non Violent Communication - Language for life; Then took a course - trainer was very eloquent, sounded natural; that hooked me for life; 
+
+Will dig up Youtube videos;
+
+A podcast into NVC?
+
+Connect to another person instead of trying to convince them; Do you want to be right or do you want to be happy? The only way to convince people is to connect to them and understand them; "How to change your mind" and "You're not so smart";
+Best way to change minds is long conversations; Practising NVC is expressing what goes inside yourself;
+
+Asking other person about their needs and feelings - being interested - separating their strategies / judgements from their needs; Maybe xenophobic people concerned about safety and belonging;
+
+Polis - people with different political opinions but things in common - from the same group; expressing yourself and listening to needs of the other person - that creates a connection; doesn't mean you have to agree - just that you are interested;
+
+When is it worth it to try and change someone's mind? Depends how much energy you can expend, how much it affects you; The more there's at stake, the more pressure there is;
+
+=======
+
+It helps to deflect the situation - ok they're not idiots, they do these things for good reasons; This stupid strategy helps them go through daily lives and be heroes of their story; But what if it affects me? At which point do you empathise? Become more clear about needs  - whenever I interact with them these needs are not met (for example valuing my time, need for structure); TRy to understand them, have healthy boundaries; Being transparent;
+
+Two branches - empathic connection and honest self-communication; your feelings and needs on the table;
+There is a lot of kindness, wanting to cooperate, regard for others feelings;
+
+
+
 # Sat 21st Sept
 
 # Sun 22nd Sept
