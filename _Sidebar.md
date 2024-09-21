@@ -1,5 +1,4 @@
 * [[Home]]
-
 * [Code of Conduct](https://socratesuk.org/code_of_conduct.html): rules on how to make this an inclusive event
 * [[COVID-Precautions]]: Precautions and monitoring of room ventilation
 * [[Schedule]]
