@@ -179,6 +179,72 @@ https://github.com/luontola/territory-bro/blob/2024-09-13/test/territory_bro/ui/
 
 
 
+## XP in VR - sitting together when afar
+
+### Current hardware
+
+- Resolution
+    - from 2000x2000 to 4000x4000 per eye
+- Panels
+    - LCD, QLED, OLED, micro-OLED (OLED on silicon)
+    - brightness
+    - mura
+    - screen door effect (on low resolution headsets)
+- Field of view
+    - typ. 100-120 degrees
+    - prototype with up to 240 degrees: https://youtu.be/y054OEP3qck?t=295
+- Pixels per degree (PPD)
+    - human eye resolution: 60 PPD
+    - Varjo XR-4: 55 PPD
+    - Meta Quest 3: 25 PPD
+- Lenses
+    - lens types: fresnel, pancace, aspheric, dual aspheric
+    - edge-to-edge clarity
+    - size of the sweet spot
+    - distortions
+    - glare
+    - efficiency (up to 90% brightness may be lost)
+- IPD (interpupillary distance)
+    - manually adjustable, automatic adjustment, fixed (BigScreen Beyond)
+- Face mask
+    - same for all, many options (Apple Vision Pro), custom 3D printed (BigScreen Beyond)
+- Weight
+    - the lightest: Bigscreen Beyond, 127 g without headstrap
+    - front-heavy (Meta Quest 3, Apple Vision Pro) vs balanced (Varjo XR-4)
+- Face fan
+    - avoid sweat and the lenses fogging up
+- Microphone quality
+    - Bigscreen Beyond & Valve Index good; Meta Quest bad
+- Speakers
+    - over the ear, in the strap, external headphones
+- Video passthrough (XR/MR/AR)
+- Eye tracking
+    - enables dynamic foveated rendering (improves performance, a must at 4K+ resolution)
+- Hand tracking
+- [Full-body tracking](https://www.youtube.com/@DustBunnyVR/search?query=full%20body)
+    - Lighthouse-based (most accurate), IMU-based (cheaper), camera-based (can do at least [half-body tracking](https://www.youtube.com/watch?v=v6KJ_M_1iRE), maybe some day more)
+- Haptic feedback
+    - [touch for fingertips](https://newatlas.com/vr/fluid-reality-introduces-its-untethered-high-res-haptic-vr-gloves/)
+    - [restrict finger movement](https://www.youtube.com/watch?v=huNdXJuDMUQ)
+
+### What we want
+
+- Infinite desktop space, floating windows in 3D space
+- Infinite whiteboard
+- Infinite meeting rooms; room layout adjustable as needed
+    - you could have the office as a doll house inside a room, so you can see where the other people are, and then teleport there: https://youtu.be/eLoVnZZWwEM?t=1099
+- All people sitting on the same seat, overlapping, to easily see the same screen/perspective
+- Spacial audio
+    - Go over to somebody's desk to gain attention
+- Radiators, physically spaced
+    - People will see when you go look at the board
+- Go to lunch together (?)
+    - I go to my kitchen, you go to your kitchen; they would show up in the same virtual location
+- Haptic feedback, so you can feel any virtual buttons
+- Good hand tracking (instead of VR controllers), so you can still use a physical keyboard and mouse
+
+
+
 # Sun 22nd Sept
 
 # Previous Editions
