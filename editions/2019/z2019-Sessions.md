@@ -8,7 +8,7 @@
 
 [Organisation Smells](https://github.com/lscc/socrates-uk/wiki/2019-Organisation-Smells)
 
-[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/TCR)
+[Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/2019-TCR)
 
 [TDD Cheating - Confessions of a Crafter](https://github.com/lscc/socrates-uk/wiki/TDD-Cheating---Confessions-of-a-Crafter)
 
