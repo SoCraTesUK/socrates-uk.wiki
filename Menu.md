@@ -39,3 +39,8 @@ Rocket, Spinach & Italian Cheese Salad
 _Dessert_
 PBD – Tirmisu
 PBD – Salted Caramel Panna Cotta, Flapjack Crumble
+
+**Sunday Lunch**
+
+Normal restaurant menu and pay the hotel directly.
+Actual menu at the bar and reception
