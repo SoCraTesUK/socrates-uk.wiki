@@ -153,7 +153,7 @@ Good presentation of real-world htmx: https://htmx.org/essays/a-real-world-react
 
 ## Unit testing UI components and HTML templates
 
-https://x.com/EskoLuontola/status/1793950013816713691
+Thread: https://x.com/EskoLuontola/status/1793950013816713691
 
 ![html visualisation example](https://github.com/user-attachments/assets/7922ef81-a0b7-4e8a-86da-bde7d83ae128)
 
