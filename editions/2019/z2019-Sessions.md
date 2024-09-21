@@ -10,7 +10,7 @@
 
 [Test && Commit || Revert](https://github.com/lscc/socrates-uk/wiki/2019-TCR)
 
-[TDD Cheating - Confessions of a Crafter](https://github.com/lscc/socrates-uk/wiki/TDD-Cheating---Confessions-of-a-Crafter)
+[[TDD Cheating - Confessions of a Crafter|TDD-Cheating---Confessions-of-a-Crafter]]
 
 [Live coding - Kotlin / Native Snake](https://github.com/lscc/socrates-uk/wiki/Live-coding---Kotlin---Native-Snake)
 
