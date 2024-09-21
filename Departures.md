@@ -10,4 +10,5 @@ _who_ | _how_ | _when_ | _comment_
 Niklas Lochschmidt (@Niklas_L) | Train | 🚕 from hotel at 07:30  | I am happy to cover the cost of the cab to Didcot Parkway
 Seymour Pattisson (@Seymour) <br> Prashant Kale (@prashant)| Train | 10:40am from hotel <br>🚆 11:03 Ditcot<br>🚆 11:42 Ditcot  | Sharing a cab to Didcot Parkway
 Barney Dellar | Train | 🚕 at 09:30, 🚆 at 10:06 Ditcot Parkway | Sharing a cab to Didcot Parkway
+Esko Luontola | Train, Plane | 🚕 between 11-12, then 🚆 to Heathrow | Sharing a cab to Didcot Parkway
 Someone (@handle) |	Train |	13.37 | Looking to share a cab to Didcot Railway Station
