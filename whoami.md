@@ -4,9 +4,9 @@ Tell us who you are :)
 
 Barney Dellar
 
-[LinkedIn](https://www.linkedin.com/in/%E2%9C%8A%F0%9F%8F%BFbarney-dellar-88487b83)
+[LinkedIn ](https://www.linkedin.com/in/%E2%9C%8A%F0%9F%8F%BFbarney-dellar-88487b83)
 
-[Mastodon](@BarneyDellar@mastodon.scot)
+[Mastodon 🦣](@BarneyDellar@mastodon.scot)
 
 * Based in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 
 * Works for Canon Medical 
