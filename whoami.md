@@ -2,6 +2,19 @@ Tell us who you are :)
 
 ***
 
+Barney Dellar
+
+[LinkedIn](https://www.linkedin.com/in/%E2%9C%8A%F0%9F%8F%BFbarney-dellar-88487b83)
+
+[Mastodon](@BarneyDellar@mastodon.scot)
+
+* Based in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 
+* Works for Canon Medical 
+* I write code and coach teams on how to do TDD, CI/CD, Ensemble Programming etc
+* I play guitar and sing Scottish folk songs
+
+***
+
 [Amélie C.](https://freeradical.zone/@AmelieCornelis)
 
 * Tech person living in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
