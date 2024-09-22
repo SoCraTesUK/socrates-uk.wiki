@@ -135,7 +135,7 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
 - worked as a Software engineer for about 8 years
 - studied maths before then
 - I'm organizing a (usually) weekly online discussion group about all thing software craft (https://codersonly.org/events/software-craft-study-group/)
-- Enjoying playing board games, role playing games, video games and the piano.
+- Enjoy playing board games, role playing games, video games and the piano.
 
 #### Previous Editions
 
