@@ -9,8 +9,9 @@ Barney Dellar
 [Mastodon 🦣](@BarneyDellar@mastodon.scot)
 
 * Based in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿 
-* Works for Canon Medical 
+* I work for Canon Medical 
 * I write code and coach teams on how to do TDD, CI/CD, Ensemble Programming etc
+* I run [Coderetreats](https://www.coderetreat.org)
 * I play guitar and sing Scottish folk songs
 
 ***
