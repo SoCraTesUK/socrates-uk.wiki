@@ -170,6 +170,22 @@ Ellen Potter
 * Based in Cambridge. If you're in town and wants something to do on a Saturday, the Programmers' Study Group hosts [Coding & Brunch](https://www.meetup.com/Cambridge-Programmers-Study-Group/) most weeks. Everyone welcome.
 
 
+*** 
+Dan Haywood
+
+[LinkedIn](https://www.linkedin.com/in/dkhaywood/) & [
+
+* UK-based consultant, a grey beard (without the beard)
+
+* 1st time at Socrates, but a fan of open (un)conferences ... made me very nostalgic for XP/SPA unconferences past.
+
+* Split my time between two long term clients in rather different roles: in the public sector for the Irish Government, attempting to improve development practices & org structure for 100s of people, and in the private sector cutting code in a team of 4, building/maintaining the in-house "ERP" for a company that owns and operates shopping centres across Europe.
+
+* Committer and original chair of [Apache Causeway](https://causeway.apache.org], an implementation of the naked objects pattern (based on Spring-Boot) for building DDD apps with tiny teams.  If you'd like a brown bag session at the place you work, do please hit me up.
+
+* Based in Malvern, Worcs.
+
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
