@@ -119,6 +119,8 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
   - I'm a [published](https://www.goodreads.com/book/show/1967498.The_Dying_of_Delight) [novelist](https://s3-eu-west-1.amazonaws.com/clare-test-001/DanceYourWay/index.html), but I also love Scrabble, Wordle, cryptic crosswords etc
   - I once spent weeks trying to design the perfect Scrabble game, and [designed a game](https://s3-eu-west-1.amazonaws.com/clare-test-001/BoobPencil/Scrabble.html) where the combined score of both players was 3674
 
+***
+
 [Niklas Lochschmidt](https://niklaslochschmidt.com)
 🦣 [@Niklas_L@mastodon.social](https://mastodon.social/@Niklas_L))
 - Staff Software Engineer at [enode.com](https://enode.com)
