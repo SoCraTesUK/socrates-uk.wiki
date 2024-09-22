@@ -151,6 +151,25 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
 - I'm organizing a (usually) weekly online discussion group about all thing software craft (https://codersonly.org/events/software-craft-study-group/)
 - Enjoy playing board games, role playing games, video games and the piano.
 
+***
+
+Ellen Potter
+
+[LinkedIn](https://uk.linkedin.com/in/ellen-potter-466081201)
+
+* Freelance software developer. Working on "Securing Government Services" until March 2025.
+
+* 1st time Socrates attendee.
+
+* Former historian / recovering academic. I used to work in historical demography (population change over time). I mostly worked on the socioeconomic gradient in infant mortality, which means that babies from poorer families are more likely to die before their 1st birthday. For a long time it was unclear if that's always happened or if it's a purely modern problem. (If anyone's curious, it probably started happening in England around the 1870s.)
+
+* Currently re-learning SML. Please recommend your favourite SML talks and books! :)
+
+* Occasional contributor to [Oil Shell](https://www.oilshell.org/). If you're interested in learning about interpreters / compilers, it's a project that's really open to new contributors.
+
+* Based in Cambridge. If you're in town and wants something to do on a Saturday, the Programmers' Study Group hosts [Coding & Brunch](https://www.meetup.com/Cambridge-Programmers-Study-Group/) most weeks. Everyone welcome.
+
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
