@@ -173,7 +173,7 @@ Ellen Potter
 *** 
 Dan Haywood
 
-[LinkedIn](https://www.linkedin.com/in/dkhaywood/) & [
+[LinkedIn](https://www.linkedin.com/in/dkhaywood/)
 
 * UK-based consultant, a grey beard (without the beard)
 
