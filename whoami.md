@@ -181,7 +181,7 @@ Dan Haywood
 
 * Split my time between two long term clients in rather different roles: in the public sector for the Irish Government, attempting to improve development practices & org structure for 100s of people, and in the private sector cutting code in a team of 4, building/maintaining the in-house "ERP" for a company that owns and operates shopping centres across Europe.
 
-* Committer and original chair of [Apache Causeway](https://causeway.apache.org], an implementation of the naked objects pattern (based on Spring-Boot) for building DDD apps with tiny teams.  If you'd like a brown bag session at the place you work, do please hit me up.
+* Committer and original chair of [Apache Causeway](https://causeway.apache.org), an implementation of the naked objects pattern (based on Spring-Boot) for building DDD apps with tiny teams.  If you'd like a brown bag session at the place you work, do please hit me up.
 
 * Based in Malvern, Worcs.
 
