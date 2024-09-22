@@ -129,6 +129,14 @@ Doing a lot of Kubernetes/DevOps/Continuous Delivery Training lately which I cou
 - I seek out technology that „just works“
 - …like board games, for example
 
+***
+
+[Corinna Lange](https://www.linkedin.com/in/corinna-lange)
+- worked as a Software engineer for about 8 years
+- studied maths before then
+- I'm organizing a (usually) weekly online discussion group about all thing software craft (https://codersonly.org/events/software-craft-study-group/)
+- Enjoying playing board games, role playing games, video games and the piano.
+
 #### Previous Editions
 
 **[[z2023-whoami]]**
