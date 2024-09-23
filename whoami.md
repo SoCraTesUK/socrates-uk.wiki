@@ -185,10 +185,9 @@ Dan Haywood
 
 * Based in Malvern, Worcs.
 
-*** 
-Nick Humberstone
+***
 
-[LinkedIn](https://www.linkedin.com/in/nickhumberstone/)
+*[Nick Humberstone](https://www.linkedin.com/in/nickhumberstone/)*
 
 * Transitioning from IT support to Software Development
 
