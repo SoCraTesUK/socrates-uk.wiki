@@ -185,6 +185,23 @@ Dan Haywood
 
 * Based in Malvern, Worcs.
 
+*** 
+Nick Humberstone
+
+[LinkedIn](https://www.linkedin.com/in/nickhumberstone/)
+
+* Transitioning from IT support to Software Development
+
+* London based, regular at the eXtreme Tuesday Club XP meetup [Link to Meetup Group](https://www.meetup.com/extreme-tuesday-club-xtc/)
+
+* 1st time at Socrates - and planning to come back every year
+
+* My two main personal projects are:
+1. Retrospect - A social journalling app for Android (email me for invite to closed testing - it helps me out!)
+2. [XTC.vote](xtc.vote) - topic proposal and voting platform for Open Spaces events (still under construction)
+
+* Other hobbies include Toastmasters public speaking, board games, and enjoying all the delicious vegan food available in London
+
 
 #### Previous Editions
 
