@@ -197,7 +197,7 @@ Dan Haywood
 
 * My two main personal projects are:
 1. Retrospect - A social journalling app for Android (email me for invite to closed testing - it helps me out!)
-2. [XTC.vote](xtc.vote) - topic proposal and voting platform for Open Spaces events (still under construction)
+2. [XTC.vote](https://xtc.vote) - topic proposal and voting platform for Open Spaces events (still under construction)
 
 * Other hobbies include Toastmasters public speaking, board games, and enjoying all the delicious vegan food available in London
 
