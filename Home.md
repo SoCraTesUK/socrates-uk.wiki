@@ -1,4 +1,4 @@
-We are now digesting SoCraTes UK 2024! ✨. We will be using this wiki to help us all self-organise and capture information about the event.
+We are now preparing SoCraTes UK 2025! ✨. We will be using this wiki to help us all self-organise and capture information about the event.
 
 * Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [linked-in](https://www.linkedin.com/feed/hashtag/?keywords=socratesuk), etc.
 
