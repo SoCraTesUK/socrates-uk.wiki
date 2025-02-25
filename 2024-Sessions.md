@@ -1,5 +1,11 @@
 [Recording a session HOWTO](https://github.com/lscc/socrates-uk/wiki/Recording-a-session-HOWTO)
 
+# Blog posts
+* Fran Buontempo: [SoCraTesUK 2024](https://buontempoconsulting.blogspot.com/2024/09/socratesuk-2024.html)
+* Barney Dellar: [ SoCraTes UK 2024 trip report
+](https://barneydellar.blogspot.com/2024/09/socrates-uk-2024-trip-report.html)
+* Marko Bjelac: [SoCraTes UK 2024](https://dev.to/mbjelac/socrates-uk-2024-1d9m)
+
 # Thu 19th Sept
 
 # Fri 20th Sept
