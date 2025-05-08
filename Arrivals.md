@@ -22,22 +22,9 @@ Although there are local bus services that take you _some_ of the way to the ven
 
 It'll keep things tidy here if you put your handles (slack, mastodon, etc) on the [[whoami]] page, and reference/link your name here.
 
-### Wednesday 18 Sept
+### Thursday 29 May
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Esko Luontola | Plane, Train | 15:10 at Heathrow, after 17 at Didcot Parkway | Looking to share a train and then a cab
-Raimo Radczewski | Cab | 18:00 at Didcot Parkway | Looking to share a cab!
-Niklas Lochschmidt | Plane, Train | 16:40 at Heathrow (LH914 from FRA), likely 19:10 at Didcot Parkway | Looking to share a cab from the station
-Oscar Duignan (profile pic with pink hair not other!) | bristol to didcot train | arrive at didcot 4:30pm | happy to wait a little bit to share a taxi to venue if anyone is getting there close to the same time, I'm getting there a bit early because I have the masks and tests for attendees to distribute |
-Someone (@handle) |	Train |	12.34 | Looking to share a cab from Didcot Parkway Station
-
-### Thursday 19th Sept
-
-Name              | Travelling by | Time of arrival     | Comments
-------------------|--------------|---------------------|-----------------------
-_who_ | _how_ | _when_ | _comment_
-Corinna Lange     |     Train | TODO  | Taking a train from London some time in the afternoon, see Marko's entry below. Feel free to reach out on slack if you'd like to coordinate to catch a train together
-Marko Bjelac | Train | between 17 & 18 | Taking a train & taxi with Corinna (Lange - see above) & Ivana.
-Someone (@handle) |	Train |	13.37 | Looking to share a cab from Didcot Railway Station
+Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab
