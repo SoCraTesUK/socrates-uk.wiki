@@ -1,4 +1,4 @@
-# Menu for SoCraTes 2024
+# Menu for SoCraTes 2025
 Water, Coffee and Tea is provided throughout the day and there is a snack available during the morning and afternoon.
 Meal times:
 * Breakfast  7-9.30am on Fri, 7:30-10:30am on Sat/Sun
@@ -11,36 +11,4 @@ Just so you know, Snacks are brought to the coffee point at ~11.00 and ~15.30.
 
 We have these indicative menus from the venue, which may be subject to some changes as it depends on whether they actually get their deliveries (there are still supply chain issues).
 
-Better late than never, here's the remaining menus for the stay:
-
-**Saturday Dinner**
-
-_Main_
-Garlic & Rosemary Roasted Pork Belly
-Vegetarian Mince Cottage Pie
-Courgette & Basil Risotto, Sauteed Courgette, Black Olive Crumb
-
-_Sides_
-Cauliflower Cheese
-Homemade Yorkshire Pudding
-Roast Potatoes
-Seasonal Mixed Greens Salad
-
-_Salad_
-
-Salad - Plain Cucumber; Tomatoes; Coleslaw; Sweetcorn Kernals; Plain Mixed Peppers;
-Pickled Red Cabbage Salad; Rocket; Mixed Leaf Salad
-
-_Salad Composites_
-
-Peruvian Charred Corn Slaw & Seasonal Spring Onion Salad
-Rocket, Spinach & Italian Cheese Salad
-
-_Dessert_
-PBD – Tirmisu
-PBD – Salted Caramel Panna Cotta, Flapjack Crumble
-
-**Sunday Lunch**
-
-Normal restaurant menu and pay the hotel directly.
-Actual menu at the bar and reception
+Soon to come: menus for the stay!
