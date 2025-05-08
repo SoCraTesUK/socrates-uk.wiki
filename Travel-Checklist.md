@@ -1,6 +1,6 @@
 ## UK electronic travel authorisation (ETA)
 
-If you are coming from outisde the UK and are not a UK citizen then you will need an electronic travel authorisation. See [here](wiki/Entering-the-UK-‐-ETA).
+If you are coming from outisde the UK and are not a UK citizen then you will need an electronic travel authorisation. See [here](Entering-the-UK-‐-ETA).
 
 ## Transport
 
