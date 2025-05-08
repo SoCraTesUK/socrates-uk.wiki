@@ -8,7 +8,7 @@ We are now preparing SoCraTes UK 2025! ✨. We will be using this wiki to help u
 
 * **[[Organisers'-announcements]]**
 
-## 2024
+## 2025
 
 ### Contacts
 
@@ -26,7 +26,7 @@ We are now preparing SoCraTes UK 2025! ✨. We will be using this wiki to help u
 * **[[Lightning Talks]]**: get your point across in five minutes or less
 * **[[Evening Events]]**: things to do from 7pm to 9am
 * **[[Marketplace]]**: pictures of the current market place
-* **[[2024 Sessions]]**: Blog posts, photos and everything else produced during the conference
+* **[[2025 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Travel
 
@@ -40,6 +40,12 @@ We are now preparing SoCraTes UK 2025! ✨. We will be using this wiki to help u
 Bear in mind taxis often only take cash.
 
 # Previous years
+
+## 2024
+* [[People|z2024 whoami]]
+* [[Programme|z2024 marketplace]]
+* **[[2024 Sessions]]**: Blog posts, photos, and everything else produced during the conference
+
 
 ## 2023
 
