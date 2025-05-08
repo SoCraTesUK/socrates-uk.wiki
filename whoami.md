@@ -204,5 +204,6 @@ Dan Haywood
 
 #### Previous Editions
 
+**[[z2024-whoami]]**
 **[[z2023-whoami]]**
 
