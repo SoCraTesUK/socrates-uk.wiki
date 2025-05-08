@@ -18,4 +18,5 @@ So, what do you want to do to relax and have a good time with other software cra
 
 #### Previous Editions
 
+**[[z2024-Evening-Events]]**
 **[[z2019-Evening-Events]]**
