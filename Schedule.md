@@ -1,16 +1,9 @@
-### Wednesday
-- 14:00 [People arriving](Arrivals), setup rooms
-- 15:00 Check-in opens
-- 19:00-21:00 Dinner
-- 20:00 Informal activities
 
 ### Thursday
-- 07:00-09:00 Breakfast 
-- 09:30-17:45 Training Day
 - 14:00 [People arriving](Arrivals)
 - 15:00 Check-in opens
-- 18:15-19:20 Intro Session
-- 19:20-20:30 Dinner
+- 18:00-19:15 Intro Session
+- 19:15-20:30 Dinner
 - 20:00 Informal sessions and conversation
  
 ### Friday
