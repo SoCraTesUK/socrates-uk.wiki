@@ -43,7 +43,6 @@ Bear in mind taxis often only take cash.
 
 ## 2024
 * [[People|z2024 whoami]]
-* [[Programme|z2024 marketplace]]
 * **[[2024 Sessions]]**: Blog posts, photos, and everything else produced during the conference
 
 
