@@ -1,3 +1,7 @@
+## UK electronic travel authorisation (ETA)
+
+If you are coming from outisde the UK and are not a UK citizen then you will need an electronic travel authorisation. See [here](wiki/Entering-the-UK-‐-ETA).
+
 ## Transport
 
   * Book your **train tickets** ahead of time if possible. Tickets tend to be more expensive on the day. You're [looking for Didcot Parkway station](https://www.miltonoxfordshire.co.uk/contact).
