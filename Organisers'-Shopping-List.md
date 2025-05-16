@@ -3,7 +3,7 @@
 See [this sheet](https://docs.google.com/spreadsheets/d/1NmKMK365IDgno69i7Ge2DC9d9QQkk488Af1_1IVIy6U/edit?usp=sharing)
 in the organisers' Google Drive.
 
-## Stuff we need to buy**
+## Stuff we need to buy
 
 | Item                       | Number needed in total | To buy           | Notes                                             |
 |----------------------------|------------------------|------------------|---------------------------------------------------|
