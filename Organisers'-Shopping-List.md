@@ -19,7 +19,7 @@ in the organisers' Google Drive.
 | Wide masking tape          | 1                      | **1**            | Mostly gone                                       |
 | Wide Blue Masking Tape     | 1                      | **1**            | About half gone                                   |
 
-## Stuff that we have enough of**
+## Stuff that we have enough of
 
 | Item                             | Number needed in total | Number to buy | Notes                 |
 |----------------------------------|------------------------|---------------|-----------------------|
