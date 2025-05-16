@@ -13,7 +13,7 @@ in the organisers' Google Drive.
 | Flipchart pens             | ~10                    | **4**            | Suggest buying two packs of black + coloured pens |
 | Small (76x76mm) post-its   | 120                    | **120**          | Super sticky!                                     |
 | Wide  (127x76mm) post-its  | 50                     | **50**           | Super sticky!                                     |
-| Permanent markers          | 2 packs of ~5          | **1 pack**       | Last year we had Sharpie W10 2 black, 3 rgb       | 
+| Permanent markers          | 2 packs of ~5          | **1 pack of 5**  | Last year we had Sharpie W10 2 black, 3 rgb       | 
 | Whiteboard markers         | 2 packs of 4           | **2 packs of 4** |                                                   |
 | Whiteboard eraser          | 2                      | **2**            |                                                   |
 | Wide masking tape          | 1                      | **1**            | Mostly gone                                       |
