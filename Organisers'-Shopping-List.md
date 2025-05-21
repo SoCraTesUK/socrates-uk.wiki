@@ -11,13 +11,13 @@ in the organisers' Google Drive.
 | [x] Sharpie pens               | 20                     | **24 pens**      | permanent markers for post-it notes               |
 | [x] Flipchart paper            | 4                      | **2**            | What size? Presume A1                             |
 | [x] Flipchart pens             | ~10                    | **4**            | Suggest buying two packs of black + coloured pens |
-| [ ] Small (76x76mm) post-its   | 120                    | **120**          | Super sticky!                                     |
-| [ ] Wide  (127x76mm) post-its  | 50                     | **50**           | Super sticky!                                     |
+| [x] Small (76x76mm) post-its   | 120                    | **120**          | Super sticky!                                     |
+| [x] Wide  (127x76mm) post-its  | 50                     | **50**           | Super sticky!                                     |
 | [x] Permanent markers          | 2 packs of ~5          | **1 pack of 5**  | Last year we had Sharpie W10 2 black, 3 rgb       | 
 | [x] Whiteboard markers         | 2 packs of 4           | **2 packs of 4** |                                                   |
 | [x] Whiteboard eraser          | 2                      | **2**            |                                                   |
-| [ ] Wide masking tape          | 1                      | **1**            | Mostly gone                                       |
-| [ ] Wide Blue Masking Tape     | 1                      | **1**            | About half gone                                   |
+| [x] Wide masking tape          | 1                      | **1**            | Mostly gone                                       |
+| [x] Wide Blue Masking Tape     | 1                      | **1**            | About half gone                                   |
 
 ## Stuff that we have enough of
 
