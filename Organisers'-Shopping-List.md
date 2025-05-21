@@ -9,7 +9,7 @@ in the organisers' Google Drive.
 |----------------------------|------------------------|------------------|---------------------------------------------------|
 | Large (200x149mm) post-its | 360                    | **360**          |                                                   |
 | Sharpie pens               | 20                     | **Box of 12**    | permanent markers for post-it notes               |
-| Flipchart paper            | 4                      | **2**            |                                                   |
+| Flipchart paper            | 4                      | **2**            | What size? Presume A1                             |
 | Flipchart pens             | ~10                    | **4**            | Suggest buying two packs of black + coloured pens |
 | Small (76x76mm) post-its   | 120                    | **120**          | Super sticky!                                     |
 | Wide  (127x76mm) post-its  | 50                     | **50**           | Super sticky!                                     |
