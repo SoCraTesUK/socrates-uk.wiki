@@ -11,6 +11,16 @@ Tell us who you are :)
 
 ***
 
+[Ashleigh Carr](https://github.com/ashcorr) - I'm not really active on social media, but your best chance of finding me is probably on [Bluesky](https://bsky.app/profile/thisisanameilike.bsky.social)
+
+* Senior Software Engineer at [The Guardian](https://www.theguardian.com), working mostly on reader identity management.
+* Think I'm a Scala developer, but I seem to end up doing DevOps wherever I go.
+* Love tooling and infrastructure, tell me about about your jumbled 20 step CI/CD workflows and monolithic internal tooling.
+* Avid fan of board games, I'll probably bring some up with me if I have the space. Engine builders are my favourite, Fluxx anybody?
+* First SoCraTes! Woop woop!
+
+***
+
 
 #### Previous Editions
 
