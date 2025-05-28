@@ -9,6 +9,15 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 In this session we will be working on some amazing things. And talking a lot. You should be there.
 
 **Interested:** [A Pretty Cool Person](https://example.com/aprettycoolperson), [And Another](https://example.com/andanother), …
+---
+
+### Moving away from github
+
+*Possibly hosted by [Amélie C](https://freeradical.zone/@AmelieCornelis)*
+
+In this session we would take the SoCraTes UK website (source code currently on github and served via gh-pages) and see what it would look like to use another code hosting platform. This will likely involve a quick comparison of other platforms and practically thinking through/trying moving the website hosting and code deploying.
+
+**Interested:** 
 
 ---
 
