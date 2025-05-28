@@ -31,6 +31,13 @@ Tell us who you are :)
 
 ***
 
+[Tom Westmacott](https://ieji.de/@shuruchan)
+
+* Based in Cambridge
+* Working for Bosch on self-driving / ADAS
+* Mostly Python + Typescript/React
+* Interested in how to help people learn to craft good software
+* Socrates has been a highlight of my year since it began :)
 
 #### Previous Editions
 
