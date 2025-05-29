@@ -50,6 +50,16 @@ You can find me online at [Mastodon](https://mastodon.scot/@BarneyDellar) and [L
 * Interested in how to help people learn to craft good software
 * Socrates has been a highlight of my year since it began :)
 
+Lev Konstantinovskiy 
+
+Here is my [linkedin](https://de.linkedin.com/in/levkonst)
+ 
+- Head of Engineering at a start up which is growing too fast to keep it tidy
+- Recent passion is Golang and telephony (Kamailio, Freeswitch). 
+- Formerly python, ML, natural language processing.
+- Used to be a Londoner, though live in Berlin for the last couple of years.
+- love ensemble programming but too rarely get a chance to do it these days
+
 #### Previous Editions
 
 **[[z2024-whoami]]**
