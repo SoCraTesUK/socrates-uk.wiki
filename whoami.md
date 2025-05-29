@@ -18,7 +18,7 @@ You can find me online at [Mastodon](https://mastodon.scot/@BarneyDellar) and [L
 * Backend Kotlin developer working at [Masabi](https://www.masabi.com/).
 * Way back in the distant past, I was an embedded developer and I still secretly miss that world.
 * I've been coming to SoCraTes UK since 2017. It remains my favourite UK conference.
-* I'm interested in promoting,mstrengthening and sustaining good values, principles and practices within development organisations. This turns out to be harder than it sounds.
+* I'm interested in promoting, strengthening and sustaining good values, principles and practices within development organisations. This turns out to be harder than it sounds.
 
 ***
 
