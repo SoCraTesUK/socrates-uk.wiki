@@ -2,6 +2,17 @@ Tell us who you are :)
 
 ***
 
+Barney Dellar
+
+You can find me online at [Mastodon](https://mastodon.scot/@BarneyDellar) and [LinkedIn](http://linkedin.com/in/barney-dellar-88487b83). 
+
+* Coding, coaching, mentoring and leading teams for 30 years
+* Big fan of XP (TDD, pairing/ensembling, continuous refactoring)
+* My third SoCraTesUk conference
+* Will probably be around playing guitar in the evening :)
+
+***
+
 [Chris Jenkins](https://cdpjenkins.com) (I try to avoid social media these days but can still occasionally be found on 🦣 [@cdpjenkins@mastodon.cloud](https://mastodon.cloud/@cdpjenkins))
 
 * Backend Kotlin developer working at [Masabi](https://www.masabi.com/).
