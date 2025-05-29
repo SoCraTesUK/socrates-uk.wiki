@@ -46,7 +46,7 @@ We highly recommend that you get involved in all channels (if you haven’t alre
 
 ## Step 5: Figure out how you're going to get there
 
-SoCraTes UK 2025 Open Space starts at **6.15pm** on **Thursday 29th May**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 5:45pm). Perhaps it's time to start booking train tickets. You're aiming for **Didcot Parkway station**. From there, it's recommended you share a [taxi](Local-taxi-companies). Taxis can be found in the taxi rank right outside the station. Find more details on how to get there on the [website](https://socratesuk.org/location.html).
+SoCraTes UK 2025 Open Space starts at **6pm** on **Thursday 29th May**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 5:30pm). Perhaps it's time to start booking train tickets. You're aiming for **Didcot Parkway station**. From there, it's recommended you share a [taxi](Local-taxi-companies). Taxis can be found in the taxi rank right outside the station. Find more details on how to get there on the [website](https://socratesuk.org/location.html).
 
 **Note: Let us know if you arrive late so we can tell the hotel to keep reception open for you (flight numbers will help if applicable).**
 
