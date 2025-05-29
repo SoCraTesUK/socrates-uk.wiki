@@ -26,6 +26,16 @@ In this session we would take the SoCraTes UK website (source code currently on 
 
 ---
 
+### Writing Without Scribes, Humane Dynamic Medium
+
+*Hosted by [Isard Botha](https://github.com/ibotha)*
+
+I have recently come across Bret Victor and Alan Kay's ideas of a [Humane Dynamic Medium](https://vimeo.com/115154289) and want to share them. The focus is on the democratisation of computation, and how computation might look if we wanted our work to be more than tiny rectangles that we poke all day.
+
+**Interested:**
+
+---
+
 
 **[[z2024-Session-Incubation]]**
 
