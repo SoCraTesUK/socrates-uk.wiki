@@ -46,6 +46,16 @@ We might pair-code. We might argue. Bring your intuition and your tests.
 
 **Interested:** 
 
+### Who Owns the Code?
+
+Hosted by [Alexander Alemayhu](https://github.com/aalemayhu)
+
+In an age of AI copilots, open-source dependencies, corporate NDAs, and freelance platforms, authorship is more tangled than ever. When you write code, who truly owns it? The individual, the employer, the contributor network, or even the AI?
+
+This session dives into legal, ethical, and emotional dimensions of code ownership. We’ll explore real-world edge cases, licenses like GPL vs MIT, and what it means to contribute in public versus private. Expect passionate discussion and conflicting views — and maybe leave with more questions than answers.
+
+Interested:
+
 **[[z2024-Session-Incubation]]**
 
 **[[z2023-Session-Incubation]]**
