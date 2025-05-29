@@ -18,7 +18,7 @@
 * Mask indoors
 * Test every day (before you leave your room)
 ## Food
-* People with severe allergy that they've told us about: Please request a special plate from the kitchen, they have your names and will be prepared.
+* People with severe allergy: Please request a special plate from the kitchen, provide them with your allergies and they will prepare your meal.
 * Check meal times and food options on the [[Wiki|Menu]]. Each meal has vegetarian and vegan options and will be served as a buffet. You can join and leave as you wish.
 ## Code of Conduct & Photography policy
 * Please remind yourself of the [CoC](https://socratesuk.org/code_of_conduct.html) and photography policy. They're on the website. Please do not photograph anyone with a yellow lanyard. If you have questions or want to report unacceptable behaviour, [contact](https://socratesuk.org/contact.html) the organisers
