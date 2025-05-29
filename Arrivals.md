@@ -28,3 +28,4 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab
+Lev | Train | 12:36 at Didcot parkway | Looking to share a cab
