@@ -50,6 +50,8 @@ You can find me online at [Mastodon](https://mastodon.scot/@BarneyDellar) and [L
 * Interested in how to help people learn to craft good software
 * Socrates has been a highlight of my year since it began :)
 
+***
+
 Lev Konstantinovskiy 
 
 Here is my [linkedin](https://de.linkedin.com/in/levkonst)
