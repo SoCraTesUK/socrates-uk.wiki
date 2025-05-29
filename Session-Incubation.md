@@ -38,6 +38,8 @@ I have recently come across Bret Victor and Alan Kay's ideas of a [Humane Dynami
 
 ### Vibe Coding: Discipline or Illusion?
 
+*Hosted by [Alexander Alemayhu](https://github.com/aalemayhu)*
+
 Vibe coding feels good — you’re in flow, things are happening, maybe you’re shipping. But are you building something that lasts, or just moving fast in the wrong direction? Let’s explore the tension between engineering discipline and creative flow. We’ll share stories, failures, and tools that bridge the gap between vibes and verifiability.
 
 We might pair-code. We might argue. Bring your intuition and your tests.
