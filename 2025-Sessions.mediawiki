@@ -1,14 +1,18 @@
-# SoCraTes UK 2025 Sessions
+= SoCraTes UK 2025 Sessions =
 
 __TOC__
 
-# Blog posts
+== Blog posts ==
 * sample
 
-# Fri 30th May
+== Fri 30th May ==
 
-# Sat 31st May
+=== Session Sample 1 ===
 
-# Sun 1st June
+=== Session Sample 2 ===
+
+== Sat 31st May ==
+
+== Sun 1st June ==
 
 
