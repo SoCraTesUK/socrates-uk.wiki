@@ -1,15 +1,14 @@
 # SoCraTes UK 2025 Sessions
 
-[[_TOC_]]
+[[Recording a session HOWTO]]
 
 # Blog posts
-* sample
+* add yours here!
 
 # Fri 30th May
 
-## Session Sample 1
+[[XP 101 - Introduction to pairing and TDD]]
 
-## Session Sample 2
 
 # Sat 31st May
 
