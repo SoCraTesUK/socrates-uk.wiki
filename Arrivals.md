@@ -22,10 +22,16 @@ Although there are local bus services that take you _some_ of the way to the ven
 
 It'll keep things tidy here if you put your handles (slack, mastodon, etc) on the [[whoami]] page, and reference/link your name here.
 
-### Thursday 29 May
+### Wednesday 17th June
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab
-Lev | Train | 12:36 at Didcot parkway | Looking to share a cab
+
+### Thursday 18th June
+
+Name              | Travelling by | Time of arrival     | Comments
+------------------|--------------|---------------------|-----------------------
+_who_ | _how_ | _when_ | _comment_
+Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab

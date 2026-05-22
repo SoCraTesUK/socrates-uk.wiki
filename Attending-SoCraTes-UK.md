@@ -24,7 +24,7 @@ SoCraTes is run as an Open Space. Our lovely team have prepared a [[message|A-Me
 We'll be at the venue for three nights, and we want you all to enjoy yourselves and relax in the evenings so your minds are fresh for the daytime. Aside from hitting the bar, ask yourself: what would you like to do with a whole load of other software crafters? Are you a musician or a board game fanatic? Do you have a cool project you'd like to work on as a team? Shout about it on the [[Evening Events]] page.
 
 ## Step 3: Notify us of any special requirements
-If you have any serious allergies or other special requirements, please [tell us your preferences](https://z7oxdvz60uw.typeform.com/to/gIpDXFKG) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [[here|Menu]].
+If you have any serious allergies or other special requirements, please [tell us your preferences](https://z7oxdvz60uw.typeform.com/to/fqZCaCfV) as soon as possible so that we can ensure you get the best from the conference. Find our food menu [[here|Menu]].
 
 ## Step 4: Start Communicating
 
@@ -46,7 +46,7 @@ We highly recommend that you get involved in all channels (if you haven’t alre
 
 ## Step 5: Figure out how you're going to get there
 
-SoCraTes UK 2025 Open Space starts at **6pm** on **Thursday 29th May**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 5:30pm). Perhaps it's time to start booking train tickets. You're aiming for **Didcot Parkway station**. From there, it's recommended you share a [taxi](Local-taxi-companies). Taxis can be found in the taxi rank right outside the station. Find more details on how to get there on the [website](https://socratesuk.org/location.html).
+SoCraTes UK 2026 Open Space starts at **6pm** on **Thursday 18th June**, so you should aim to get there with plenty of time to unpack and freshen up (ideally arrive by 5:30pm). Perhaps it's time to start booking train tickets. You're aiming for **Didcot Parkway station**. From there, it's recommended you share a [taxi](Local-taxi-companies). Taxis can be found in the taxi rank right outside the station. Find more details on how to get there on the [website](https://socratesuk.org/location.html).
 
 **Note: Let us know if you arrive late so we can tell the hotel to keep reception open for you (flight numbers will help if applicable).**
 
@@ -54,7 +54,7 @@ Wherever you are travelling from, it’s likely that some part of your journey w
 
 Why wait until you get to the venue to start the conversation? By meeting up with people on the wait you can start inspiring discussions (ever tried mob programming on a code kata inside a taxi?) and save some money by splitting transport costs.
 
-To share transport, conversation and cost, add your journey details to [[arrivals|Arrivals]] page and watch out for other people with similar routes.
+To share transport, conversation and cost, add your journey details to [[arrivals|Arrivals#coordinating-arrivals_thursday-18th-june]] page and watch out for other people with similar routes.
 
 **Note: For all other forms of travel see the relevant [[travel information|Home#travel]].**
 

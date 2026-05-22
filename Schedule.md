@@ -1,9 +1,16 @@
+### Wednesday
+
+- 14:00 [People arriving](Arrivals#coordinating-arrivals_wednesday-17th-june), setup rooms
+- 15:00 Check-in opens
+- 19.15-20.45 Dinner
+- 20:00 Informal activities
 
 ### Thursday
-- 14:00 [People arriving](Arrivals)
+- 09:00-17:45 Training Day
+- 14:00 [Other people arriving](Arrivals#coordinating-arrivals_thursday-18th-june)
 - 15:00 Check-in opens
 - 18:00-19:15 Intro Session
-- 19:15-20:30 Dinner
+- 19:15-20:45 Dinner
 - 20:00 Informal sessions and conversation
  
 ### Friday

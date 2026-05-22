@@ -9,4 +9,4 @@
 * [[Lightning Talks]]: get your point across in five minutes or less
 * [[Evening Events]]: things to do from 7pm to 9am
 * [[Marketplace]]: pictures of the current marketplace
-* [[2024 Sessions]]: Blog posts, photos and everything else produced during the conference
+* [[2026 Sessions]]: Blog posts, photos and everything else produced during the conference

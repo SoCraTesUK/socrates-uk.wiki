@@ -1,4 +1,4 @@
-We are now digesting SoCraTes UK 2025! ✨. We are using this wiki to help us all self-organise and capture information about the event.
+We are in full swing preparing SoCraTes UK 2026! ✨. We are using this wiki to help us all self-organise and capture information about the event.
 
 * Hashtag: **#SoCraTesUK** on [mastodon](https://discuss.systems/tags/socratesuk), [linked-in](https://www.linkedin.com/feed/hashtag/?keywords=socratesuk), etc.
 
@@ -8,7 +8,7 @@ We are now digesting SoCraTes UK 2025! ✨. We are using this wiki to help us al
 
 * **[[Organisers'-announcements]]**
 
-## 2025
+## 2026
 
 ### Contacts
 
@@ -26,7 +26,7 @@ We are now digesting SoCraTes UK 2025! ✨. We are using this wiki to help us al
 * **[[Lightning Talks]]**: get your point across in five minutes or less
 * **[[Evening Events]]**: things to do from 7pm to 9am
 * **[[Marketplace]]**: pictures of the current market place
-* **[[2025 Sessions]]**: Blog posts, photos and everything else produced during the conference
+* **[[2026 Sessions]]**: Blog posts, photos and everything else produced during the conference
 
 ### Travel
 
@@ -41,10 +41,13 @@ Bear in mind taxis often only take cash.
 
 # Previous years
 
+## 2025
+* [[People|z2025 whoami]]
+* **[[z2025 Sessions]]**: Blog posts, photos, and everything else produced during the conference
+
 ## 2024
 * [[People|z2024 whoami]]
 * **[[2024 Sessions]]**: Blog posts, photos, and everything else produced during the conference
-
 
 ## 2023
 
