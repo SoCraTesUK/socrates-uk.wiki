@@ -1,4 +1,4 @@
-# SoCraTes 2025
+# SoCraTes 2026
 
 See [this sheet](https://docs.google.com/spreadsheets/d/1NmKMK365IDgno69i7Ge2DC9d9QQkk488Af1_1IVIy6U/edit?usp=sharing)
 in the organisers' Google Drive.
