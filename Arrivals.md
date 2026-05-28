@@ -27,7 +27,7 @@ It'll keep things tidy here if you put your handles (slack, mastodon, etc) on th
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab
+Michel Grootjans | Train | 16:00 at London St. Pancras | Looking to share a train/cab to the venue
 
 ### Thursday 18th June
 
