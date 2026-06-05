@@ -1,5 +1,6 @@
 This is a map of the whole venue, and we've marked the rooms that we can use with our logo.
 
-The opening circle/marketplaces/closing circle are in Rose+Fuchsia (two rooms working as one).
+The opening circle/marketplaces/closing circle are in Wisteria
 
-![MiltonHillHouse_Map_2026](https://github.com/user-attachments/assets/a4b0b534-2038-45cf-9d1e-360974521920)
+![MiltonHillHouse_Map_2026](https://github.com/user-attachments/assets/8dac1242-b8ff-45fb-881e-75245ff07031)
+
