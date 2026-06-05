@@ -1,3 +1,7 @@
+## covid precautions
+
+It is recommended to do a test before you travel. In 2025, one participant tested positive as they arrived. These are the [do's and don'ts](https://socratesuk.org/covid_policy) if you test positive at the conference.
+
 ## UK electronic travel authorisation (ETA)
 
 If you are coming from outisde the UK and are not a UK citizen then you will need an electronic travel authorisation. See [here](Entering-the-UK-‐-ETA).
