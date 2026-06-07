@@ -41,4 +41,5 @@
 - 07:30-10:30 Breakfast
 - 09:00-12:00 Option 1: walking in countryside or code retreat if rainy weather - mud likely, bring boots!
 - 09:00-12:00 Option 2: hack and tell session
+- 12:30-14:00 Lunch
 - [[Departures]]
