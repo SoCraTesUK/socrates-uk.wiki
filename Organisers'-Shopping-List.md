@@ -3,7 +3,7 @@
 See [this sheet](https://docs.google.com/spreadsheets/d/1qvCu8UhZVdre6wGLgJTzP7rPDrGXl_Lh2B51WTVfVJ8/edit?usp=sharing)
 in the organisers' Google Drive.
 
-## TODO - work out what stuff we need to buy
+## Stuff to buy
 
 | Item                           | Number needed in total | To buy           | Notes                                             |
 |--------------------------------|------------------------|------------------|---------------------------------------------------|
