@@ -28,6 +28,7 @@ Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
 Michel Grootjans | Train | 16:00 at London St. Pancras | Looking to share a train/cab to the venue
+Amélie | Train | 14:09 London Kings Cross (Poss 15:36 Didcot Parkway) | Looking to share a train from London
 
 ### Thursday 18th June
 
