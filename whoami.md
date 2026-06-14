@@ -23,6 +23,7 @@ Tell us who you are :)
   * Currently working on a "Refactoring" expansion and a separate new game on Event Sourcing
 * Spent 3+ weeks at various conferences, meetups, open spaces, and user groups in Europe so far in 2026, and will be spending many more!
   * So much so that I had to create a custom app [named JitterTravel](https://jittertravel-production.up.railway.app/calendar) to track my travel logistics.
+* p.s. I am an AI-Resister (mainly LLMs and Diffusion-models). I recognize its significance, and use it on occasion to understand its capabilities and how others might use it, but I do not promote it (this is obviously my personal stance, I have no judgment for others using it!).
 
 ***
 
