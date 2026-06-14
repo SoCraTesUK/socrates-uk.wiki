@@ -13,6 +13,19 @@ Tell us who you are :)
 
 ***
 
+[Ted M. Young](https://ted.dev/about)
+
+* Also known as "JitterTed" on some of the social media (medii? medias? socials-media?)
+* Technical coach/trainer, [live coder](https://jitterted.stream), speaker, and board game creator living in San Francisco Bay Area, California, USA
+  * Current favorite solution for all problems: Event Sourcing
+* Over 40 years doing coding and software development, 31 years of doing Java, 25+ years doing XP practices, and Domain-Driven Design for 20+ years
+* Created [JitterTed's TDD Game](https://tdd.cards) that I will have with me to play and explore TDD tactics and team collaboration
+  * Currently working on a "Refactoring" expansion and a separate new game on Event Sourcing
+* Spent 3+ weeks at various conferences, meetups, open spaces, and user groups in Europe so far in 2026, and will be spending many more!
+  * So much so that I had to create a custom app [named JitterTravel](https://jittertravel-production.up.railway.app/calendar) to track my travel logistics.
+
+***
+
 
 #### Previous Editions
 
