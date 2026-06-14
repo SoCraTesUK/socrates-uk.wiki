@@ -12,6 +12,20 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
+### Migrating to Event-Sourcing
+
+*Hosted by [Ted M. Young](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#ted-m-young)*
+
+In this session I want to explore how to provide some migration patterns for devs to move from ORM-based apps to Event-Sourcing, especially those systems where they're using DDD Aggregates (or at least things that look like aggregates).
+I've been working on DDD Aggregate-based systems for years (much longer on ORM/CRUD-like systems) and have become very excited (perhaps overly so) about Event-Sourcing.
+I think one of the biggest barriers to adoption is the usual "how do I get there from where I am" problem, so I'd like to use this session to discuss some ways of migrating in an iterative and incremental fashion.
+
+It probably helps if you know about Event Sourcing (and I'll probably have a session on that), but of course not required!
+
+**Interested:** [A Pretty Cool Person](https://example.com/aprettycoolperson), [And Another](https://example.com/andanother), …
+
+---
+
 *Hosted by [Amélie](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#:~:text=Tech%20person%20living%20in%20Scotland)*
 
 You might have heard in previous editions that it would be cool to have a week-long (and more outdoorsy) crafters meet and open space here in the UK.
