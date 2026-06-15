@@ -26,7 +26,7 @@ It probably helps if you know about Event Sourcing (and I'll probably have a ses
 
 ---
 
-*Hosted by [Amélie](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#:~:text=Tech%20person%20living%20in%20Scotland)*
+*Hosted by [Amélie](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#am%C3%A9lie-corn%C3%A9lis)*
 
 You might have heard in previous editions that it would be cool to have a week-long (and more outdoorsy) crafters meet and open space here in the UK.
 
