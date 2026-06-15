@@ -32,6 +32,14 @@ Tell us who you are :)
 * Work in the public sector
 * Interested in platform engineering, collaborative modelling, DDD, event sourcing, design systems, and languages like Scala and Elixir
 
+***
+
+#### [Dmitry Kandalov](https://dmitrykandalov.com)
+
+* Living in East London hipsterlands.
+* I have been writing software since DOS times using various programming languages and technologies. I spent the last 20 years or so in Java lands, most “recently” working with server-side Kotlin/Dart/C++ using XP practices.
+
+
 #### Previous Editions
 
 **[[z2025-whoami]]**
