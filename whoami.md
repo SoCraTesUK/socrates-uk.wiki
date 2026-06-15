@@ -1,8 +1,7 @@
 Tell us who you are :)
 
 ***
-
-[Amélie Cornélis](https://freeradical.zone/@AmelieCornelis)
+#### [Amélie Cornélis](https://freeradical.zone/@AmelieCornelis)
 
 * Tech person living in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
 * Going round the various crafters unconfs (regular at SocratesUK and CodeFreeze, and making my way around the others - next on my list: still Crete 🤞🏻)
