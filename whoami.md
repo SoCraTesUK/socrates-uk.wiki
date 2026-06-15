@@ -12,7 +12,7 @@ Tell us who you are :)
 
 ***
 
-## [Ted M. Young](https://ted.dev/about)
+#### [Ted M. Young](https://ted.dev/about)
 
 * Also known as "JitterTed" on some of the social media (medii? medias? socials-media?)
 * Technical coach/trainer, [live coder](https://jitterted.stream), speaker, and board game creator living in San Francisco Bay Area, California, USA
@@ -26,7 +26,7 @@ Tell us who you are :)
 
 ***
 
-[Oscar Duignan](https://github.com/oscarduignan)
+#### [Oscar Duignan](https://github.com/oscarduignan)
 
 * Developer living in Bristol
 * Work in the public sector
