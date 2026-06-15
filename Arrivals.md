@@ -35,4 +35,5 @@ Amélie | Train | 14:09 London Kings Cross (Poss 15:36 Didcot Parkway) | Looking
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
+Dmitry | Train from Paddington | 16:00-17:00 | Looking to share a train and then a cab
 Your name here | Plane/Train/Automobile | 19:00 at Heathrow | Looking to share a train and then a cab
