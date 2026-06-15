@@ -27,6 +27,11 @@ Tell us who you are :)
 
 ***
 
+[Oscar Duignan](https://github.com/oscarduignan)
+
+* Developer living in Bristol
+* Work in the public sector
+* Interested in platform engineering, collaborative modelling, DDD, event sourcing, design systems, and languages like Scala and Elixir
 
 #### Previous Editions
 
