@@ -1,6 +1,7 @@
 Tell us who you are :)
 
 ***
+
 #### [Amélie Cornélis](https://freeradical.zone/@AmelieCornelis)
 
 * Tech person living in Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
@@ -43,6 +44,31 @@ Tell us who you are :)
 
 * Living in Belgium, just north of Brussels.
 * I have been writing software since the eighties. I focus on helping people with XP practices and focusing on flow.
+
+***
+
+#### [Clare Sudbery](https://queen-of-questions.kit.com/) (🦣 [https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
+
+- I'm a Principal Developer at Autotrader in Manchester
+  - I'm partially responsible for helping build the back end of the website
+  - ...and partially responsible for teaching / training our apprentices and T-level students 
+- I'm a member of the [Samman technical coaching society](https://www.sammancoaching.org/)
+- SoCraTes UK is my favourite event (this is my fourth time here)
+  - This year, as I'm no longer a freelance public speaker, I've said no to most events. But this one I couldn't miss!
+- I've been mostly responsible for organising this year's [training day](https://socratesuk.org/training_day.html)
+  - ...where I will also be delivering a [short session on AI and TDD](https://socratesuk.org/training_day.html#clare-sudbery-using-tdd-to-get-better-results-from-llmsai)
+- I like to [sing / play](https://www.instagram.com/claresudbery/) jazz and blues and rock and pop
+  - I'll hopefully be joining some kind of jam session at some point
+  - ...although sadly this year I was unable to bring my portable piano
+  - I was briefly featured on ep 5 of season 2 of [The Piano](https://www.channel4.com/programmes/the-piano) in 2024!
+- I was diagnosed both autistic and ADHD in 2024
+  - ...which makes me what people are now calling "AuDHD"
+- I was once briefly a high school maths teacher, but I didn't last long
+  - I've had millions (approx) of different jobs, but software engineering has cropped up more frequently than anything else
+- I'm a word geek
+  - I'm a [published](https://www.goodreads.com/book/show/1967498.The_Dying_of_Delight) [novelist](https://s3-eu-west-1.amazonaws.com/clare-test-001/DanceYourWay/index.html), but I also love Scrabble, Wordle, cryptic crosswords etc
+  - In January this year I started writing my fourth novel. Typically it takes me four years to write one, so don't hold your breath
+  - I once spent weeks trying to design the perfect Scrabble game, and [designed a game](https://s3-eu-west-1.amazonaws.com/clare-test-001/BoobPencil/Scrabble.html) where the combined score of both players was 3674
 
 
 #### Previous Editions
