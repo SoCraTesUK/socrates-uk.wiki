@@ -54,7 +54,7 @@ Tell us who you are :)
 * Live in Somerset, England
 * Love being a grandad
 * Love fishing
-* Working for a startup Kosli, which is trying to automate compliance, which is actually a lot more fun and interesting than it sounds!
+* Working for a startup [Kosli](https://kosli.com), which is trying to automate compliance, which is actually a lot more fun and interesting than it sounds!
 
 
 ***
