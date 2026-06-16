@@ -40,6 +40,8 @@ Tell us who you are :)
 * Living in East London hipsterlands.
 * I have been writing software since DOS times using various programming languages and technologies. I spent the last 20 years or so in Java lands, most “recently” working with server-side Kotlin/Dart/C++ using XP practices.
 
+***
+
 #### [Michel Grootjans](https://github.com/michelgrootjans)
 
 * Living in Belgium, just north of Brussels.
