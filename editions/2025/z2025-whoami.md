@@ -62,6 +62,25 @@ Here is my [linkedin](https://de.linkedin.com/in/levkonst)
 - Used to be a Londoner, though live in Berlin for the last couple of years.
 - love ensemble programming but too rarely get a chance to do it these days
 
+***
+
+#### [Clare Sudbery](https://queen-of-questions.kit.com/) (🦣 [https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
+
+- I'm a freelance technical coach
+  - I'm a member of the [Samman technical coaching society](https://www.sammancoaching.org/)
+- SoCraTes UK is currently my favourite event and this is my third time here
+- I like to [sing / play](https://www.instagram.com/claresudbery/) jazz and blues and rock and pop
+  - I've brought a hefty stage piano with me! I'll hopefully be joining some kind of jam session at some point
+  - I was briefly featured on ep 5 of season 2 of [The Piano](https://www.channel4.com/programmes/the-piano) last year!
+- I was diagnosed both autistic and ADHD last year
+  - ...which makes me what people are now calling "AuDHD"
+- I was once briefly a high school maths teacher, but I didn't last long
+  - I've had millions (approx) of different jobs, but software engineering has cropped up more frequently than anything else
+- I'm a frequent international conference speaker / workshop facilitator
+- I'm a word geek
+  - I'm a [published](https://www.goodreads.com/book/show/1967498.The_Dying_of_Delight) [novelist](https://s3-eu-west-1.amazonaws.com/clare-test-001/DanceYourWay/index.html), but I also love Scrabble, Wordle, cryptic crosswords etc
+  - I once spent weeks trying to design the perfect Scrabble game, and [designed a game](https://s3-eu-west-1.amazonaws.com/clare-test-001/BoobPencil/Scrabble.html) where the combined score of both players was 3674
+
 #### Previous Editions
 
 **[[z2024-whoami]]**
