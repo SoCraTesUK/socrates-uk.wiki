@@ -22,7 +22,7 @@ I think one of the biggest barriers to adoption is the usual "how do I get there
 
 It probably helps if you know about Event Sourcing (and I'll probably have a session on that), but of course not required!
 
-**Interested:** [A Pretty Cool Person](https://example.com/aprettycoolperson), [And Another](https://example.com/andanother), …
+**Interested:** 
 
 
 ### Experiencing Team Flow
@@ -47,6 +47,27 @@ I might have found a suitable venue recently! Let's see if we can make it happen
 [Look at some pictures and ideas](https://github.com/SoCraTesUK/socrates-uk/wiki/Week-long-socrates-in-the-uk)
 
 **Interested:**
+
+---
+
+### AI/TDD keynote run-through
+
+*Hosted by [Clare Sudbery](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#clare-sudbery--httpsmastodonsocialclaresudbery)*
+
+I'm going to be delivering a keynote on "" at JManc on 10th July (in Manchester), and I'd love to do a run-through. Entirely selfish but also hopefully interesting content for you lot! 
+
+**Interested:** 
+
+---
+
+### The return of the desk bell game
+
+*Hosted by [Clare Sudbery](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#clare-sudbery--httpsmastodonsocialclaresudbery)*
+
+I invented a game for desk bells at SoCraTes 2023 (I think?). It was fun. I want to do it again.
+
+**Interested:** 
+
 
 
 ---
