@@ -54,7 +54,7 @@ I might have found a suitable venue recently! Let's see if we can make it happen
 
 *Hosted by [Clare Sudbery](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#clare-sudbery--httpsmastodonsocialclaresudbery)*
 
-I'm going to be delivering a keynote on "" at JManc on 10th July (in Manchester), and I'd love to do a run-through. Entirely selfish but also hopefully interesting content for you lot! 
+I'm going to be delivering a keynote on "The Power of Craft: Staying in the Driver’s Seat of AI-Assisted Development" at JManc on 10th July (in Manchester), and I'd love to do a run-through. Entirely selfish but also hopefully interesting content for you lot! 
 
 **Interested:** 
 
