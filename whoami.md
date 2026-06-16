@@ -82,6 +82,17 @@ Tell us who you are :)
   - In January this year I started writing my fourth novel. Typically it takes me four years to write one, so don't hold your breath
   - I once spent weeks trying to design the perfect Scrabble game, and [designed a game](https://s3-eu-west-1.amazonaws.com/clare-test-001/BoobPencil/Scrabble.html) where the combined score of both players was 3674
 
+***
+
+#### [James Bell](https://ruby.social/@sarcain)
+
+- Currently an Engineering Manager at FreeAgent in sunny 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+ - 12 years of time there as a developer and manager so my previous keen interested in maintainable, mendable software has been strongly honed 😅 
+ - plenty of teaching and training of new folks (a great joy)
+- An organiser of both a conference (Haggis Ruby) and a user group (the Scottish Ruby User Group).
+- My first SoCraTes event! Woohoo!
+- Scotland is full of hills, and I love walking in them
+- Also: table top role playing games and board games. I might bring some? I might bring some.
 
 #### Previous Editions
 
