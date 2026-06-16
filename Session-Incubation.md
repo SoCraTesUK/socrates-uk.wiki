@@ -24,6 +24,7 @@ It probably helps if you know about Event Sourcing (and I'll probably have a ses
 
 **Interested:** 
 
+---
 
 ### Experiencing Team Flow
 
