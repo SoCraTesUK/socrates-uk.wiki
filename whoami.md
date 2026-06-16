@@ -49,6 +49,16 @@ Tell us who you are :)
 
 ***
 
+#### [Jon Jagger](https://cyber-dojo.org)
+
+* Live in Somerset, England
+* Love being a grandad
+* Love fishing
+* Working for a startup Kosli, which is trying to automate compliance, which is actually a lot more fun and interesting than it sounds!
+
+
+***
+
 #### [Clare Sudbery](https://queen-of-questions.kit.com/) (🦣 [https://mastodon.social/@claresudbery](https://mastodon.social/@claresudbery))
 
 - I'm a Principal Developer at Autotrader in Manchester
