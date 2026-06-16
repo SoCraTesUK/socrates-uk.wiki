@@ -24,6 +24,19 @@ It probably helps if you know about Event Sourcing (and I'll probably have a ses
 
 **Interested:** [A Pretty Cool Person](https://example.com/aprettycoolperson), [And Another](https://example.com/andanother), …
 
+
+### Experiencing Team Flow
+
+*Hosted by [Michel Grootjans](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#michel-grootjans)*
+
+We will be playing a game and running a few interactive simulations on team organisation and the effect this has on the total flow of work.
+
+We will see:
+- Why would we prefer T-shaped team members?
+- How can swarming help?
+- Why would you deliberately limit work in progress?
+- Why is it that we have trouble estimating when work will be done?
+
 ---
 
 *Hosted by [Amélie](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#am%C3%A9lie-corn%C3%A9lis)*
