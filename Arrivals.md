@@ -29,7 +29,7 @@ Name              | Travelling by | Time of arrival     | Comments
 _who_ | _how_ | _when_ | _comment_
 Michel Grootjans | Train | 16:00 at London St. Pancras | Looking to share a train/cab to the venue
 Amélie | Train | 14:09 London Kings Cross (Poss 15:36 Didcot Parkway) | Looking to share a train from London
-
+Jon Jagger | Train | Didcot Parkey 19:26 (probably) | Share a cab to the venue
 ### Thursday 18th June
 
 Name              | Travelling by | Time of arrival     | Comments
