@@ -4,9 +4,9 @@ So, what do you want to do to relax and have a good time with other software cra
 
 [Example] I'll have a guitar again, so we can annoy other guests in the bar. [Someone](https://example.com/yourhandle)
 
-——-
+---
 
-We‘re bringing [Abgestaubt!](https://boardgamegeek.com/boardgameversion/734807/german-edition),  [dnup](https://boardgamegeek.com/boardgame/432456/dnup), and [Cartographers](https://boardgamegeek.com/boardgame/263918/cartographers), 3 light, language-agnostic games. Happy to learn new card- and boardgames as well! —-Claudia & Simon
+We‘re bringing [Abgestaubt!](https://boardgamegeek.com/boardgameversion/734807/german-edition),  [dnup](https://boardgamegeek.com/boardgame/432456/dnup), and [Cartographers](https://boardgamegeek.com/boardgame/263918/cartographers), 3 light, language-agnostic games. Happy to learn new card- and boardgames as well! // Claudia & Simon
 
 #### Previous Editions
 
