@@ -27,7 +27,7 @@ It'll keep things tidy here if you put your handles (slack, mastodon, etc) on th
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
 _who_ | _how_ | _when_ | _comment_
-Ted M. Young (I'm on Slack or [Mastodon](https://sfba.social/@jitterted)) | Train | 13:37 at Didcot Parkway | Share cab from Didcot Parkway to the venue
+Ted M. Young (I'm on Slack or [Mastodon](https://sfba.social/@jitterted)) | Train | 14:02? at Didcot Parkway | Share cab from Didcot Parkway to the venue (Eurostar is delayed)
 Michel Grootjans | Train | 16:00 at London St. Pancras | Looking to share a train/cab to the venue
 Amélie | Train | 14:09 London Kings Cross (Poss 15:36 Didcot Parkway) | Looking to share a train from London
 Jon Jagger | Train | 19:26 Didcot Parkway (probably) | Share a cab to the venue
