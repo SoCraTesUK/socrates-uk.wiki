@@ -30,7 +30,7 @@ _who_ | _how_ | _when_ | _comment_
 Ted M. Young (I'm on Slack or [Mastodon](https://sfba.social/@jitterted)) | Train | 14:10? at Didcot Parkway | Share cab from Didcot Parkway to the venue (Eurostar is delayed)
 Michel Grootjans | Train | 16:00 at London St. Pancras | Looking to share a train/cab to the venue
 Amélie | Train | 14:09 London Kings Cross (Poss 15:36 Didcot Parkway) | Looking to share a train from London
-Jon Jagger | Train | 19:26 Didcot Parkway (probably) | Share a cab to the venue
+Jon Jagger | Train | 16:36 Didcot Parkway (probably) | Share a cab to the venue
 [James](https://github.com/SoCraTesUK/socrates-uk/wiki/whoami#james-bell) | Train | 14:09 Kings Cross, aiming for 15:00 departure from Paddington to Didcot | 
 
 ### Thursday 18th June
