@@ -94,6 +94,14 @@ Tell us who you are :)
 - Scotland is full of hills, and I love walking in them
 - Also: table top role playing games and board games. I might bring some? I might bring some.
 
+#### [Giorgio Sironi](https://github.com/giorgiosironi)
+
+* From Italy, now Cambridge (UK)
+* XP heritage from Milan
+* Web development and dynamic languages
+* Now working at [Kraken](https://www.kraken.tech/), extracted from Octopus Energy
+
+
 #### Previous Editions
 
 **[[z2025-whoami]]**
