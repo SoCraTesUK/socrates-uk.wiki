@@ -6,6 +6,7 @@
 - 20:00 Informal activities
 
 ### Thursday
+- 07:00-09:00 Breakfast
 - 09:15-17:45 [Training Day](https://socratesuk.org/training_day.html#programme)
 - 14:00 [Other people arriving](Arrivals#coordinating-arrivals_thursday-18th-june)
 - 15:00 Check-in opens
