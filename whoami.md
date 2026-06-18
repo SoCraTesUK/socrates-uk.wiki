@@ -103,8 +103,7 @@ Tell us who you are :)
 * Web development and dynamic languages
 * Now working at [Kraken](https://www.kraken.tech/), extracted from Octopus Energy
 
-#### [Doga Sezgin]
-(https://github.com/udoga)
+#### [Doga Sezgin(https://github.com/udoga)
 
 * Developer from Istanbul for 8 years.
 * Master's in AI in Canterbury last year.
