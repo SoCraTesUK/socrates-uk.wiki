@@ -1,3 +1,5 @@
+(scroll down for a map)
+
 ### Wednesday
 
 - 14:00 [People arriving](Arrivals#coordinating-arrivals_wednesday-17th-june), setup rooms
@@ -44,3 +46,5 @@
 - 09:00-12:00 Option 2 (in _Yellow Birch_): hack and tell session or other session(s)
 - 12:30-14:00 Lunch (in _main restaurant_)
 - [[Departures]]
+
+![Main event map](main-event-map.png)
