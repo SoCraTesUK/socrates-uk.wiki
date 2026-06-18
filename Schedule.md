@@ -47,4 +47,4 @@
 - 12:30-14:00 Lunch (in _main restaurant_)
 - [[Departures]]
 
-![Main event map](main-event-map.png)
+![Main event map](https://github.com/SoCraTesUK/socrates-uk/blob/gh-pages/main-event-map.png)
