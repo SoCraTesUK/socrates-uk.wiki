@@ -22,20 +22,20 @@
 
 - 07:00-09:00 Breakfast (in _main restaurant_)
 - 09:15-10:15 Opening circle and session proposals (in _Wisteria_)
-- 10:30-12:30 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
-- 12:30-14:00 Lunch (in _main restaurant_)
-- 14:00-18:00 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
-- 18:15-19:15 Reflections on the day (in _Wisteria_)
+- 10:30-12:45 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
+- 12:45-14:15 Lunch (in _main restaurant_)
+- 14:15-17:45 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
+- 18:00-19:00 Reflections on the day (in _Wisteria_)
 - 19:15-20:45 Dinner (in _Rose+Fuchsia_)
 - 20:00 Informal sessions and conversation
  
 ### Saturday
 - 07:30-10:30 Breakfast (in _main restaurant_)
 - 09:15-10:15 Opening circle and session proposals (in _Wisteria_)
-- 10:30-12:30 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
-- 12:30-14:00 Lunch (in _main restaurant_)
-- 14:00-18:00 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
-- 18:15-19:15 Reflections on the day / Close the Open Space (in _Wisteria)
+- 10:30-12:45 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
+- 12:45-14:15 Lunch (in _main restaurant_)
+- 14:15-17:45 Sessions (in _Wisteria_, _Orchid_, _Yellow Birch_, _Crimson Birch_)
+- 18:00-19:00 Reflections on the day / Close the Open Space (in _Wisteria)
 - 19:15-20:45 Dinner (in _Rose+Fuchsia_)
 - 20:00 Informal sessions and conversation
 
