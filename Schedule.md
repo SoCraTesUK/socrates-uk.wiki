@@ -29,6 +29,9 @@
 - 19:15-20:45 Dinner (in _Rose+Fuchsia_)
 - 20:00 Informal sessions and conversation
  
+<img width="11294" height="8600" alt="20260619_102315(1)" src="https://github.com/user-attachments/assets/70bcaf22-86b6-4e5b-8228-45f4c5f8cdce" />
+
+
 ### Saturday
 - 07:30-10:30 Breakfast (in _main restaurant_)
 - 09:15-10:15 Opening circle and session proposals (in _Wisteria_)
