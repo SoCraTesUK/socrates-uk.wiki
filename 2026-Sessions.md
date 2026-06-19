@@ -7,6 +7,19 @@
 
 # Fri 19th June
 
+## Harnessing AI by Emily
+(Nick)
+- a dog on a lead is a weak harness, it can go anywhere. A carriage and harness on a horse is a good harness, it mostly goes forward maybe veering left or right but always in a scoped direction
+- llm context grows and grows. Md files can help you build harnesses. But if the harness gets too big, even after refining it regularly, you can have subagents that each have their own different harness and then you can avoid amassing too much in a single context. Also break things down into small pieces - it was always good advice, it still is
+
+## how to learn new things fast by Nick
+(Nick)
+- prompt for the session: news article! Quantum computing has gotten better and means we need to change how we think about some approaches to programming - your boss wants you to look at this - how do you approach it? (I.e. how do you start learning on an unfamiliar topic or unknown domain)
+- things I learnt from people:
+- Anita - a first step of just thinking and writing what questions you have and need to answer to understand it is a good starting point. To make sure you dont go down a rabbit hole, if researching an answer leads to more questions, write these questions down and come back to them later
+- Willem - finding people that know about this area on linkedin and following them could be useful. Researchers are very approachable so if the topic is a niche research thing, ask and they will probably be very happy to share their knowledge. Rss feeds are algorithm free, I should build one for myself!
+- Vlad - researching by using different LLMs gives a different and more rounded set of responses
+
 # Sat 20th June
 
 # Sun 21st June
