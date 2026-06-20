@@ -29,6 +29,9 @@ The name of the session is also the name of a book Ellen had recently started re
 4. What are the assumptions your making in any of 1-3.
 (I recognised that an assumption that will be very common for people is 'i am unique in my experience and recognition of this problem'. If something is a problem for you, it is usually a problem for others too)
 
+# Capture the flag with Lisi
+Using Hackthebox we were accessibly introduced to sec testing and penetration testing and some of the core tools people use to do this. We managed to use sql injection to log in and find a secret on a user's account.  
+
 # Sat 20th June
 
 # Sun 21st June
