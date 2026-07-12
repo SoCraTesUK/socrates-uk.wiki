@@ -48,7 +48,32 @@ Using Hackthebox we were accessibly introduced to sec testing and penetration te
 
 # Sat 20th June
 
+| time | Wisteria | Orchid | Crimson Birch | Yellow Birch | Other Location |
+|------|----------|--------|---------------|--------------|----------------|
+| 09:15-10:15 | **Opening** | - | - | - | - |
+| 10:30-11:30 | 
+| 11:45-12:45 | 
+| 12:45-14:15<br>**LUNCH** | 
+| 14:15-15:15 | 
+| 15:30-16:30 | 
+| 16:45-17:45 | 
+| 18:00-19:00 | **Closing** | - | - | - | - |
+| 19:45-20:45<br>**DINNER** | - | - | - | - | - |
+
 # Sun 21st June
+
+
+| time | Wisteria | Orchid | Crimson Birch | Yellow Birch | Other Location |
+|------|----------|--------|---------------|--------------|----------------|
+| 09:15-10:15 | **Opening** | - | - | - | - |
+| 10:30-11:30 | 
+| 11:45-12:45 | 
+| 12:45-14:15<br>**LUNCH** | 
+| 14:15-15:15 | 
+| 15:30-16:30 | 
+| 16:45-17:45 | 
+| 18:00-19:00 | **Closing** | - | - | - | - |
+| 19:45-20:45<br>**DINNER** | - | - | - | - | - |
 
 #### Previous Editions
 
