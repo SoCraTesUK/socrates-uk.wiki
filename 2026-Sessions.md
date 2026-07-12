@@ -11,7 +11,7 @@
 |------|----------|--------|---------------|--------------|----------------|
 | 09:15-10:15 | **Opening** | - | - | - | - |
 | 10:30-11:30 | [**Harness Engineering**](#Harnessing-AI-by-Emily)<br>Getting coding agent to not produce slop and giving software crafters hope for the future | **Agent-Driven Refactoring**<br>(How do I describe what I want?) | **Event Sourcing** | **How can the way we work support democracy** | **Help make cyber-dogo better**<br>Garden outside Wisteria |
-| 11:45-12:45 | **Your IDE/Test Suite/Security Scanner/Design System/Language Server Will steal your SSH key, unless ...** | **Experience team FLOW** | **Open-sourcing company projects**<br>(Best practices, risks?) | [**How do you learn new things fast?**](#how-to-learn-new-things-fast-by-Nick) | - |
+| 11:45-12:45 | **Your IDE/Test Suite/Security Scanner/Design System/Language Server Will steal your SSH key, unless ...** | **Experience team FLOW** | **Open-sourcing company projects**<br>(Best practices, risks?)<br>Pull session | [**How do you learn new things fast?**](#how-to-learn-new-things-fast-by-Nick) | - |
 | 12:45-14:15<br>**LUNCH** | **Who is not here?**<br> | - | - | - | - |
 | 14:15-15:15 | **47 (kotlin) Refactorings**<br>**in**<br>**45 Minutes** | - | [**Capture the Flag Together**](#Capture-the-flag-with-Lisi)<br>(Beginner's edition) #security | **Long Crafters Meet with outdoors**<br>!more open spaces! | **Walk and Talk**<br>something about the physicality of crafting software and/or lack of<br>Meet in coffee area |
 | 15:30-16:30 | **How do we defend Democracy and fight Fascism** | **Sustainable Vibe Coding** | **How to get better at Public Speaking**<br>(and communication) | **TDD GAME** | **Co-working / Body doubling**<br>Get that pesky little task of your mind<br>Italian Garden |
@@ -19,7 +19,12 @@
 | 18:00-19:00 | **Closing** | - | - | - | - |
 | 19:45-20:45<br>**DINNER** | - | - | - | - | - |
 
+### Extra curricular
 
+* Chocolate Shooter
+* The Cherwell Singers - The Long Day Closes
+* What I wish I new before I started contracting (pull session)
+* Let's practice interviewing for a new job
 
 ## Harnessing AI by Emily
 (Nick)
